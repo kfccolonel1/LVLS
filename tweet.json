@@ -1,9 +1,19 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-11-29T05:20:58.555309+00:00",
-  "fetched_at_est": "2026-11-29T00:20:58.555309-05:00",
+  "fetched_at_utc": "2026-11-29T13:44:32.609308+00:00",
+  "fetched_at_est": "2026-11-29T08:44:32.609313-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
-  "updates": []
+  "updates": [
+    {
+      "tweet_id": "2127034815257977051",
+      "timestamp_utc": "2026-11-29T13:39:53.000Z",
+      "timestamp_est": "2026-11-29T08:39:53-05:00",
+      "tweet_text": "@T_Newbies_Unite Appreciate it!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a simple social reply ('Appreciate it!') with no price levels or actionable content whatsoever."
+    }
+  ]
 }
