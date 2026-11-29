@@ -1,6 +1,6 @@
 {
   "session_date": "2026-11-30",
-  "daily_pivot": 7306.75,
+  "daily_pivot": 7306.0,
   "regime_hint": "C4",
   "significant_lows": [
     7255.0,
@@ -187,7 +187,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish, riding a runner long from Wednesday's 6992 Failed Breakdown. He expects ES to reclaim and hold 7306-7309, then push to 7365, 7405, and 7519. The key pivot is 7306-7309: above it bulls regain control and higher targets come into play; below 7150 the bear case opens. No new longs until a fresh elevator-down sell creates a Failed Breakdown setup. No newsletter Tuesday Dec 1.",
-  "fetched_at": "2026-11-28T22:59:07.909216+00:00",
-  "source_hash": "dada1b3e948d0ab6"
+  "notes": "Trader is bullish and holding a long runner from Wednesday's 6992 Failed Breakdown. He expects ES to reclaim 7306-09, then push toward 7365, 7405, and 7519. The key pivot is 7306-09: above it bulls gain control and higher targets come into play; below it the rally stalls and bears stay in charge. He will only add longs on Failed Breakdowns at planned levels, not chase the current bounce.",
+  "fetched_at": "2026-11-29T21:05:10.148248+00:00",
+  "source_hash": "1a9348da2da0d9f2"
 }
