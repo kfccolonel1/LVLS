@@ -187,7 +187,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish, still holding a long runner from Wednesday's 6992 bounce. He expects ES to re-test and recover 7306-09 (the key pivot), then push toward 7365, 7405, and 7519. Above 7306 bulls are in control; below 7150 bears gain traction. He will only add longs on Failed Breakdowns at planned support levels, not by chasing. No new newsletter Tuesday due to travel.",
-  "fetched_at": "2026-11-29T22:26:09.168135+00:00",
-  "source_hash": "17a5e99cf54ab88d"
+  "notes": "Trader is bullish and holding a long runner from Wednesday's 6992 Failed Breakdown. He wants to see ES recover the 7306-09 shelf and then push to 7365, 7405, and 7519. The key pivot is 7306-09: above it, bulls regain control and higher targets come into play; below 7150, the bear case opens up. He will only add longs on new Failed Breakdowns, not by chasing the current bounce.",
+  "fetched_at": "2026-11-29T22:36:36.545871+00:00",
+  "source_hash": "7af91fec7724bf1c"
 }
