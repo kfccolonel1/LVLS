@@ -7,5 +7,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a simple appreciation reply with no price levels, no actionable language, and no trading content whatsoever."
+  },
+  {
+    "tweet_id": "2127103920644251869",
+    "timestamp_est": "2026-11-29T13:14:29-05:00",
+    "timestamp_utc": "2026-11-29T18:14:29.000Z",
+    "tweet_text": "Profitable trading is boring trading. Its 95% sitting on hands, followed by trading the same setup, managed the same way, day after day, year after year. For me, it means trading the same setup, typically 1-3x per day depending on volatility, always managed the same. Less is more",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure philosophy/methodology commentary. No prices named, no actionable levels, no watch/trigger/support/resistance language whatsoever."
   }
 ]
