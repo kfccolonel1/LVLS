@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-11-30T18:17:49.489578+00:00",
-  "fetched_at_est": "2026-11-30T13:17:49.489578-05:00",
+  "fetched_at_utc": "2026-11-30T20:43:19.163118+00:00",
+  "fetched_at_est": "2026-11-30T15:43:19.163118-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -74,6 +74,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (6994 FBD entry, 7309 bull/bear line, 7350, 7365, 7405) are morning-plan levels or hindsight references to already-published targets hitting."
+    },
+    {
+      "tweet_id": "2127503452917973503",
+      "timestamp_utc": "2026-11-30T20:42:04.000Z",
+      "timestamp_est": "2026-11-30T15:42:04-05:00",
+      "tweet_text": "Simple day in #ES_F. Plan was just to ride runners from last Wednesdays 6994 Failed breakdown. 7309 was target which gave bulls control back (its the bull bear line). Next slate of targets given here at 730am were 7350 (hit), 7365 (hit), 7405 is next (magnet) https://t.co/B6OplagqmU",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned prices (6994, 7309, 7350, 7365, 7405) are either morning-plan levels, hindsight references, or hit-target observations \u2014 no new actionable levels introduced."
     }
   ]
 }
