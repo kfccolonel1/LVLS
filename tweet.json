@@ -1,26 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-11-30T12:26:25.194241+00:00",
-  "fetched_at_est": "2026-11-30T07:26:25.194241-05:00",
+  "fetched_at_utc": "2026-11-30T13:41:46.446214+00:00",
+  "fetched_at_est": "2026-11-30T08:41:46.446214-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2127034815257977051",
-      "timestamp_utc": "2026-11-29T13:39:53.000Z",
-      "timestamp_est": "2026-11-29T08:39:53-05:00",
-      "tweet_text": "@T_Newbies_Unite Appreciate it!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a simple appreciation reply with no price levels, no actionable language, and no trading content whatsoever.",
-      "reply_to": {
-        "tweet_id": "2125993224330498251",
-        "username": "T_Newbies_Unite",
-        "text": "@AdamMancini4 Happy Thanksgiving Adam. I\u2019m not even opening my trading PC today. The last few days were very educational with big lessons. The huge Gains were just bonuses. We thank you for everything. Stay blessed \ud83e\udd79 and please continue to guide us. Much appreciated",
-        "created_at": "2026-11-26T16:40:58.000Z"
-      }
-    },
     {
       "tweet_id": "2127103920644251869",
       "timestamp_utc": "2026-11-29T18:14:29.000Z",
