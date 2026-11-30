@@ -34,5 +34,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure trade management/commentary \u2014 'ride runner', no new price levels named, no actionable entries or targets introduced."
+  },
+  {
+    "tweet_id": "2127414491700715655",
+    "timestamp_est": "2026-11-30T09:48:34-05:00",
+    "timestamp_utc": "2026-11-30T14:48:34.000Z",
+    "tweet_text": "@InstinctTrades Stops on runners goes under the prior days low. Cost basis down at 6992",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Trade management reply: trailing stop under prior day's low, cost basis at 6992 (morning plan level). No new actionable level named."
   }
 ]
