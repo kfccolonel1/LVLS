@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T14:34:17.521361+00:00",
-  "fetched_at_est": "2026-12-01T09:34:17.521361-05:00",
+  "fetched_at_utc": "2026-12-01T14:36:42.292677+00:00",
+  "fetched_at_est": "2026-12-01T09:36:42.292687-05:00",
   "last_new_level_added_at_est": "2026-12-01T07:54:19-05:00",
   "todays_new_levels": [
     {
@@ -138,6 +138,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7382 support mentioned but not flagged \u2014 no naming language ('key','added','major','watching') used; all other prices (7309,7405,7424,7457,7519,7323) are morning-plan reaffirmations."
+    },
+    {
+      "tweet_id": "2127773597137604854",
+      "timestamp_utc": "2026-12-01T14:35:32.000Z",
+      "timestamp_est": "2026-12-01T09:35:32-05:00",
+      "tweet_text": "@atlasbtcgrowth 7309",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7309 is already in the morning plan; this is a reaffirmation reply, not a new actionable level."
     }
   ]
 }
