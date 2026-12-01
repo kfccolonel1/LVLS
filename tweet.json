@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T16:37:29.787047+00:00",
-  "fetched_at_est": "2026-12-01T11:37:29.787052-05:00",
+  "fetched_at_utc": "2026-12-01T16:40:56.911463+00:00",
+  "fetched_at_est": "2026-12-01T11:40:56.911463-05:00",
   "last_new_level_added_at_est": "2026-12-01T10:14:54-05:00",
   "todays_new_levels": [
     {
@@ -217,6 +217,21 @@
         "username": "husslejuice11",
         "text": "@AdamMancini4 i traded so much better the last 2 weeks during the downtrend, now i'm stuck between wanting to over-trade these \"supports\" =/ this is the hardest part without having a runner (account not big enough to hold)",
         "created_at": "2026-12-01T16:10:25.000Z"
+      }
+    },
+    {
+      "tweet_id": "2127805101251432748",
+      "timestamp_utc": "2026-12-01T16:40:43.000Z",
+      "timestamp_est": "2026-12-01T11:40:43-05:00",
+      "tweet_text": "@AndrePes32372 Not a problem!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a casual social reply with no price levels, no actionable language, and no trading content whatsoever.",
+      "reply_to": {
+        "tweet_id": "2127784244063896031",
+        "username": "AndrePes32372",
+        "text": "@AdamMancini4 Thank you for putting me on #failedbreakdowns \ud83d\ude80 God bless you\ud83e\udd1e\ud83e\udee1",
+        "created_at": "2026-12-01T15:17:50.000Z"
       }
     }
   ]
