@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T16:40:56.911463+00:00",
-  "fetched_at_est": "2026-12-01T11:40:56.911463-05:00",
+  "fetched_at_utc": "2026-12-01T16:51:07.942007+00:00",
+  "fetched_at_est": "2026-12-01T11:51:07.942007-05:00",
   "last_new_level_added_at_est": "2026-12-01T10:14:54-05:00",
   "todays_new_levels": [
     {
@@ -233,6 +233,15 @@
         "text": "@AdamMancini4 Thank you for putting me on #failedbreakdowns \ud83d\ude80 God bless you\ud83e\udd1e\ud83e\udee1",
         "created_at": "2026-12-01T15:17:50.000Z"
       }
+    },
+    {
+      "tweet_id": "2127807450824733012",
+      "timestamp_utc": "2026-12-01T16:50:03.000Z",
+      "timestamp_est": "2026-12-01T11:50:03-05:00",
+      "tweet_text": "7384 reclaims were the long entry given for today in #ES_F. We triggered, ran to 7405 target. Don't forget the macro view here. Last Wednesday we got the 6994 Failed Breakdown. This targetted 7309 (its recovery gave bulls control back), 7405 (hit), 7519 is the next big magnet https://t.co/Ubhkp38ou2",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7384, 7405, 6994, 7309, 7519) are morning-plan levels or observations of price action/targets already hit. No new actionable levels introduced."
     }
   ]
 }
