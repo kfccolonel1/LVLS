@@ -62,6 +62,15 @@
     "tweet_text": "@atlasbtcgrowth 7309",
     "added_bull_levels": [],
     "added_bear_levels": [],
-    "notes": "7309 is already in the morning plan; this is a reaffirmation reply, not a new actionable level."
+    "notes": "7309 is already in the morning plan; this is a conversational reply/reaffirmation, not a new actionable level."
+  },
+  {
+    "tweet_id": "2127774444185891320",
+    "timestamp_est": "2026-12-01T09:38:54-05:00",
+    "timestamp_utc": "2026-12-01T14:38:54.000Z",
+    "tweet_text": "@Daybtrades Only annoying if your trading it! I don't touch chop.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about trading style/chop; no price levels named or actionable language used."
   }
 ]
