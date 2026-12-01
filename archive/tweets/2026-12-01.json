@@ -104,5 +104,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No prices mentioned at all; tweet is a conceptual explanation of a market pattern (elevator down, FBD, rip up) with zero actionable price levels named."
+  },
+  {
+    "tweet_id": "2127803644640956448",
+    "timestamp_est": "2026-12-01T11:34:56-05:00",
+    "timestamp_utc": "2026-12-01T16:34:56.000Z",
+    "tweet_text": "@husslejuice11 I've said it many times - even though I only trade long, its much easier to trade downtrends than uptrends",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational commentary about trading philosophy; no price level named or actionable signal given."
   }
 ]
