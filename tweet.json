@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T14:29:06.244473+00:00",
-  "fetched_at_est": "2026-12-01T09:29:06.244473-05:00",
+  "fetched_at_utc": "2026-12-01T14:31:35.112908+00:00",
+  "fetched_at_est": "2026-12-01T09:31:35.112913-05:00",
   "last_new_level_added_at_est": "2026-12-01T07:54:19-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2127409609165951368",
-      "timestamp_utc": "2026-11-30T14:29:10.000Z",
-      "timestamp_est": "2026-11-30T09:29:10-05:00",
-      "tweet_text": "Note: No changes to supports or newsletter entries. The real high quality, ultra high win rate longs will require an \"elevator down\" sell to setup another big long and leg up. Ride runner for now https://t.co/OSZD0UBUUi",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure trade management/commentary \u2014 'ride runner', no new price levels named, no actionable entries or targets introduced."
-    },
     {
       "tweet_id": "2127414491700715655",
       "timestamp_utc": "2026-11-30T14:48:34.000Z",
