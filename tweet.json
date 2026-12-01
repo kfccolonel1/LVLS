@@ -1,10 +1,25 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T12:28:11.531620+00:00",
-  "fetched_at_est": "2026-12-01T07:28:11.531620-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-01T12:56:06.621898+00:00",
+  "fetched_at_est": "2026-12-01T07:56:06.621909-05:00",
+  "last_new_level_added_at_est": "2026-12-01T07:54:19-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7382.0,
+      "side": "bear",
+      "added_at_est": "2026-12-01T07:54:19-05:00",
+      "expires_at_est": "2026-12-01T15:54:19-05:00",
+      "from_tweet_id": "2127748124894732779"
+    },
+    {
+      "price": 7323.0,
+      "side": "bear",
+      "added_at_est": "2026-12-01T07:54:19-05:00",
+      "expires_at_est": "2026-12-01T15:54:19-05:00",
+      "from_tweet_id": "2127748124894732779"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2127409311257166290",
@@ -74,6 +89,27 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "No specific new price named. 'Today's low' is a dynamic reference, not a named actionable level. FBD mention is generic, not tied to a new explicit price."
+    },
+    {
+      "tweet_id": "2127748124894732779",
+      "timestamp_utc": "2026-12-01T12:54:19.000Z",
+      "timestamp_est": "2026-12-01T07:54:19-05:00",
+      "tweet_text": "Technical perfection in #ES_F and one of the trades of the year. 6994 Failed Breakdown last Wed got us long. Targets given here extensively + newsletter were 7309, 7405. Hit\n\nPlan today: Little to do, ride runner. 7382=weak support, 7323 below (watch traps). 7405, 7424, 7457 next https://t.co/9tHjiXcT5w",
+      "added_bull_levels": [],
+      "added_bear_levels": [
+        7382.0,
+        7323.0
+      ],
+      "notes": "7382 named as 'weak support' and 7323 as 'watch traps' \u2014 both actionable bear levels not in morning plan."
+    },
+    {
+      "tweet_id": "2127748331862450210",
+      "timestamp_utc": "2026-12-01T12:55:08.000Z",
+      "timestamp_est": "2026-12-01T07:55:08-05:00",
+      "tweet_text": "Note: Excerpt posted there was from last newsletter, 7405 was the magnet as discussed all day yesterday. With the magnet tagged, now we wait for the cycle to restart. 7519 is the next magnet after the cycle resets",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7405 and 7519 are both in the morning plan; this is a reaffirmation/update on existing levels, not new actionable prices."
     }
   ]
 }
