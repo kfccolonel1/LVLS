@@ -1,0 +1,158 @@
+{
+  "session_date": "2026-12-02",
+  "daily_pivot": 7309.0,
+  "regime_hint": "C4",
+  "significant_lows": [
+    7405.0,
+    7376.0,
+    7351.0,
+    7342.0,
+    7323.0,
+    7309.0,
+    7295.0,
+    7251.0,
+    7216.0,
+    7185.0,
+    7150.0,
+    7132.0,
+    7120.0,
+    7087.0,
+    7070.0,
+    7052.0,
+    7025.0,
+    6999.5,
+    6927.0,
+    6900.0,
+    6880.0,
+    6858.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7438.0,
+      "major": true
+    },
+    {
+      "price": 7474.0,
+      "major": true
+    },
+    {
+      "price": 7494.0,
+      "major": true
+    },
+    {
+      "price": 7519.0,
+      "major": true
+    },
+    {
+      "price": 7553.0,
+      "major": true
+    },
+    {
+      "price": 7570.0,
+      "major": true
+    },
+    {
+      "price": 7600.5,
+      "major": true
+    },
+    {
+      "price": 7665.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7405.0,
+      "major": true
+    },
+    {
+      "price": 7376.0,
+      "major": true
+    },
+    {
+      "price": 7351.0,
+      "major": true
+    },
+    {
+      "price": 7342.0,
+      "major": true
+    },
+    {
+      "price": 7323.0,
+      "major": true
+    },
+    {
+      "price": 7309.0,
+      "major": true
+    },
+    {
+      "price": 7295.0,
+      "major": true
+    },
+    {
+      "price": 7251.0,
+      "major": true
+    },
+    {
+      "price": 7216.0,
+      "major": true
+    },
+    {
+      "price": 7185.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
+      "major": true
+    },
+    {
+      "price": 7132.0,
+      "major": true
+    },
+    {
+      "price": 7120.0,
+      "major": true
+    },
+    {
+      "price": 7087.0,
+      "major": true
+    },
+    {
+      "price": 7070.0,
+      "major": true
+    },
+    {
+      "price": 7052.0,
+      "major": true
+    },
+    {
+      "price": 7025.0,
+      "major": true
+    },
+    {
+      "price": 6999.5,
+      "major": true
+    },
+    {
+      "price": 6927.0,
+      "major": true
+    },
+    {
+      "price": 6900.0,
+      "major": true
+    },
+    {
+      "price": 6880.0,
+      "major": true
+    },
+    {
+      "price": 6858.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader is bullish and holding a runner long from last Wednesday's 6992 failed breakdown. He is not chasing new longs after the big rally but will wait for a pullback and failed breakdown setup. The key pivot is 7309: as long as ES holds above it (ideally above 7323), bulls stay in control and 7519 is the next upside target. If 7309 breaks, a deeper pullback is likely before the next buying opportunity.",
+  "fetched_at": "2026-12-01T21:05:43.061717+00:00",
+  "source_hash": "cbce3fc814a1e93c"
+}
