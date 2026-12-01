@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T12:58:19.298882+00:00",
-  "fetched_at_est": "2026-12-01T07:58:19.298882-05:00",
+  "fetched_at_utc": "2026-12-01T13:13:38.817431+00:00",
+  "fetched_at_est": "2026-12-01T08:13:38.817431-05:00",
   "last_new_level_added_at_est": "2026-12-01T07:54:19-05:00",
   "todays_new_levels": [
     {
@@ -102,6 +102,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7405 and 7519 are both in the morning plan; tweet is reaffirming existing levels and explaining price action context, not naming new actionable levels."
+    },
+    {
+      "tweet_id": "2127752479727366547",
+      "timestamp_utc": "2026-12-01T13:11:37.000Z",
+      "timestamp_est": "2026-12-01T08:11:37-05:00",
+      "tweet_text": "@Chubi999 I mean 7323!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Casual conversational correction '@user I mean 7323!' \u2014 no actionable naming language, just a correction in a reply thread.",
+      "reply_to": {
+        "tweet_id": "2127750851577966593",
+        "username": "Chubi999",
+        "text": "@AdamMancini4 7382=weak support, 7323 below (watch traps). Do you mean 7365, perhaps?",
+        "created_at": "2026-12-01T13:05:09.000Z"
+      }
     }
   ]
 }
