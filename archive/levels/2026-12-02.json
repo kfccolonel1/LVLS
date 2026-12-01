@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-02",
-  "daily_pivot": 7309.0,
+  "daily_pivot": 7323.0,
   "regime_hint": "C4",
   "significant_lows": [
     7405.0,
@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is riding a long runner from last Wednesday's 6992 failed breakdown that drove ES up to 7405+. He leans bullish and expects ES to continue toward 7519 as long as 7323/7309 hold. The pivot is 7309: above it bulls remain in control and the rally toward 7519 stays intact; below it a deeper pullback becomes likely. No new trades until ES sells off sharply and sets up another failed breakdown entry.",
-  "fetched_at": "2026-12-01T21:16:07.664049+00:00",
-  "source_hash": "95396365c5449c4b"
+  "notes": "Trader is bullish and holding a runner long from last Wednesday's 6992 failed breakdown. After ripping to 7405, he expects a continued grind toward 7519 as the next major target, as long as price holds 7323 and 7309. The key pivot is 7323: above it bulls remain in control and 7519 is in play; below it a deeper pullback is possible, though not necessarily bearish long-term. No new entries planned until another sharp elevator-down sell sets up a fresh failed breakdown.",
+  "fetched_at": "2026-12-01T21:26:32.961384+00:00",
+  "source_hash": "1d7be9f708b8f7bb"
 }
