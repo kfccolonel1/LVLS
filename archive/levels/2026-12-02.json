@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish and holding a runner long from last Wednesday's 6992 failed breakdown. He is not chasing new longs after the big rally but will wait for a pullback and failed breakdown setup. The key pivot is 7309: as long as ES holds above it (ideally above 7323), bulls stay in control and 7519 is the next upside target. If 7309 breaks, a deeper pullback is likely before the next buying opportunity.",
-  "fetched_at": "2026-12-01T21:05:43.061717+00:00",
-  "source_hash": "cbce3fc814a1e93c"
+  "notes": "Trader is riding a long runner from last Wednesday's 6992 failed breakdown that drove ES up to 7405+. He leans bullish and expects ES to continue toward 7519 as long as 7323/7309 hold. The pivot is 7309: above it bulls remain in control and the rally toward 7519 stays intact; below it a deeper pullback becomes likely. No new trades until ES sells off sharply and sets up another failed breakdown entry.",
+  "fetched_at": "2026-12-01T21:16:07.664049+00:00",
+  "source_hash": "95396365c5449c4b"
 }
