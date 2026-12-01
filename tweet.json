@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T18:31:40.953047+00:00",
-  "fetched_at_est": "2026-12-01T13:31:40.953047-05:00",
+  "fetched_at_utc": "2026-12-01T19:23:15.698029+00:00",
+  "fetched_at_est": "2026-12-01T14:23:15.698034-05:00",
   "last_new_level_added_at_est": "2026-12-01T10:14:54-05:00",
   "todays_new_levels": [
     {
@@ -257,6 +257,15 @@
         "text": "@AdamMancini4 I forbid you to allow this market to be in holiday mode already.",
         "created_at": "2026-12-01T18:19:47.000Z"
       }
+    },
+    {
+      "tweet_id": "2127845787044331988",
+      "timestamp_utc": "2026-12-01T19:22:23.000Z",
+      "timestamp_est": "2026-12-01T14:22:23-05:00",
+      "tweet_text": "We continue to run targets nicely in #ES_F now +450 points from Wednesday's 6994 Failed Breakdown. 7309 (bull/bear line - bulls now control), 7405 (hit), 7519 were macro targets. 7519 is next\n\nFor today, 7384 reclaims were the long given live. 7405 (hit), 7424 (hit), 7519 targets https://t.co/VP23SZHFAL",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned levels (6994, 7309, 7384, 7405, 7424, 7519) are morning-plan levels or hindsight references to existing targets/entries. No new actionable levels introduced."
     }
   ]
 }
