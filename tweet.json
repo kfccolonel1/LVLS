@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-01T13:43:51.405028+00:00",
-  "fetched_at_est": "2026-12-01T08:43:51.405028-05:00",
+  "fetched_at_utc": "2026-12-01T14:29:06.244473+00:00",
+  "fetched_at_est": "2026-12-01T09:29:06.244473-05:00",
   "last_new_level_added_at_est": "2026-12-01T07:54:19-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2127409311257166290",
-      "timestamp_utc": "2026-11-30T14:27:59.000Z",
-      "timestamp_est": "2026-11-30T09:27:59-05:00",
-      "tweet_text": "Rest time for #ES_F as we digest the monster rally from Wednesday's classic 6992 Failed Breakdown given in newsletter. Targets were 7309 (this is the bull/bear line), 7365. Levels respecting today - 7334 support and held for 2hrs.\n\n7350, 7365, 7405 next (this is the next gateway) https://t.co/rfZjE5ZhSi",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (6992, 7309, 7334, 7365, 7405) are morning plan levels or hindsight/reaffirmation references; 7350 is a directional list item with no new naming language."
-    },
     {
       "tweet_id": "2127409609165951368",
       "timestamp_utc": "2026-11-30T14:29:10.000Z",
