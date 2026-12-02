@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T15:32:33.025407+00:00",
-  "fetched_at_est": "2026-12-02T10:32:33.025407-05:00",
+  "fetched_at_utc": "2026-12-02T15:47:44.597577+00:00",
+  "fetched_at_est": "2026-12-02T10:47:44.597577-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -298,6 +298,21 @@
         "username": "tradivate",
         "text": "@AdamMancini4 The bounce at open probably makes overnight FBD less quality",
         "created_at": "2026-12-02T15:28:43.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128153899622436877",
+      "timestamp_utc": "2026-12-02T15:46:43.000Z",
+      "timestamp_est": "2026-12-02T10:46:43-05:00",
+      "tweet_text": "@morro_now Its a big level!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to user with no price named; 'big level' is vague commentary with zero actionable price cited.",
+      "reply_to": {
+        "tweet_id": "2128150285310988297",
+        "username": "morro_now",
+        "text": "@AdamMancini4 low vol grind into the 7519 magnet",
+        "created_at": "2026-12-02T15:32:21.000Z"
       }
     }
   ]
