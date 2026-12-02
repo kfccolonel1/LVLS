@@ -1,31 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T12:50:25.317615+00:00",
-  "fetched_at_est": "2026-12-02T07:50:25.317615-05:00",
+  "fetched_at_utc": "2026-12-02T12:55:45.071085+00:00",
+  "fetched_at_est": "2026-12-02T07:55:45.071085-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2127748124894732779",
-      "timestamp_utc": "2026-12-01T12:54:19.000Z",
-      "timestamp_est": "2026-12-01T07:54:19-05:00",
-      "tweet_text": "Technical perfection in #ES_F and one of the trades of the year. 6994 Failed Breakdown last Wed got us long. Targets given here extensively + newsletter were 7309, 7405. Hit\n\nPlan today: Little to do, ride runner. 7382=weak support, 7323 below (watch traps). 7405, 7424, 7457 next https://t.co/9tHjiXcT5w",
-      "added_bull_levels": [],
-      "added_bear_levels": [
-        7382.0
-      ],
-      "notes": "7382 named as 'weak support' \u2014 new actionable level not in morning plan. 7323 is also new but flagged as a trap-watch/observation rather than a clean actionable level."
-    },
-    {
-      "tweet_id": "2127748331862450210",
-      "timestamp_utc": "2026-12-01T12:55:08.000Z",
-      "timestamp_est": "2026-12-01T07:55:08-05:00",
-      "tweet_text": "Note: Excerpt posted there was from last newsletter, 7405 was the magnet as discussed all day yesterday. With the magnet tagged, now we wait for the cycle to restart. 7519 is the next magnet after the cycle resets",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7405 and 7519 are both in the morning plan; tweet is reaffirming existing levels and explaining price action context, not naming new actionable levels."
-    },
     {
       "tweet_id": "2127752479727366547",
       "timestamp_utc": "2026-12-01T13:11:37.000Z",
@@ -261,6 +241,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7309 is already in the morning plan. Tweet is hindsight/recap of newsletter levels already published, no new actionable levels named."
+    },
+    {
+      "tweet_id": "2128109934802096241",
+      "timestamp_utc": "2026-12-02T12:52:01.000Z",
+      "timestamp_est": "2026-12-02T07:52:01-05:00",
+      "tweet_text": "@chris4eye Me either, but we had 3 trades a day often during the volatile window. Most lucrative period in several years (when we were having those red days). Now its nice to take it easy just let a runner work. In trading work hard during the volatility then can relax and get paid",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply about trading philosophy and volatility periods; no price levels named or referenced whatsoever.",
+      "reply_to": {
+        "tweet_id": "2127865382589415635",
+        "username": "chris4eye",
+        "text": "@AdamMancini4 No trades for me since Wednesday last week",
+        "created_at": "2026-12-01T20:40:15.000Z"
+      }
     }
   ]
 }
