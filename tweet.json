@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T13:15:55.498446+00:00",
-  "fetched_at_est": "2026-12-02T08:15:55.498446-05:00",
+  "fetched_at_utc": "2026-12-02T13:21:24.261808+00:00",
+  "fetched_at_est": "2026-12-02T08:21:24.261813-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -241,6 +241,15 @@
         "text": "@AdamMancini4 No trades for me since Wednesday last week",
         "created_at": "2026-12-01T20:40:15.000Z"
       }
+    },
+    {
+      "tweet_id": "2128117267023921575",
+      "timestamp_utc": "2026-12-02T13:21:09.000Z",
+      "timestamp_est": "2026-12-02T08:21:09-05:00",
+      "tweet_text": "@DASreplay I discuss my whole methodology in the newsletter",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply tweet discussing methodology; no price levels named or actionable levels of any kind mentioned."
     }
   ]
 }
