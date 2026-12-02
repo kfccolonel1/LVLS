@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T13:46:18.888252+00:00",
-  "fetched_at_est": "2026-12-02T08:46:18.888252-05:00",
+  "fetched_at_utc": "2026-12-02T13:56:25.901679+00:00",
+  "fetched_at_est": "2026-12-02T08:56:25.901679-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -271,6 +271,30 @@
         "text": "@OnTheHooch @AdamMancini4 last year and the year before we got huge sell, 18th and 17th December. I really hope we will not grid up until mid-december. at least, range bound",
         "created_at": "2026-12-02T13:22:40.000Z"
       }
+    },
+    {
+      "tweet_id": "2128125807298048067",
+      "timestamp_utc": "2026-12-02T13:55:05.000Z",
+      "timestamp_est": "2026-12-02T08:55:05-05:00",
+      "tweet_text": "@disciple33 @chris4eye I run a system. Same reason I don't short on red days. If you want to maintain an extremely high win rate, you need to take the setups that you know are very unlikely/nearly impossible to fail. Those are high quality Failed Breakdowns for me",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure methodology commentary explaining trading philosophy around Failed Breakdowns and win rate \u2014 no price levels named or actionable setups identified.",
+      "reply_to": {
+        "tweet_id": "2128124113885724962",
+        "username": "disciple33",
+        "text": "@AdamMancini4 @chris4eye Why don't you re-enter on the few setups that have been legit the past couple days? Seems you would do better, compared to just a 10% runner.",
+        "created_at": "2026-12-02T13:48:22.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128126084965146835",
+      "timestamp_utc": "2026-12-02T13:56:11.000Z",
+      "timestamp_est": "2026-12-02T08:56:11-05:00",
+      "tweet_text": "@disciple33 @chris4eye I often get criticized by people for not having many losses (which people think is unrealistic) but at the same time people also ask why I don't short, why I don't add to winners, why I don't take lower quality reclaims etc. The two things are connected",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices mentioned at all; tweet is a philosophical/meta commentary on trading approach, not an actionable level."
     }
   ]
 }
