@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T17:58:51.792216+00:00",
-  "fetched_at_est": "2026-12-02T12:58:51.792216-05:00",
+  "fetched_at_utc": "2026-12-02T18:33:58.749594+00:00",
+  "fetched_at_est": "2026-12-02T13:33:58.749594-05:00",
   "last_new_level_added_at_est": "2026-12-02T12:37:10-05:00",
   "todays_new_levels": [
     {
@@ -21,21 +21,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2127832345524773020",
-      "timestamp_utc": "2026-12-01T18:28:59.000Z",
-      "timestamp_est": "2026-12-01T13:28:59-05:00",
-      "tweet_text": "@OnTheHooch That's what it feels like! Still early though",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply to a user, no price levels mentioned at all.",
-      "reply_to": {
-        "tweet_id": "2127830032819409279",
-        "username": "OnTheHooch",
-        "text": "@AdamMancini4 I forbid you to allow this market to be in holiday mode already.",
-        "created_at": "2026-12-01T18:19:47.000Z"
-      }
-    },
     {
       "tweet_id": "2127845787044331988",
       "timestamp_utc": "2026-12-01T19:22:23.000Z",
