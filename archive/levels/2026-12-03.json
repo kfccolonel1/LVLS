@@ -164,7 +164,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is holding a long runner from last Wednesday's 6992 failed breakdown that has already gained 400+ points. He leans bullish and is waiting for a dip/flush to set up another entry rather than chasing. The key pivot is 7405: above it bulls remain in control and the next target is 7519; if 7405 breaks, he watches for a failed breakdown around 7375-80 before re-entering long. No new trades unless ES sells off sharply first.",
-  "fetched_at": "2026-12-02T21:25:51.599289+00:00",
-  "source_hash": "297f9291bda9fa0e"
+  "notes": "Trader is holding a long runner from last Wednesday's 6992 failed breakdown and riding gains already over 400 points. No new trades are planned unless price drops hard and sets up another failed breakdown. The bull lean is to continue up to 7519 as long as 7375-80 holds. The key pivot is 7405: above it bulls stay in control and 7519 is the next target; below it a deeper pullback becomes likely, though it would not break the broader bull case.",
+  "fetched_at": "2026-12-02T21:35:23.718145+00:00",
+  "source_hash": "995fb1753e6851d0"
 }
