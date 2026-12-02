@@ -1,34 +1,34 @@
 {
-  "session_date": "2026-12-02",
-  "daily_pivot": 7323.0,
+  "session_date": "2026-12-03",
+  "daily_pivot": 7405.0,
   "regime_hint": "C4",
   "significant_lows": [
     7405.0,
-    7376.0,
-    7351.0,
+    7377.5,
     7342.0,
     7323.0,
     7309.0,
     7295.0,
-    7251.0,
-    7216.0,
+    7255.0,
+    7215.0,
     7185.0,
-    7150.0,
-    7132.0,
-    7120.0,
-    7087.0,
-    7070.0,
+    7171.0,
+    7151.0,
+    7105.0,
+    7086.0,
     7052.0,
     7025.0,
-    6999.5,
-    6927.0,
+    7008.0,
+    6981.0,
+    6957.0,
+    6926.0,
     6900.0,
-    6880.0,
+    6887.0,
     6858.0
   ],
   "bull_levels": [
     {
-      "price": 7438.0,
+      "price": 7437.0,
       "major": true
     },
     {
@@ -56,7 +56,19 @@
       "major": true
     },
     {
-      "price": 7665.0,
+      "price": 7676.0,
+      "major": true
+    },
+    {
+      "price": 7690.0,
+      "major": true
+    },
+    {
+      "price": 7711.0,
+      "major": true
+    },
+    {
+      "price": 7740.0,
       "major": true
     }
   ],
@@ -66,11 +78,7 @@
       "major": true
     },
     {
-      "price": 7376.0,
-      "major": true
-    },
-    {
-      "price": 7351.0,
+      "price": 7377.5,
       "major": true
     },
     {
@@ -90,11 +98,11 @@
       "major": true
     },
     {
-      "price": 7251.0,
+      "price": 7255.0,
       "major": true
     },
     {
-      "price": 7216.0,
+      "price": 7215.0,
       "major": true
     },
     {
@@ -102,23 +110,19 @@
       "major": true
     },
     {
-      "price": 7150.0,
+      "price": 7171.0,
       "major": true
     },
     {
-      "price": 7132.0,
+      "price": 7151.0,
       "major": true
     },
     {
-      "price": 7120.0,
+      "price": 7105.0,
       "major": true
     },
     {
-      "price": 7087.0,
-      "major": true
-    },
-    {
-      "price": 7070.0,
+      "price": 7086.0,
       "major": true
     },
     {
@@ -130,11 +134,19 @@
       "major": true
     },
     {
-      "price": 6999.5,
+      "price": 7008.0,
       "major": true
     },
     {
-      "price": 6927.0,
+      "price": 6981.0,
+      "major": true
+    },
+    {
+      "price": 6957.0,
+      "major": true
+    },
+    {
+      "price": 6926.0,
       "major": true
     },
     {
@@ -142,7 +154,7 @@
       "major": true
     },
     {
-      "price": 6880.0,
+      "price": 6887.0,
       "major": true
     },
     {
@@ -152,7 +164,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish and holding a runner long from last Wednesday's 6992 failed breakdown. After ripping to 7405, he expects a continued grind toward 7519 as the next major target, as long as price holds 7323 and 7309. The key pivot is 7323: above it bulls remain in control and 7519 is in play; below it a deeper pullback is possible, though not necessarily bearish long-term. No new entries planned until another sharp elevator-down sell sets up a fresh failed breakdown.",
-  "fetched_at": "2026-12-01T21:26:32.961384+00:00",
-  "source_hash": "1d7be9f708b8f7bb"
+  "notes": "Trader is holding a long runner from last Wednesday's 6992 failed-breakdown entry and doing nothing new unless price sells off hard. The key pivot is 7405: above it bulls remain in control and the next target is 7519; below it a deeper pullback is possible, though still not bearish unless 6994 breaks. No new trades are planned unless a sharp elevator-down sell creates a fresh failed-breakdown setup much lower.",
+  "fetched_at": "2026-12-02T21:05:55.522791+00:00",
+  "source_hash": "5f2937b87c1d376c"
 }
