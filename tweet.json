@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T19:34:28.516918+00:00",
-  "fetched_at_est": "2026-12-02T14:34:28.516918-05:00",
+  "fetched_at_utc": "2026-12-02T19:49:38.091558+00:00",
+  "fetched_at_est": "2026-12-02T14:49:38.091558-05:00",
   "last_new_level_added_at_est": "2026-12-02T12:37:10-05:00",
   "todays_new_levels": [
     {
@@ -257,6 +257,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7405, 7438, 7519) are morning-plan levels or reaffirmations; 7426 is a target reference not named with new-level language; 6994 is newsletter hindsight."
+    },
+    {
+      "tweet_id": "2128214760525353077",
+      "timestamp_utc": "2026-12-02T19:48:33.000Z",
+      "timestamp_est": "2026-12-02T14:48:33-05:00",
+      "tweet_text": "Note: Newsletter was just sent out with next set of entries. Continue riding runner for 7519. https://t.co/7twnt3JYf0",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7519 is already in the morning plan. Tweet is trade management (riding runner) and newsletter reference, no new actionable levels named."
     }
   ]
 }
