@@ -1,41 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T13:26:01.939378+00:00",
-  "fetched_at_est": "2026-12-02T08:26:01.939378-05:00",
+  "fetched_at_utc": "2026-12-02T13:46:18.888252+00:00",
+  "fetched_at_est": "2026-12-02T08:46:18.888252-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2127760342130278436",
-      "timestamp_utc": "2026-12-01T13:42:52.000Z",
-      "timestamp_est": "2026-12-01T08:42:52-05:00",
-      "tweet_text": "@CanesKL Never chase. I only trade when we go \"elevator down\" and then get a Failed Breakdown. You can usually tell its elevator down because you'll see panicked comments etc. Its a vertical drop that knifes every support with ease",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure strategy/methodology commentary explaining FBD trading approach. No specific price levels named or actionable triggers given.",
-      "reply_to": {
-        "tweet_id": "2127755383577969072",
-        "username": "CanesKL",
-        "text": "@AdamMancini4 I\u2019m just going to wait for 7323 level. I\u2019m so tired of chasing move up and getting dumped on.",
-        "created_at": "2026-12-01T13:23:09.000Z"
-      }
-    },
-    {
-      "tweet_id": "2127760541494210855",
-      "timestamp_utc": "2026-12-01T13:43:39.000Z",
-      "timestamp_est": "2026-12-01T08:43:39-05:00",
-      "tweet_text": "@jdswain3 @Chubi999 Its a shelf of 3 lows 7323/7315. Most the structure is at 23 though not 15, so I would use 23 there",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply referencing 7323/7315 shelf observation, not actionable naming language; 7323 is near morning plan levels and no trigger/entry/watch language used.",
-      "reply_to": {
-        "tweet_id": "2127756559509795001",
-        "username": "jdswain3",
-        "text": "@AdamMancini4 @Chubi999 Good morning Adam, I know your traveling so  you dont have much time...but why not a trap of 7315, Im just trying to learn how to fish and that was a area that stood out as a potential fbd",
-        "created_at": "2026-12-01T13:27:50.000Z"
-      }
-    },
     {
       "tweet_id": "2127772880490684432",
       "timestamp_utc": "2026-12-01T14:32:41.000Z",
