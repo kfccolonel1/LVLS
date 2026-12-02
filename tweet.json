@@ -1,25 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T14:42:03.833044+00:00",
-  "fetched_at_est": "2026-12-02T09:42:03.833044-05:00",
+  "fetched_at_utc": "2026-12-02T15:17:11.727822+00:00",
+  "fetched_at_est": "2026-12-02T10:17:11.727822-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2127783505463562434",
-      "timestamp_utc": "2026-12-01T15:14:54.000Z",
-      "timestamp_est": "2026-12-01T10:14:54-05:00",
-      "tweet_text": "More chop in #ES_F but there's 7405 tagged again and dipped. Three macro targets were given for the 6994 Failed Breakdown on Wednesday - one of the best longs of 2026. 7309 (bull/bear line), 7405 (hit 2x), 7519.\n\n7384=weak support (watch reclaims), 7351, 7323 big support below https://t.co/AGsAR63f0V",
-      "added_bull_levels": [
-        7384.0
-      ],
-      "added_bear_levels": [
-        7351.0,
-        7323.0
-      ],
-      "notes": "7384 named as 'weak support (watch reclaims)' and 7351/7323 named as 'big support below' \u2014 all actionable new levels not in morning plan."
-    },
     {
       "tweet_id": "2127792160909242615",
       "timestamp_utc": "2026-12-01T15:49:18.000Z",
