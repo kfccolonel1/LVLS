@@ -164,7 +164,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is holding a long runner from last Wednesday's 6992 failed-breakdown entry and doing nothing new unless price sells off hard. The key pivot is 7405: above it bulls remain in control and the next target is 7519; below it a deeper pullback is possible, though still not bearish unless 6994 breaks. No new trades are planned unless a sharp elevator-down sell creates a fresh failed-breakdown setup much lower.",
-  "fetched_at": "2026-12-02T21:05:55.522791+00:00",
-  "source_hash": "5f2937b87c1d376c"
+  "notes": "Trader is sitting on a runner from last Wednesday's 6992 long (up ~420 pts) and sees no need for new trades unless ES drops hard. He leans bullish toward 7519 as the next key target. The pivot is 7405: above it bulls stay in control and 7519 is in play; below it (especially losing 7375-80) a deeper pullback becomes likely, though it would not break the bull case unless 6994 fails.",
+  "fetched_at": "2026-12-02T21:16:21.486541+00:00",
+  "source_hash": "a76ae2bb93602bdf"
 }
