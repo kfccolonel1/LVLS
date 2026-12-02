@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-02T15:47:44.597577+00:00",
-  "fetched_at_est": "2026-12-02T10:47:44.597577-05:00",
+  "fetched_at_utc": "2026-12-02T15:52:56.344474+00:00",
+  "fetched_at_est": "2026-12-02T10:52:56.344474-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2127792160909242615",
-      "timestamp_utc": "2026-12-01T15:49:18.000Z",
-      "timestamp_est": "2026-12-01T10:49:18-05:00",
-      "tweet_text": "There's 7405 hit for 3rd time in #ES_F. Big picture, 6994 Failed Breakdown Wednesday got us long (given in newsletter) and we are +400. 7309 bull/bear line (hit), 7405 (hit), 7519 targets\n\n7384 support today. Just posted reclaims trigger us up, we got it. 7424, 7457, 7519 next https://t.co/3yd2ZUTKjz",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (6994, 7309, 7405, 7384, 7424, 7457, 7519) are either morning-plan levels or observations of price action/trade management. No new actionable levels introduced."
-    },
     {
       "tweet_id": "2127794022236164118",
       "timestamp_utc": "2026-12-01T15:56:42.000Z",
@@ -314,6 +305,15 @@
         "text": "@AdamMancini4 low vol grind into the 7519 magnet",
         "created_at": "2026-12-02T15:32:21.000Z"
       }
+    },
+    {
+      "tweet_id": "2128154646141194371",
+      "timestamp_utc": "2026-12-02T15:49:41.000Z",
+      "timestamp_est": "2026-12-02T10:49:41-05:00",
+      "tweet_text": "We are glued to the 7405 level. Remember from newsletter after a big macro Failed Breakdown (6994 last Wednesday that got us long), #ES_F begins to backtest shelves that failed during the downtrend. There were three. 7309 (recovered), 7405 (here), and 7519 is the final remaining https://t.co/CQG7LlzwDm",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7405, 7309, 7519, and 6994 all appear in morning plan or are historical references/observations of price action, not new actionable levels."
     }
   ]
 }
