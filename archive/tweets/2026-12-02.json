@@ -151,5 +151,17 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a newsletter link with no price levels named or actionable language of any kind."
+  },
+  {
+    "tweet_id": "2128181695115640852",
+    "timestamp_est": "2026-12-02T12:37:10-05:00",
+    "timestamp_utc": "2026-12-02T17:37:10.000Z",
+    "tweet_text": "Keep riding the runner in #ES_F. Today's targets for the 7405 reclaim were 7426, 7438 (the ceiling so far) then we can head up to 7457, then 7519 which is the next big magnet on the upside. On a macro basis, longs still working from the 6994 Failed Breakdown 1 week ago today. https://t.co/JBwtZv5YRn",
+    "added_bull_levels": [
+      7426.0,
+      7457.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7426 and 7457 named as upside targets ('targets...then we can head up to') not in morning plan; 7438/7519 are morning-plan levels, ignored."
   }
 ]
