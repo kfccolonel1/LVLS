@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-03T13:57:16.227517+00:00",
-  "fetched_at_est": "2026-12-03T08:57:16.227517-05:00",
+  "fetched_at_utc": "2026-12-03T14:02:21.954935+00:00",
+  "fetched_at_est": "2026-12-03T09:02:21.954935-05:00",
   "last_new_level_added_at_est": "2026-12-03T07:57:03-05:00",
   "todays_new_levels": [
     {
@@ -14,24 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2128126979287499164",
-      "timestamp_utc": "2026-12-02T13:59:45.000Z",
-      "timestamp_est": "2026-12-02T08:59:45-05:00",
-      "tweet_text": "Little to do &amp; after last weeks monster 6994 Failed breakdown long from newsletter AND bulls recovering 7309 (the bull/bear line) which was my target bulls are relentlessly in control. Today's targets were 7426 (hit), 7438 (hit). 7455, 7474, 7519 next. 7519=magnet\n\n7405=support https://t.co/BCsadH9djK",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7426, 7438, 7455, 7474, 7519, 7405) are either morning-plan levels or hit-target observations. No genuinely new actionable levels introduced."
-    },
-    {
-      "tweet_id": "2128127012652949791",
-      "timestamp_utc": "2026-12-02T13:59:53.000Z",
-      "timestamp_est": "2026-12-02T08:59:53-05:00",
-      "tweet_text": "https://t.co/XYfZW4OyK5",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a URL with no extractable text or price levels to analyze."
-    },
     {
       "tweet_id": "2128146956841054351",
       "timestamp_utc": "2026-12-02T15:19:08.000Z",
