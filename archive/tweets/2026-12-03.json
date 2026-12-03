@@ -1,0 +1,13 @@
+[
+  {
+    "tweet_id": "2128473588936106485",
+    "timestamp_est": "2026-12-03T07:57:03-05:00",
+    "timestamp_utc": "2026-12-03T12:57:03.000Z",
+    "tweet_text": "Finally a little volatility to work with in #ES_F. Last evening at 920AM, we got another Failed Breakdown. Per newsletter, 7380 Failed Breakdown was actionable. We swept it, ran to 7420 for 40 points, then dipped\n\nPlan: 7323 reclaims see 7334, 7342, 7375-80. 7309, 7295, 7255 https://t.co/WPM13IqqNx",
+    "added_bull_levels": [
+      7334.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7334 is explicitly named as a bull target on 7323 reclaim \u2014 not in morning plan. 7342/7375-80/7309/7295/7255 are all morning-plan levels."
+  }
+]
