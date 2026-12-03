@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-03T13:16:42.501392+00:00",
-  "fetched_at_est": "2026-12-03T08:16:42.501392-05:00",
+  "fetched_at_utc": "2026-12-03T13:21:52.672337+00:00",
+  "fetched_at_est": "2026-12-03T08:21:52.672337-05:00",
   "last_new_level_added_at_est": "2026-12-03T07:57:03-05:00",
   "todays_new_levels": [
     {
@@ -14,21 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2128117267023921575",
-      "timestamp_utc": "2026-12-02T13:21:09.000Z",
-      "timestamp_est": "2026-12-02T08:21:09-05:00",
-      "tweet_text": "@DASreplay I discuss my whole methodology in the newsletter",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a conversational reply directing user to newsletter; no price levels named or actionable signals given.",
-      "reply_to": {
-        "tweet_id": "2128110902008570139",
-        "username": "DASreplay",
-        "text": "@AdamMancini4 How long did price need back above 6994 before you called it failed?",
-        "created_at": "2026-12-02T12:55:52.000Z"
-      }
-    },
     {
       "tweet_id": "2128117498914513001",
       "timestamp_utc": "2026-12-02T13:22:04.000Z",
