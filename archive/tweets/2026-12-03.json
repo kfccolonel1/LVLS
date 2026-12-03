@@ -65,5 +65,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a casual social reply with no price levels, no actionable language, and no naming of any level whatsoever."
+  },
+  {
+    "tweet_id": "2128512562362974681",
+    "timestamp_est": "2026-12-03T10:31:55-05:00",
+    "timestamp_utc": "2026-12-03T15:31:55.000Z",
+    "tweet_text": "Today was perfect in #ES_F: In yesterday's newsletter and free here at 7:57AM I posted the long: The 7323 reclaim. We recovered 5 minutes later. Targets were 7334, 7342, 7375-80. All hit\n\nBonus today are 7405, 7426, 7438. Then we head to 7519 which remains the macro/swing target https://t.co/URjPOaefcq",
+    "added_bull_levels": [
+      7426.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7426 is newly named as a bonus bull target not in the morning plan. 7405 and 7438 are morning-plan levels (7405.0, 7437.0); 7519 is also in the morning plan."
   }
 ]
