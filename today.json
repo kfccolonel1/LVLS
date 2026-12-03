@@ -1,14 +1,14 @@
 {
-  "session_date": "2026-12-03",
-  "daily_pivot": 7405.0,
+  "session_date": "2026-12-04",
+  "daily_pivot": 7375,
   "regime_hint": "C4",
   "significant_lows": [
     7405.0,
     7377.5,
-    7342.0,
+    7355.0,
     7323.0,
     7309.0,
-    7295.0,
+    7282.0,
     7255.0,
     7215.0,
     7185.0,
@@ -27,6 +27,10 @@
     6858.0
   ],
   "bull_levels": [
+    {
+      "price": 7423.0,
+      "major": true
+    },
     {
       "price": 7437.0,
       "major": true
@@ -82,7 +86,7 @@
       "major": true
     },
     {
-      "price": 7342.0,
+      "price": 7355.0,
       "major": true
     },
     {
@@ -94,7 +98,7 @@
       "major": true
     },
     {
-      "price": 7295.0,
+      "price": 7282.0,
       "major": true
     },
     {
@@ -164,7 +168,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is holding a long runner from last Wednesday's 6992 failed breakdown that has already gained 400+ points. He leans bullish and is simply waiting for price to reach 7519 as the next target. No new trades are planned unless ES sells off hard and sets up another failed breakdown. The key level is 7405: above it bulls remain in control and 7519 is in reach; below it and especially under 7375-80, a deeper pullback becomes likely.",
-  "fetched_at": "2026-12-02T21:56:15.925979+00:00",
-  "source_hash": "9a8d1407e515c9b7"
+  "notes": "Trader is long from prior entries and holding a runner. He leans bullish as long as 7375-80 holds, expecting a move toward 7438, 7474, and eventually 7519. The key pivot is 7375-80: above it bulls stay in control and higher prices are favored; losing it opens risk toward 7355 and 7323. No new trades planned unless ES drops sharply and sets up a fresh failed breakdown near 7323 or lower.",
+  "fetched_at": "2026-12-03T23:00:23.433825+00:00",
+  "source_hash": "29b8bca5c352f37b"
 }
