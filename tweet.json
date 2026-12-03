@@ -1,9 +1,9 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-03T14:02:21.954935+00:00",
-  "fetched_at_est": "2026-12-03T09:02:21.954935-05:00",
-  "last_new_level_added_at_est": "2026-12-03T07:57:03-05:00",
+  "fetched_at_utc": "2026-12-03T14:47:29.236751+00:00",
+  "fetched_at_est": "2026-12-03T09:47:29.236751-05:00",
+  "last_new_level_added_at_est": "2026-12-03T09:45:31-05:00",
   "todays_new_levels": [
     {
       "price": 7334.0,
@@ -11,6 +11,13 @@
       "added_at_est": "2026-12-03T07:57:03-05:00",
       "expires_at_est": "2026-12-03T15:57:03-05:00",
       "from_tweet_id": "2128473588936106485"
+    },
+    {
+      "price": 7426.0,
+      "side": "bull",
+      "added_at_est": "2026-12-03T09:45:31-05:00",
+      "expires_at_est": "2026-12-03T17:45:31-05:00",
+      "from_tweet_id": "2128500885378773224"
     }
   ],
   "updates": [
@@ -183,6 +190,47 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7323, 7334, 7342, 7375-80) are reaffirmations of morning plan levels or prior targets; no new actionable levels named."
+    },
+    {
+      "tweet_id": "2128500885378773224",
+      "timestamp_utc": "2026-12-03T14:45:31.000Z",
+      "timestamp_est": "2026-12-03T09:45:31-05:00",
+      "tweet_text": "Very easy work today in #ES_F. The daily long was posted at 7:57AM: The 7323 reclaim. We reclaimed minutes later. Targets given for this trade were 7334, 7342, 7375-80. All targets complete. Now, just ride runner.\n\n7405, 7426, 7438 are bonus today. 7375-80 is the bull/bear line https://t.co/Nz51dNdeqq",
+      "added_bull_levels": [
+        7426.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7426 named as bonus level not in morning plan; 7405 and 7438 are morning-plan levels (7405, 7437). 7375-80 reaffirms 7377.5. Only 7426 is genuinely new."
+    },
+    {
+      "tweet_id": "2128501049396973800",
+      "timestamp_utc": "2026-12-03T14:46:10.000Z",
+      "timestamp_est": "2026-12-03T09:46:10-05:00",
+      "tweet_text": "@altalphafund Not very often. I wait sometimes a week for a planned, high quality Failed Breakdown. I don't short, I don't chase rallies, I don't trade chop.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices mentioned at all; tweet is a conversational explanation of trading philosophy/methodology with zero actionable levels.",
+      "reply_to": {
+        "tweet_id": "2128487232332013939",
+        "username": "altalphafund",
+        "text": "@AdamMancini4 You ever lose money?",
+        "created_at": "2026-12-03T13:51:16.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128501213607973136",
+      "timestamp_utc": "2026-12-03T14:46:49.000Z",
+      "timestamp_est": "2026-12-03T09:46:49-05:00",
+      "tweet_text": "@RogerDeReu Good stuff!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a casual social reply with no price levels, no actionable language, and no naming of any level whatsoever.",
+      "reply_to": {
+        "tweet_id": "2128492299248357700",
+        "username": "RogerDeReu",
+        "text": "Ok, so I misplayed @AdamMancini4 (paid newsletter) entries but I held fast with appropriate stops and came out green\n\nRiding my runner\n\nES Futures Trading https://t.co/53Auoz6Uaq",
+        "created_at": "2026-12-03T14:11:24.000Z"
+      }
     }
   ]
 }
