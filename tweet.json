@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-03T17:38:53.450220+00:00",
-  "fetched_at_est": "2026-12-03T12:38:53.450220-05:00",
+  "fetched_at_utc": "2026-12-03T17:54:00.161185+00:00",
+  "fetched_at_est": "2026-12-03T12:54:00.161185-05:00",
   "last_new_level_added_at_est": "2026-12-03T09:45:31-05:00",
   "todays_new_levels": [
     {
@@ -191,6 +191,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7323, 7342, 7375-80, 7405, 7519) are morning-plan levels or hindsight trade recap. 7426 is a target reference, not a newly named actionable level."
+    },
+    {
+      "tweet_id": "2128547660382826680",
+      "timestamp_utc": "2026-12-03T17:51:23.000Z",
+      "timestamp_est": "2026-12-03T12:51:23-05:00",
+      "tweet_text": "Let  the runner work and we are +100 points on this long today. As always, the 7323 long was given in advance (free here at 757AM and in newsletter) in #ES_F. Main target was 7375-80, above which bulls retake control for a rip. 7405, 7426, 7438, 7519 bonus. 7519=swing target https://t.co/KzYierRAbI",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7323, 7405, 7438, 7519 are morning-plan levels; 7375-80 midpoint ~7377.5 also in plan; 7426 is a bonus reference, no naming language for a new actionable level."
     }
   ]
 }
