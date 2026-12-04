@@ -178,5 +178,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about timing near close; no price levels named, no actionable language, no new levels introduced."
+  },
+  {
+    "tweet_id": "2128937944149074384",
+    "timestamp_est": "2026-12-04T14:42:14-05:00",
+    "timestamp_utc": "2026-12-04T19:42:14.000Z",
+    "tweet_text": "NOTE: Newsletter sent out early with triggers for Monday and downside supports. Watch this region though. 7342 is the next big resistance to the upside and recovery there is also actionable back to 7375-80.",
+    "added_bull_levels": [
+      7342.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7342 explicitly named as 'next big resistance' with actionable recovery trigger \u2014 not in morning plan. 7375-80 midpoint ~7377.5 is already a published level."
   }
 ]
