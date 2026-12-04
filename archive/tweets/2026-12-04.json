@@ -142,5 +142,32 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet about RSI indicator usage; no price levels mentioned or implied."
+  },
+  {
+    "tweet_id": "2128912995837468952",
+    "timestamp_est": "2026-12-04T13:03:06-05:00",
+    "timestamp_utc": "2026-12-04T18:03:06.000Z",
+    "tweet_text": "@TimePriceAction Megaphone support is at 7150ish now. Structure is extremely bullish especially if we see more red (more red = more upside)",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7150ish is a casual conversational reference/observation, not an actionable named level; also near existing plan level 7151. No naming language used."
+  },
+  {
+    "tweet_id": "2128913323509039590",
+    "timestamp_est": "2026-12-04T13:04:24-05:00",
+    "timestamp_utc": "2026-12-04T18:04:24.000Z",
+    "tweet_text": "Note: Not much left to do today, but watch for reclaims of 7316/7323 if we get it. Otherwise, all remaining entries are in newsletter",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7323 is a morning-plan level; 7316 is a minor variant/reaffirmation of 7309/7323 cluster, no explicit new actionable naming language for a genuinely new level."
+  },
+  {
+    "tweet_id": "2128913378244718646",
+    "timestamp_est": "2026-12-04T13:04:37-05:00",
+    "timestamp_utc": "2026-12-04T18:04:37.000Z",
+    "tweet_text": "@noonelikeme81 I don't expect anything, I just react to triggers",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about trading philosophy; no price levels named or actionable triggers identified."
   }
 ]
