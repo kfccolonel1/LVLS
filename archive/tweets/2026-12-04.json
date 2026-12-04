@@ -43,5 +43,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply about trade frequency, no price levels mentioned at all."
+  },
+  {
+    "tweet_id": "2128870751398723879",
+    "timestamp_est": "2026-12-04T10:15:14-05:00",
+    "timestamp_utc": "2026-12-04T15:15:14.000Z",
+    "tweet_text": "Finally a nice vol spike in #ES_F and this market remains about 7323 only. Yesterday at 757AM I posted the 7323 reclaim and it paid out for +100. Overnight, we got it again for +75. We just swept it again. Its more dangerous now so lock gains\n\n7333, 7342, 7355, 7375-80 upside https://t.co/UhEV9bO3W0",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7323/7355/7375 are morning-plan levels; 7333 and 7342 appear in an upside list without explicit naming language; tweet is trade management/recap, no new actionable levels."
+  },
+  {
+    "tweet_id": "2128871047319400454",
+    "timestamp_est": "2026-12-04T10:16:24-05:00",
+    "timestamp_utc": "2026-12-04T15:16:24.000Z",
+    "tweet_text": "Note: To changes to downside newsletter entries or supports. I won't be posting as many levels/entries here publically",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a meta-commentary about posting frequency and policy change, no actionable price levels named."
   }
 ]
