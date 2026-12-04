@@ -169,5 +169,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about trading philosophy; no price levels named or actionable triggers identified."
+  },
+  {
+    "tweet_id": "2128918847851835664",
+    "timestamp_est": "2026-12-04T13:26:21-05:00",
+    "timestamp_utc": "2026-12-04T18:26:21.000Z",
+    "tweet_text": "@Jbuehler777 Getting near the close now so hopefully makes a clear decision soon!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about timing near close; no price levels named, no actionable language, no new levels introduced."
   }
 ]
