@@ -88,5 +88,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply, no price levels named or referenced at all."
+  },
+  {
+    "tweet_id": "2128882038510092681",
+    "timestamp_est": "2026-12-04T11:00:05-05:00",
+    "timestamp_utc": "2026-12-04T16:00:05.000Z",
+    "tweet_text": "@tradivate @ashwagamma Nothing good for 100 points down",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply mentioning '100 points down' as distance commentary, not an actionable price level."
   }
 ]
