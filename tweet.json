@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-04T19:44:41.695854+00:00",
-  "fetched_at_est": "2026-12-04T14:44:41.695854-05:00",
+  "fetched_at_utc": "2026-12-04T20:07:25.964191+00:00",
+  "fetched_at_est": "2026-12-04T15:07:25.964191-05:00",
   "last_new_level_added_at_est": "2026-12-04T14:42:14-05:00",
   "todays_new_levels": [
     {
@@ -276,6 +276,21 @@
       ],
       "added_bear_levels": [],
       "notes": "7342 explicitly named as 'next big resistance' with actionable recovery trigger \u2014 not in morning plan. 7375-80 midpoint ~7377.5 is already a published level."
+    },
+    {
+      "tweet_id": "2128944179359134035",
+      "timestamp_utc": "2026-12-04T20:07:00.000Z",
+      "timestamp_est": "2026-12-04T15:07:00-05:00",
+      "tweet_text": "@creditriskVP @TimePriceAction Its the big green structure in the newsletter chart. Its a massive macro pattern (need to zoom out alot more). Not very relevant at all for day trading",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about a macro chart pattern; no price named, no actionable level, no naming language present.",
+      "reply_to": {
+        "tweet_id": "2128929165919265105",
+        "username": "creditriskVP",
+        "text": "@TimePriceAction @AdamMancini4 Help... i'm  a new newsletter subscriber and looking back to Adams postings. can you tell me approx. when the most recent megaphone was posted? did you actually duplicate the graph on your chart....I did the levels on my charting... thought i'd share-&gt; https://t.co/Q9jLdJiSWu",
+        "created_at": "2026-12-04T19:07:21.000Z"
+      }
     }
   ]
 }
