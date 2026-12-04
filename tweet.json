@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-04T13:51:09.604943+00:00",
-  "fetched_at_est": "2026-12-04T08:51:09.604943-05:00",
+  "fetched_at_utc": "2026-12-04T14:31:17.096638+00:00",
+  "fetched_at_est": "2026-12-04T09:31:17.096638-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -147,6 +147,36 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7323, 7375, 7391, 7405, 7423, 7437, 7472, 7519, 7355) are morning plan levels or observations/reaffirmations; no new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2128858812870250799",
+      "timestamp_utc": "2026-12-04T14:27:47.000Z",
+      "timestamp_est": "2026-12-04T09:27:47-05:00",
+      "tweet_text": "@z3e8n661 Its close enough. Sometimes we double bottom instead of a flush but can treat the entry the same",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to user about double bottom vs flush \u2014 conversational trade management comment, no specific price named or actionable level introduced.",
+      "reply_to": {
+        "tweet_id": "2128854733548908776",
+        "username": "z3e8n661",
+        "text": "@AdamMancini4 Was wondering did we technically get the FBD last night as we didn't break 7315?  Is 1 7316 low close enough?",
+        "created_at": "2026-12-04T14:11:35.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128858957443674190",
+      "timestamp_utc": "2026-12-04T14:28:22.000Z",
+      "timestamp_est": "2026-12-04T09:28:22-05:00",
+      "tweet_text": "@Sparklygigi007 Sounds about right! 1-2 per day. More in downtrends, less in uptrends",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply about trade frequency, no price levels mentioned at all.",
+      "reply_to": {
+        "tweet_id": "2128851349442003362",
+        "username": "Sparklygigi007",
+        "text": "@AdamMancini4 Good Morning Adam\ud83c\udf38\ud83d\ude0a\ud83c\udf38\n\nJust thought I'd share: I've tracked every FBD in your NL Trade Recap section for exactly 1 year today, starting from December 5th 2025. \n\nThere have been 438 FBD's, which averages out to 1.76 FBD's every trading day. \n\nThank you for everything you do!",
+        "created_at": "2026-12-04T13:58:08.000Z"
+      }
     }
   ]
 }
