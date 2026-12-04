@@ -1,26 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-04T13:05:45.085876+00:00",
-  "fetched_at_est": "2026-12-04T08:05:45.085876-05:00",
+  "fetched_at_utc": "2026-12-04T13:15:50.649254+00:00",
+  "fetched_at_est": "2026-12-04T08:15:50.649254-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2128478001683656967",
-      "timestamp_utc": "2026-12-03T13:14:35.000Z",
-      "timestamp_est": "2026-12-03T08:14:35-05:00",
-      "tweet_text": "@Bajwa_____ That was a fine entry. Stop as always goes a few points below the low. The only issue there is - as I discuss in newsletter - you ideally want to see momentum when entering. ES was stalled at 28 for 20mins. In the best case, you almost want to feel like you are chasing in because",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply tweet discussing entry technique and momentum concepts; no actionable price level named, only a casual '28' reference mid-sentence with no naming language.",
-      "reply_to": {
-        "tweet_id": "2128473922387726781",
-        "username": "Bajwa_____",
-        "text": "@AdamMancini4 Adam I took the 23 FBD when I saw price sticking above 28 for a couple of mins, any reason as to why that didn't work out? Would love to watch out for it the next time I take a FBD",
-        "created_at": "2026-12-03T12:58:22.000Z"
-      }
-    },
     {
       "tweet_id": "2128486035340525947",
       "timestamp_utc": "2026-12-03T13:46:30.000Z",
