@@ -70,5 +70,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet with no price levels mentioned at all \u2014 just a closing comment about the trading platform/week."
+  },
+  {
+    "tweet_id": "2128873322112762024",
+    "timestamp_est": "2026-12-04T10:25:27-05:00",
+    "timestamp_utc": "2026-12-04T15:25:27.000Z",
+    "tweet_text": "@HagglundKirk @AsuraGod_LoL Three Failed Breakdowns at the same zone! Its quite rare usually they crack by now",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply observing price action ('Three Failed Breakdowns at the same zone') \u2014 no specific price named, no actionable level introduced."
   }
 ]
