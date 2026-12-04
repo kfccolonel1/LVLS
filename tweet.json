@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-04T17:56:00.314990+00:00",
-  "fetched_at_est": "2026-12-04T12:56:00.314990-05:00",
+  "fetched_at_utc": "2026-12-04T18:05:06.056106+00:00",
+  "fetched_at_est": "2026-12-04T13:05:06.056106-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -217,6 +217,45 @@
         "username": "Oh_Hi_Mark_99",
         "text": "@AdamMancini4 Great levels and NL as always Adam. I was curious if you have any other indicators you like to use on your chart on addition to your price levels and watch for FBD\u2019s. My trades have gotten incredibly more consistent since describing to your letter a month and a half ago. Thanks!",
         "created_at": "2026-12-04T17:41:48.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128912995837468952",
+      "timestamp_utc": "2026-12-04T18:03:06.000Z",
+      "timestamp_est": "2026-12-04T13:03:06-05:00",
+      "tweet_text": "@TimePriceAction Megaphone support is at 7150ish now. Structure is extremely bullish especially if we see more red (more red = more upside)",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7150ish is a casual conversational reference/observation, not an actionable named level; also near existing plan level 7151. No naming language used.",
+      "reply_to": {
+        "tweet_id": "2128911925220380784",
+        "username": "TimePriceAction",
+        "text": "@AdamMancini4 Looks like a visit back back below the megaphone could be incoming.",
+        "created_at": "2026-12-04T17:58:50.000Z"
+      }
+    },
+    {
+      "tweet_id": "2128913323509039590",
+      "timestamp_utc": "2026-12-04T18:04:24.000Z",
+      "timestamp_est": "2026-12-04T13:04:24-05:00",
+      "tweet_text": "Note: Not much left to do today, but watch for reclaims of 7316/7323 if we get it. Otherwise, all remaining entries are in newsletter",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7323 is a morning-plan level; 7316 is a minor variant/reaffirmation of 7309/7323 cluster, no explicit new actionable naming language for a genuinely new level."
+    },
+    {
+      "tweet_id": "2128913378244718646",
+      "timestamp_utc": "2026-12-04T18:04:37.000Z",
+      "timestamp_est": "2026-12-04T13:04:37-05:00",
+      "tweet_text": "@noonelikeme81 I don't expect anything, I just react to triggers",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about trading philosophy; no price levels named or actionable triggers identified.",
+      "reply_to": {
+        "tweet_id": "2128912750470422608",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 Do you expect es to consolidate here then continue to push higher for Santa clause rally?",
+        "created_at": "2026-12-04T18:02:07.000Z"
       }
     }
   ]
