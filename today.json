@@ -174,7 +174,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans bullish, looking to buy dips via failed-breakdown setups. Key watch: 7316/7309 must hold \u2014 if ES flushes that zone and recovers, he will go long targeting 7375-80, then 7438, 7458, 7472, 7519. The daily pivot is 7309: above it bulls remain in control and the upside ladder opens; below it the picture weakens and he waits for a flush-and-recover before engaging.",
-  "fetched_at": "2026-12-06T22:26:29.323004+00:00",
-  "source_hash": "a16ef02b92ea86d0"
+  "notes": "Trader leans bullish, expecting ES to hold the 7309-7316 zone and then push up toward 7375-80, 7438, 7458, and 7519. He will wait for dips to flush key supports and recover them (Failed Breakdown setup) before going long\u2014no chasing. The daily pivot is 7309: above it bulls stay in control and higher targets come into play; below it the market is at risk of a deeper pullback toward 7282 and 7255.",
+  "fetched_at": "2026-12-06T22:46:55.178072+00:00",
+  "source_hash": "97ded4f213f95d10"
 }
