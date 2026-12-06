@@ -174,7 +174,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans bullish and expects ES to keep holding the 7309-7316 zone on any dips, then work higher toward 7375-80, 7438, 7458, and 7519. He will wait for a sharp sell-off (elevator down) into a key support, then only buy after price flushes below that support and snaps back above it (Failed Breakdown). The daily pivot is 7309: above it bulls stay in control and the upside targets remain in play; below it the structure weakens and a deeper pullback becomes likely.",
-  "fetched_at": "2026-12-06T21:05:33.422510+00:00",
-  "source_hash": "965dd93455215e0b"
+  "notes": "Trader leans bullish, expecting ES to hold the 7309-7316 zone on dips and then rally toward 7375-80, 7438, 7458, and 7519. He will wait for a sharp drop (elevator down) followed by a failed breakdown of 7307-7316 before going long. No directional trades unless that setup triggers. The daily pivot is 7309: above it bulls are in control and higher levels are the target; below it the market is in trouble and further weakness is likely.",
+  "fetched_at": "2026-12-06T21:26:00.725983+00:00",
+  "source_hash": "86a6cd7b134a9298"
 }
