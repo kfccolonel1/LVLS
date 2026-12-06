@@ -1,295 +1,69 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-04T20:07:25.964191+00:00",
-  "fetched_at_est": "2026-12-04T15:07:25.964191-05:00",
-  "last_new_level_added_at_est": "2026-12-04T14:42:14-05:00",
-  "todays_new_levels": [
-    {
-      "price": 7342.0,
-      "side": "bull",
-      "added_at_est": "2026-12-04T14:42:14-05:00",
-      "expires_at_est": "2026-12-04T22:42:14-05:00",
-      "from_tweet_id": "2128937944149074384"
-    }
-  ],
+  "fetched_at_utc": "2026-12-06T18:23:31.914264+00:00",
+  "fetched_at_est": "2026-12-06T13:23:31.914264-05:00",
+  "last_new_level_added_at_est": "",
+  "todays_new_levels": [],
   "updates": [
     {
-      "tweet_id": "2128833265343885789",
-      "timestamp_utc": "2026-12-04T12:46:16.000Z",
-      "timestamp_est": "2026-12-04T07:46:16-05:00",
-      "tweet_text": "Yesterday, we got paid 100 points on the 7323 Failed Breakdown in #ES_F given live at 7:57AM. Then overnight, we got it again (given in newsletter). Same drill everyday\n\nPlan today: 7375-80=support, 7355 below. 7391, 7405, 7423, 7437, 7519 are next up from here. Ride runner https://t.co/E27VZ4stKW",
+      "tweet_id": "2129287756786356692",
+      "timestamp_utc": "2026-12-05T18:52:16.000Z",
+      "timestamp_est": "2026-12-05T13:52:16-05:00",
+      "tweet_text": "@DiamondLeone 7225. From a bigger picture perspective that needs to hold this week for bulls to have a good Christmas",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "7375-80, 7355, 7391, 7405, 7423, 7437, 7519 all in morning plan or reaffirmations; 7323 is hindsight reference. No new actionable levels."
-    },
-    {
-      "tweet_id": "2128845860393882049",
-      "timestamp_utc": "2026-12-04T13:36:19.000Z",
-      "timestamp_est": "2026-12-04T08:36:19-05:00",
-      "tweet_text": "@Clauvins1 I only trade high quality Failed Breakdowns, but most readers don't want to wait as long as I do (If a trades not 95%+ win rate I don't even bother anymore)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No price levels mentioned at all; tweet is a conversational reply about trading philosophy and patience, no actionable levels named.",
+      "notes": "7225 is effectively 7223 from the morning plan (rounding), and the tweet is a conversational reply with big-picture context, not an actionable intraday level introduction.",
       "reply_to": {
-        "tweet_id": "2128842774795727242",
-        "username": "Clauvins1",
-        "text": "@AdamMancini4 Some levels you said were high risk? Why?",
-        "created_at": "2026-12-04T13:24:04.000Z"
+        "tweet_id": "2129243685359652886",
+        "username": "DiamondLeone",
+        "text": "@AdamMancini4 Do you mean 7325?",
+        "created_at": "2026-12-05T15:57:08.000Z"
       }
     },
     {
-      "tweet_id": "2128846211813896253",
-      "timestamp_utc": "2026-12-04T13:37:43.000Z",
-      "timestamp_est": "2026-12-04T08:37:43-05:00",
-      "tweet_text": "7323 zone has been a money printer in #ES_F. The 7323 reclaim was yesterday's long given at 757Am that paid out +100. Then overnight, we swept 7323 and recovered again. Little to do up here.\n\n7375-80=support (defending). 7391, 7405, 7423, 7437, 7472, 7519 next. 7355, 7323 below https://t.co/b0ax7VUXBf",
+      "tweet_id": "2129287890530120132",
+      "timestamp_utc": "2026-12-05T18:52:48.000Z",
+      "timestamp_est": "2026-12-05T13:52:48-05:00",
+      "tweet_text": "@Da_Sein_Dharma There are always multiple patterns. Megaphone inside a downtrend channel (in red) with a possible IHS forming over the last week or two",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (7323, 7375, 7391, 7405, 7423, 7437, 7472, 7519, 7355) are morning plan levels or observations/reaffirmations; no new actionable levels introduced."
-    },
-    {
-      "tweet_id": "2128858812870250799",
-      "timestamp_utc": "2026-12-04T14:27:47.000Z",
-      "timestamp_est": "2026-12-04T09:27:47-05:00",
-      "tweet_text": "@z3e8n661 Its close enough. Sometimes we double bottom instead of a flush but can treat the entry the same",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply to user about double bottom vs flush \u2014 conversational trade management comment, no specific price named or actionable level introduced.",
+      "notes": "Reply discussing chart patterns (megaphone, downtrend channel, IHS) with no specific actionable price levels named.",
       "reply_to": {
-        "tweet_id": "2128854733548908776",
-        "username": "z3e8n661",
-        "text": "@AdamMancini4 Was wondering did we technically get the FBD last night as we didn't break 7315?  Is 1 7316 low close enough?",
-        "created_at": "2026-12-04T14:11:35.000Z"
+        "tweet_id": "2129238787775697288",
+        "username": "Da_Sein_Dharma",
+        "text": "@AdamMancini4 You see a megaphone I see head and shoulders.",
+        "created_at": "2026-12-05T15:37:41.000Z"
       }
     },
     {
-      "tweet_id": "2128858957443674190",
-      "timestamp_utc": "2026-12-04T14:28:22.000Z",
-      "timestamp_est": "2026-12-04T09:28:22-05:00",
-      "tweet_text": "@Sparklygigi007 Sounds about right! 1-2 per day. More in downtrends, less in uptrends",
+      "tweet_id": "2129287987934499211",
+      "timestamp_utc": "2026-12-05T18:53:11.000Z",
+      "timestamp_est": "2026-12-05T13:53:11-05:00",
+      "tweet_text": "@JT9023714710131 January seasonally weak",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Conversational reply about trade frequency, no price levels mentioned at all.",
+      "notes": "Pure conversational/seasonal commentary reply. No price level named or actionable trigger mentioned.",
       "reply_to": {
-        "tweet_id": "2128851349442003362",
-        "username": "Sparklygigi007",
-        "text": "@AdamMancini4 Good Morning Adam\ud83c\udf38\ud83d\ude0a\ud83c\udf38\n\nJust thought I'd share: I've tracked every FBD in your NL Trade Recap section for exactly 1 year today, starting from December 5th 2025. \n\nThere have been 438 FBD's, which averages out to 1.76 FBD's every trading day. \n\nThank you for everything you do!",
-        "created_at": "2026-12-04T13:58:08.000Z"
+        "tweet_id": "2129249661345288638",
+        "username": "JT9023714710131",
+        "text": "@AdamMancini4 The lows will be back in early 2027",
+        "created_at": "2026-12-05T16:20:53.000Z"
       }
     },
     {
-      "tweet_id": "2128870751398723879",
-      "timestamp_utc": "2026-12-04T15:15:14.000Z",
-      "timestamp_est": "2026-12-04T10:15:14-05:00",
-      "tweet_text": "Finally a nice vol spike in #ES_F and this market remains about 7323 only. Yesterday at 757AM I posted the 7323 reclaim and it paid out for +100. Overnight, we got it again for +75. We just swept it again. Its more dangerous now so lock gains\n\n7333, 7342, 7355, 7375-80 upside https://t.co/UhEV9bO3W0",
+      "tweet_id": "2129288209402339722",
+      "timestamp_utc": "2026-12-05T18:54:04.000Z",
+      "timestamp_est": "2026-12-05T13:54:04-05:00",
+      "tweet_text": "@TetonTrader307 Loss of the purple massive uptrend channel more concerning if your a bull",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "7323/7355/7375 are morning-plan levels; 7333 and 7342 appear in an upside list without explicit naming language; tweet is trade management/recap, no new actionable levels."
-    },
-    {
-      "tweet_id": "2128871047319400454",
-      "timestamp_utc": "2026-12-04T15:16:24.000Z",
-      "timestamp_est": "2026-12-04T10:16:24-05:00",
-      "tweet_text": "Note: To changes to downside newsletter entries or supports. I won't be posting as many levels/entries here publically",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a meta-commentary about posting frequency and policy change, no actionable price levels named."
-    },
-    {
-      "tweet_id": "2128871877418561996",
-      "timestamp_utc": "2026-12-04T15:19:42.000Z",
-      "timestamp_est": "2026-12-04T10:19:42-05:00",
-      "tweet_text": "@ashwagamma Doesn't get cleaner! Platform closed for the week now",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply tweet with no price levels mentioned at all \u2014 just a closing comment about the trading platform/week.",
+      "notes": "No price named at all; purely directional/structural commentary about a trend channel with no actionable level cited.",
       "reply_to": {
-        "tweet_id": "2128871430330941857",
-        "username": "ashwagamma",
-        "text": "@AdamMancini4 Nice! The market felt bad i missed 23 reclaim, offered it picture perfect precisely off NL 09 zone \ud83e\udee1\ud83e\udee1\ud83d\ude05",
-        "created_at": "2026-12-04T15:17:56.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128873322112762024",
-      "timestamp_utc": "2026-12-04T15:25:27.000Z",
-      "timestamp_est": "2026-12-04T10:25:27-05:00",
-      "tweet_text": "@HagglundKirk @AsuraGod_LoL Three Failed Breakdowns at the same zone! Its quite rare usually they crack by now",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply observing price action ('Three Failed Breakdowns at the same zone') \u2014 no specific price named, no actionable level introduced.",
-      "reply_to": {
-        "tweet_id": "2128871935857590583",
-        "username": "HagglundKirk",
-        "text": "@AsuraGod_LoL @AdamMancini4 If you didn't make money off 7323 this week, seek a new hobby.",
-        "created_at": "2026-12-04T15:19:56.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128877062538625303",
-      "timestamp_utc": "2026-12-04T15:40:18.000Z",
-      "timestamp_est": "2026-12-04T10:40:18-05:00",
-      "tweet_text": "@tradivate @ashwagamma It doesn't matter to me if it does or doesn't. I just take my points out",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply, no price levels named or referenced at all.",
-      "reply_to": {
-        "tweet_id": "2128874279982792997",
-        "username": "tradivate",
-        "text": "@AdamMancini4 @ashwagamma The day is just getting started. Are you basically guaranteeing that the lows won\u2019t get taken out?",
-        "created_at": "2026-12-04T15:29:15.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128882038510092681",
-      "timestamp_utc": "2026-12-04T16:00:05.000Z",
-      "timestamp_est": "2026-12-04T11:00:05-05:00",
-      "tweet_text": "@tradivate @ashwagamma Nothing good for 100 points down",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply mentioning '100 points down' as distance commentary, not an actionable price level.",
-      "reply_to": {
-        "tweet_id": "2128881559818346924",
-        "username": "tradivate",
-        "text": "@AdamMancini4 @ashwagamma Yes, but if we somehow end up lower I\u2019m sure you will take another high quality trade",
-        "created_at": "2026-12-04T15:58:11.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128882683782566322",
-      "timestamp_utc": "2026-12-04T16:02:39.000Z",
-      "timestamp_est": "2026-12-04T11:02:39-05:00",
-      "tweet_text": "This market is all about 7323 as I've said for two days. Yesterday's long was the 7323 reclaim, which paid us +100 points. Overnight, we got it again for +75. This morning, we got it again to 7333, 7342 targets. 7375-80 is the bull/bear line now.\n\nRide runner for any bonus https://t.co/29bnQuh0Mz",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7323, 7375, 7377.5 are all morning-plan levels; 7333/7342 are trade management targets from an active trade, not newly named actionable levels."
-    },
-    {
-      "tweet_id": "2128885647049924821",
-      "timestamp_utc": "2026-12-04T16:14:25.000Z",
-      "timestamp_est": "2026-12-04T11:14:25-05:00",
-      "tweet_text": "@chris4eye If we got the 7225ish Failed Breakdown I'd take that one today (assuming this zone fails, its still holding though)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7225 is a casual conversational reply with conditional 'ish' qualifier, not a firm actionable level naming. No explicit naming language used.",
-      "reply_to": {
-        "tweet_id": "2128883093654093833",
-        "username": "chris4eye",
-        "text": "@AdamMancini4 If we start an elevator down will you wait for Sunday longs as ES likes to close red on Friday and squeeze Sunday",
-        "created_at": "2026-12-04T16:04:16.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128899584319799527",
-      "timestamp_utc": "2026-12-04T17:09:48.000Z",
-      "timestamp_est": "2026-12-04T12:09:48-05:00",
-      "tweet_text": "Bulls holding where they need to in #ES_F and as stated - its all about 7323/7309. We reclaimed yesterday morning for +100, we reclaimed overnight for +75 and we reclaimed this morning to 7333, 7342 targets.\n\n7375-80 next big one and above there we can head to 7420+ again https://t.co/guAp4gimVk",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7323, 7309, 7375-80, 7420) are morning-plan levels or reaffirmations; 7333/7342 are observations of targets hit, not new actionable levels."
-    },
-    {
-      "tweet_id": "2128909594680578479",
-      "timestamp_utc": "2026-12-04T17:49:35.000Z",
-      "timestamp_est": "2026-12-04T12:49:35-05:00",
-      "tweet_text": "The past few days have been clean, highly lucrative trading all centered around 7323. We are now into chop though, so just protect gains. Its all about 7323-09. We reclaiming yesterday for +100, we reclaimed overnight for +75, we reclaimed this morning to 7342 target\n\nSame lvls https://t.co/4xXiRMawPY",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All mentioned prices (7323, 7309, 7342) are morning-plan levels or observations of price action/targets already hit. 'Same lvls' confirms no new levels added."
-    },
-    {
-      "tweet_id": "2128909815539728657",
-      "timestamp_utc": "2026-12-04T17:50:27.000Z",
-      "timestamp_est": "2026-12-04T12:50:27-05:00",
-      "tweet_text": "@Oh_Hi_Mark_99 Appreciate the subscribe! I use an RSI but thats it.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply tweet about RSI indicator usage; no price levels mentioned or implied.",
-      "reply_to": {
-        "tweet_id": "2128907636561342810",
-        "username": "Oh_Hi_Mark_99",
-        "text": "@AdamMancini4 Great levels and NL as always Adam. I was curious if you have any other indicators you like to use on your chart on addition to your price levels and watch for FBD\u2019s. My trades have gotten incredibly more consistent since describing to your letter a month and a half ago. Thanks!",
-        "created_at": "2026-12-04T17:41:48.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128912995837468952",
-      "timestamp_utc": "2026-12-04T18:03:06.000Z",
-      "timestamp_est": "2026-12-04T13:03:06-05:00",
-      "tweet_text": "@TimePriceAction Megaphone support is at 7150ish now. Structure is extremely bullish especially if we see more red (more red = more upside)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7150ish is a casual conversational reference/observation, not an actionable named level; also near existing plan level 7151. No naming language used.",
-      "reply_to": {
-        "tweet_id": "2128911925220380784",
-        "username": "TimePriceAction",
-        "text": "@AdamMancini4 Looks like a visit back back below the megaphone could be incoming.",
-        "created_at": "2026-12-04T17:58:50.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128913323509039590",
-      "timestamp_utc": "2026-12-04T18:04:24.000Z",
-      "timestamp_est": "2026-12-04T13:04:24-05:00",
-      "tweet_text": "Note: Not much left to do today, but watch for reclaims of 7316/7323 if we get it. Otherwise, all remaining entries are in newsletter",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7323 is a morning-plan level; 7316 is a minor variant/reaffirmation of 7309/7323 cluster, no explicit new actionable naming language for a genuinely new level."
-    },
-    {
-      "tweet_id": "2128913378244718646",
-      "timestamp_utc": "2026-12-04T18:04:37.000Z",
-      "timestamp_est": "2026-12-04T13:04:37-05:00",
-      "tweet_text": "@noonelikeme81 I don't expect anything, I just react to triggers",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about trading philosophy; no price levels named or actionable triggers identified.",
-      "reply_to": {
-        "tweet_id": "2128912750470422608",
-        "username": "noonelikeme81",
-        "text": "@AdamMancini4 Do you expect es to consolidate here then continue to push higher for Santa clause rally?",
-        "created_at": "2026-12-04T18:02:07.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128918847851835664",
-      "timestamp_utc": "2026-12-04T18:26:21.000Z",
-      "timestamp_est": "2026-12-04T13:26:21-05:00",
-      "tweet_text": "@Jbuehler777 Getting near the close now so hopefully makes a clear decision soon!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about timing near close; no price levels named, no actionable language, no new levels introduced.",
-      "reply_to": {
-        "tweet_id": "2128915461240914306",
-        "username": "Jbuehler777",
-        "text": "@AdamMancini4 Let's see if we reclaim 7309 or break down..\n\nI think reclaim..",
-        "created_at": "2026-12-04T18:12:53.000Z"
-      }
-    },
-    {
-      "tweet_id": "2128937944149074384",
-      "timestamp_utc": "2026-12-04T19:42:14.000Z",
-      "timestamp_est": "2026-12-04T14:42:14-05:00",
-      "tweet_text": "NOTE: Newsletter sent out early with triggers for Monday and downside supports. Watch this region though. 7342 is the next big resistance to the upside and recovery there is also actionable back to 7375-80.",
-      "added_bull_levels": [
-        7342.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7342 explicitly named as 'next big resistance' with actionable recovery trigger \u2014 not in morning plan. 7375-80 midpoint ~7377.5 is already a published level."
-    },
-    {
-      "tweet_id": "2128944179359134035",
-      "timestamp_utc": "2026-12-04T20:07:00.000Z",
-      "timestamp_est": "2026-12-04T15:07:00-05:00",
-      "tweet_text": "@creditriskVP @TimePriceAction Its the big green structure in the newsletter chart. Its a massive macro pattern (need to zoom out alot more). Not very relevant at all for day trading",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about a macro chart pattern; no price named, no actionable level, no naming language present.",
-      "reply_to": {
-        "tweet_id": "2128929165919265105",
-        "username": "creditriskVP",
-        "text": "@TimePriceAction @AdamMancini4 Help... i'm  a new newsletter subscriber and looking back to Adams postings. can you tell me approx. when the most recent megaphone was posted? did you actually duplicate the graph on your chart....I did the levels on my charting... thought i'd share-&gt; https://t.co/Q9jLdJiSWu",
-        "created_at": "2026-12-04T19:07:21.000Z"
+        "tweet_id": "2129227443944743231",
+        "username": "TetonTrader307",
+        "text": "@AdamMancini4 Those red lines make me a little nervous",
+        "created_at": "2026-12-05T14:52:36.000Z"
       }
     }
   ]
