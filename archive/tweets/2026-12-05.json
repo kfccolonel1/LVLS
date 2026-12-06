@@ -1,0 +1,38 @@
+[
+  {
+    "tweet_id": "2129287756786356692",
+    "timestamp_est": "2026-12-05T13:52:16-05:00",
+    "timestamp_utc": "2026-12-05T18:52:16.000Z",
+    "tweet_text": "@DiamondLeone 7225. From a bigger picture perspective that needs to hold this week for bulls to have a good Christmas",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7225 is effectively 7223 from the morning plan (rounding), and the tweet is a conversational reply with big-picture context, not an actionable intraday level introduction."
+  },
+  {
+    "tweet_id": "2129287890530120132",
+    "timestamp_est": "2026-12-05T13:52:48-05:00",
+    "timestamp_utc": "2026-12-05T18:52:48.000Z",
+    "tweet_text": "@Da_Sein_Dharma There are always multiple patterns. Megaphone inside a downtrend channel (in red) with a possible IHS forming over the last week or two",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply discussing chart patterns (megaphone, downtrend channel, IHS) with no specific actionable price levels named."
+  },
+  {
+    "tweet_id": "2129287987934499211",
+    "timestamp_est": "2026-12-05T13:53:11-05:00",
+    "timestamp_utc": "2026-12-05T18:53:11.000Z",
+    "tweet_text": "@JT9023714710131 January seasonally weak",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational/seasonal commentary reply. No price level named or actionable trigger mentioned."
+  },
+  {
+    "tweet_id": "2129288209402339722",
+    "timestamp_est": "2026-12-05T13:54:04-05:00",
+    "timestamp_utc": "2026-12-05T18:54:04.000Z",
+    "tweet_text": "@TetonTrader307 Loss of the purple massive uptrend channel more concerning if your a bull",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No price named at all; purely directional/structural commentary about a trend channel with no actionable level cited."
+  }
+]
