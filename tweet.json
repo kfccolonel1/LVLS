@@ -1,70 +1,9 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-06T18:23:31.914264+00:00",
-  "fetched_at_est": "2026-12-06T13:23:31.914264-05:00",
+  "fetched_at_utc": "2026-12-06T18:55:07.045816+00:00",
+  "fetched_at_est": "2026-12-06T13:55:07.045816-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
-  "updates": [
-    {
-      "tweet_id": "2129287756786356692",
-      "timestamp_utc": "2026-12-05T18:52:16.000Z",
-      "timestamp_est": "2026-12-05T13:52:16-05:00",
-      "tweet_text": "@DiamondLeone 7225. From a bigger picture perspective that needs to hold this week for bulls to have a good Christmas",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7225 is effectively 7223 from the morning plan (rounding), and the tweet is a conversational reply with big-picture context, not an actionable intraday level introduction.",
-      "reply_to": {
-        "tweet_id": "2129243685359652886",
-        "username": "DiamondLeone",
-        "text": "@AdamMancini4 Do you mean 7325?",
-        "created_at": "2026-12-05T15:57:08.000Z"
-      }
-    },
-    {
-      "tweet_id": "2129287890530120132",
-      "timestamp_utc": "2026-12-05T18:52:48.000Z",
-      "timestamp_est": "2026-12-05T13:52:48-05:00",
-      "tweet_text": "@Da_Sein_Dharma There are always multiple patterns. Megaphone inside a downtrend channel (in red) with a possible IHS forming over the last week or two",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply discussing chart patterns (megaphone, downtrend channel, IHS) with no specific actionable price levels named.",
-      "reply_to": {
-        "tweet_id": "2129238787775697288",
-        "username": "Da_Sein_Dharma",
-        "text": "@AdamMancini4 You see a megaphone I see head and shoulders.",
-        "created_at": "2026-12-05T15:37:41.000Z"
-      }
-    },
-    {
-      "tweet_id": "2129287987934499211",
-      "timestamp_utc": "2026-12-05T18:53:11.000Z",
-      "timestamp_est": "2026-12-05T13:53:11-05:00",
-      "tweet_text": "@JT9023714710131 January seasonally weak",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational/seasonal commentary reply. No price level named or actionable trigger mentioned.",
-      "reply_to": {
-        "tweet_id": "2129249661345288638",
-        "username": "JT9023714710131",
-        "text": "@AdamMancini4 The lows will be back in early 2027",
-        "created_at": "2026-12-05T16:20:53.000Z"
-      }
-    },
-    {
-      "tweet_id": "2129288209402339722",
-      "timestamp_utc": "2026-12-05T18:54:04.000Z",
-      "timestamp_est": "2026-12-05T13:54:04-05:00",
-      "tweet_text": "@TetonTrader307 Loss of the purple massive uptrend channel more concerning if your a bull",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No price named at all; purely directional/structural commentary about a trend channel with no actionable level cited.",
-      "reply_to": {
-        "tweet_id": "2129227443944743231",
-        "username": "TetonTrader307",
-        "text": "@AdamMancini4 Those red lines make me a little nervous",
-        "created_at": "2026-12-05T14:52:36.000Z"
-      }
-    }
-  ]
+  "updates": []
 }
