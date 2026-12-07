@@ -113,5 +113,18 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7223 and 7264 are either morning-plan levels or conversational references to price action; no new actionable level named."
+  },
+  {
+    "tweet_id": "2129979571281760440",
+    "timestamp_est": "2026-12-07T11:41:17-05:00",
+    "timestamp_utc": "2026-12-07T16:41:17.000Z",
+    "tweet_text": "Slow session &amp; little to engage so far in #ES_F. No change. Bears control fully under 7316 with bulls retaking control above. 7225 was next down and just flushed it. Watch for recoveries of 7225 to rally to 7225/7264 (big resistance), then 7283, 7295+\n\nSupports in newsletter https://t.co/OK5kZzuki0",
+    "added_bull_levels": [
+      7225.0,
+      7264.0,
+      7295.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7264 and 7295 are new levels not in morning plan; 7225 (\u22487223) is borderline but framed as new actionable recovery/resistance target with explicit 'watch for recoveries' language."
   }
 ]
