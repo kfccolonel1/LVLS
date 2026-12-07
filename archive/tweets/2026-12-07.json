@@ -30,5 +30,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet giving general trade management advice about managing gains near targets. No actionable price level named."
+  },
+  {
+    "tweet_id": "2129935008148205746",
+    "timestamp_est": "2026-12-07T08:44:12-05:00",
+    "timestamp_utc": "2026-12-07T13:44:12.000Z",
+    "tweet_text": "@chris4eye @WazzaK7 Always defer to the newsletter that's the main authority (unless we run out of newsletter levels which happens about once every month or two)",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet deferring to newsletter authority; no price levels named or actionable signals given."
+  },
+  {
+    "tweet_id": "2129936025518780664",
+    "timestamp_est": "2026-12-07T08:48:15-05:00",
+    "timestamp_utc": "2026-12-07T13:48:15.000Z",
+    "tweet_text": "@disciple33 You just look at price action! I trade smooth, fast moves. If price is moving slowly I just don't touch it. I want a big elevator down or fast hard rips to engage",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet describing trading style/methodology only. No prices named, no actionable levels, purely conversational."
   }
 ]
