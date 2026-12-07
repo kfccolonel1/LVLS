@@ -155,5 +155,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet discussing momentum at an unspecified level; no new price named, no actionable naming language used."
+  },
+  {
+    "tweet_id": "2129998386732363906",
+    "timestamp_est": "2026-12-07T12:56:03-05:00",
+    "timestamp_utc": "2026-12-07T17:56:03.000Z",
+    "tweet_text": "@Jbuehler777 Good multi-level run still. I don't include all the profit takes here on Twitter just the big pivots",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply explaining Twitter only shows big pivots, not all profit takes. No actionable price named."
+  },
+  {
+    "tweet_id": "2129999000787095672",
+    "timestamp_est": "2026-12-07T12:58:29-05:00",
+    "timestamp_utc": "2026-12-07T17:58:29.000Z",
+    "tweet_text": "Volatility still low in #ES_F but we got an actionable trade. 7225 reclaims were actionable and we ran to 7238, 7242 profit takes from the newsletter. 7255/64 is the first big resistance above, then 7316. Bears fully control under 7316 (bounces sell)\n\n7225 reclaim to pop again https://t.co/oJG4tpbqAg",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7225/7255/7316 are all morning-plan levels or reaffirmations; 7238/7242 are profit-take observations; 7264 is a minor range extension, not explicitly named as a new actionable level with naming language."
   }
 ]
