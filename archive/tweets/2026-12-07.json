@@ -1,0 +1,16 @@
+[
+  {
+    "tweet_id": "2129921613533442334",
+    "timestamp_est": "2026-12-07T07:50:59-05:00",
+    "timestamp_utc": "2026-12-07T12:50:59.000Z",
+    "tweet_text": "Choppy action since the 6pm open last night in #ES_F - don't overtrade chop. 7316 is the bull/bear line today with bears controlling below, bulls above. Expect weak, choppy noise below\n\nPlan today: 7264/7255 (watch traps)=support. 7225 below. 7282 reclaims trigger to 7295, 7316+ https://t.co/wakyZh99sm",
+    "added_bull_levels": [
+      7295.0
+    ],
+    "added_bear_levels": [
+      7264.0,
+      7225.0
+    ],
+    "notes": "7295 is a new trigger target not in morning plan; 7264 is new support watch; 7225 is new bear level below 7255 morning plan level."
+  }
+]
