@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-07T13:48:50.248740+00:00",
-  "fetched_at_est": "2026-12-07T08:48:50.248740-05:00",
+  "fetched_at_utc": "2026-12-07T13:53:33.277477+00:00",
+  "fetched_at_est": "2026-12-07T08:53:33.277477-05:00",
   "last_new_level_added_at_est": "2026-12-07T07:50:59-05:00",
   "todays_new_levels": [
     {
@@ -140,6 +140,17 @@
         "text": "@AdamMancini4 Any way to quickly recognize chop before it chops your account?",
         "created_at": "2026-12-07T13:46:24.000Z"
       }
+    },
+    {
+      "tweet_id": "2129936322349748466",
+      "timestamp_utc": "2026-12-07T13:49:26.000Z",
+      "timestamp_est": "2026-12-07T08:49:26-05:00",
+      "tweet_text": "Slow, choppy action in #ES_F and as newsletter readers know, I don't touch this. I trade smooth, fast moves (elevator down, Failed Breakdown, rip). Bears control under 7316, bulls control above.\n\n7264/7255 (watch traps)=support. 7225 below. 7282 reclaims to rally to 7295, 7316 https://t.co/eGxXj7JI9D",
+      "added_bull_levels": [
+        7295.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7295 named as a rally target on 7282 reclaim \u2014 not in morning plan. 7264 watch-traps ref and others are morning-plan reaffirmations."
     }
   ]
 }
