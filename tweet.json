@@ -1,10 +1,32 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-07T04:57:50.115679+00:00",
-  "fetched_at_est": "2026-12-06T23:57:50.115679-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-07T12:54:18.607023+00:00",
+  "fetched_at_est": "2026-12-07T07:54:18.607023-05:00",
+  "last_new_level_added_at_est": "2026-12-07T07:50:59-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7295.0,
+      "side": "bull",
+      "added_at_est": "2026-12-07T07:50:59-05:00",
+      "expires_at_est": "2026-12-07T15:50:59-05:00",
+      "from_tweet_id": "2129921613533442334"
+    },
+    {
+      "price": 7264.0,
+      "side": "bear",
+      "added_at_est": "2026-12-07T07:50:59-05:00",
+      "expires_at_est": "2026-12-07T15:50:59-05:00",
+      "from_tweet_id": "2129921613533442334"
+    },
+    {
+      "price": 7225.0,
+      "side": "bear",
+      "added_at_est": "2026-12-07T07:50:59-05:00",
+      "expires_at_est": "2026-12-07T15:50:59-05:00",
+      "from_tweet_id": "2129921613533442334"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2129658858058428513",
@@ -44,6 +66,20 @@
         "text": "@AdamMancini4 I've assimilated FBDs and trade with no opinion on price. My losses still come from the entry and stop after the FBD. Could you please expand on entry/stop after an FBD, in more depth than the Trade Methodology?",
         "created_at": "2026-12-06T19:38:29.000Z"
       }
+    },
+    {
+      "tweet_id": "2129921613533442334",
+      "timestamp_utc": "2026-12-07T12:50:59.000Z",
+      "timestamp_est": "2026-12-07T07:50:59-05:00",
+      "tweet_text": "Choppy action since the 6pm open last night in #ES_F - don't overtrade chop. 7316 is the bull/bear line today with bears controlling below, bulls above. Expect weak, choppy noise below\n\nPlan today: 7264/7255 (watch traps)=support. 7225 below. 7282 reclaims trigger to 7295, 7316+ https://t.co/wakyZh99sm",
+      "added_bull_levels": [
+        7295.0
+      ],
+      "added_bear_levels": [
+        7264.0,
+        7225.0
+      ],
+      "notes": "7295 is a new trigger target not in morning plan; 7264 is new support watch; 7225 is new bear level below 7255 morning plan level."
     }
   ]
 }
