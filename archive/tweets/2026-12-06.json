@@ -7,5 +7,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure trading philosophy/mindset commentary. No prices or actionable levels mentioned anywhere in the tweet."
+  },
+  {
+    "tweet_id": "2129788117288726646",
+    "timestamp_est": "2026-12-06T23:00:31-05:00",
+    "timestamp_utc": "2026-12-07T04:00:31.000Z",
+    "tweet_text": "@CarlBardolph Comment doesn't make any sense",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a reply dismissing a comment. No price, no actionable level, no naming language whatsoever."
+  },
+  {
+    "tweet_id": "2129789391262580741",
+    "timestamp_est": "2026-12-06T23:05:35-05:00",
+    "timestamp_utc": "2026-12-07T04:05:35.000Z",
+    "tweet_text": "@alihobbalah Stop just goes below the lowest low so there isn't much to expand on that. Would need to give me an example",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply to user explaining stop placement concept; no price levels named or actionable triggers mentioned."
   }
 ]
