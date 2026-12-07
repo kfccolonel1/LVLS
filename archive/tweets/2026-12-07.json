@@ -91,5 +91,18 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet mentioning 7564 as a 'significant low' location \u2014 conversational/observational, no actionable naming language used."
+  },
+  {
+    "tweet_id": "2129966721683652647",
+    "timestamp_est": "2026-12-07T10:50:13-05:00",
+    "timestamp_utc": "2026-12-07T15:50:13.000Z",
+    "tweet_text": "Nice little volatility spike after the open in #ES_F but now back to grinding, downward chop with no good entries triggering. Don't overtrade. Bears retain full control under 7316.\n\n7255/7264 must reclaim to rally today to 7283, 7295, 7316+\n\n7225 (watch traps) is next down https://t.co/aKN62tsQWw",
+    "added_bull_levels": [
+      7264.0
+    ],
+    "added_bear_levels": [
+      7225.0
+    ],
+    "notes": "7264 named as new reclaim trigger (not in morning plan); 7225 named explicitly as 'next down' watch level for traps \u2014 both actionable and new."
   }
 ]
