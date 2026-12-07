@@ -48,5 +48,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet describing trading style/methodology only. No prices named, no actionable levels, purely conversational."
+  },
+  {
+    "tweet_id": "2129936322349748466",
+    "timestamp_est": "2026-12-07T08:49:26-05:00",
+    "timestamp_utc": "2026-12-07T13:49:26.000Z",
+    "tweet_text": "Slow, choppy action in #ES_F and as newsletter readers know, I don't touch this. I trade smooth, fast moves (elevator down, Failed Breakdown, rip). Bears control under 7316, bulls control above.\n\n7264/7255 (watch traps)=support. 7225 below. 7282 reclaims to rally to 7295, 7316 https://t.co/eGxXj7JI9D",
+    "added_bull_levels": [
+      7295.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7295 named as a rally target on 7282 reclaim \u2014 not in morning plan. 7264 watch-traps ref and others are morning-plan reaffirmations."
   }
 ]
