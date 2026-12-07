@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-07T14:43:16.934723+00:00",
-  "fetched_at_est": "2026-12-07T09:43:16.934723-05:00",
+  "fetched_at_utc": "2026-12-07T14:47:59.403092+00:00",
+  "fetched_at_est": "2026-12-07T09:47:59.403092-05:00",
   "last_new_level_added_at_est": "2026-12-07T07:50:59-05:00",
   "todays_new_levels": [
     {
@@ -165,6 +165,21 @@
         7225.0
       ],
       "notes": "7264 named as reclaim trigger (new, not in plan); 7295 named as rally target (new); 7225 named as trap-watch support level (new). 7255/7283/7316 are morning plan levels."
+    },
+    {
+      "tweet_id": "2129949884434288863",
+      "timestamp_utc": "2026-12-07T14:43:19.000Z",
+      "timestamp_est": "2026-12-07T09:43:19-05:00",
+      "tweet_text": "@noonelikeme81 That's what the tweet says, good to see. If its not tanking I don't trade it, the cycle begins with an elevator down sell and absent that my system can't engage",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply explaining trading system philosophy; no price levels named or actionable.",
+      "reply_to": {
+        "tweet_id": "2129949422221988286",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 Looks like this is just tanking \ud83d\ude42",
+        "created_at": "2026-12-07T14:41:29.000Z"
+      }
     }
   ]
 }
