@@ -59,5 +59,19 @@
     ],
     "added_bear_levels": [],
     "notes": "7295 named as a rally target on 7282 reclaim \u2014 not in morning plan. 7264 watch-traps ref and others are morning-plan reaffirmations."
+  },
+  {
+    "tweet_id": "2129948773879030236",
+    "timestamp_est": "2026-12-07T09:38:54-05:00",
+    "timestamp_utc": "2026-12-07T14:38:54.000Z",
+    "tweet_text": "Now we have a nice little vol spike to work with, so we can start paying attention to price action in #ES_F. I trade smooth \"elevator down\" sells. Never touch chop.\n\n7255/7264 must reclaim to rally today to 7283, 7295, 7316 (bears control under 7316). 7225 (watch traps) below https://t.co/JVLV1gFuzx",
+    "added_bull_levels": [
+      7264.0,
+      7295.0
+    ],
+    "added_bear_levels": [
+      7225.0
+    ],
+    "notes": "7264 named as reclaim trigger (new, not in plan); 7295 named as rally target (new); 7225 named as trap-watch support level (new). 7255/7283/7316 are morning plan levels."
   }
 ]
