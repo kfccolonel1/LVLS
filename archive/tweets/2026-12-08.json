@@ -36,5 +36,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure market behavior commentary about late-day moves; no actionable price level named whatsoever."
+  },
+  {
+    "tweet_id": "2130291017823773116",
+    "timestamp_est": "2026-12-08T08:18:52-05:00",
+    "timestamp_utc": "2026-12-08T13:18:52.000Z",
+    "tweet_text": "@WPackTG @Trevormiles16 ES typically sticks moves before 11am and after 2pm on choppy days",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure market observation about timing patterns on choppy days; no price level named or actionable trigger identified."
   }
 ]
