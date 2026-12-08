@@ -1,10 +1,18 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T15:13:40.396343+00:00",
-  "fetched_at_est": "2026-12-08T10:13:40.396343-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-08T15:45:23.413102+00:00",
+  "fetched_at_est": "2026-12-08T10:45:23.413102-05:00",
+  "last_new_level_added_at_est": "2026-12-08T10:44:04-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7233.0,
+      "side": "bull",
+      "added_at_est": "2026-12-08T10:44:04-05:00",
+      "expires_at_est": "2026-12-08T18:44:04-05:00",
+      "from_tweet_id": "2130327558914728220"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2129966721683652647",
@@ -259,6 +267,18 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7242, 7264, 7272, 7292, 7316, 7223) are either morning-plan levels or observations of price action/trade management. No new actionable levels named."
+    },
+    {
+      "tweet_id": "2130327558914728220",
+      "timestamp_utc": "2026-12-08T15:44:04.000Z",
+      "timestamp_est": "2026-12-08T10:44:04-05:00",
+      "tweet_text": "Nice little vol expansion in #ES_F which means we can stalk a second trade to grab even more points. 7223 reclaim was last good long and we got to 7264, 7272 targets.\n\n7223/7210=supports. Watch reclaims to see 7233, 7242, 7264+ again. Downside entries/supports only in newsletter https://t.co/tWo1No0Cxf",
+      "added_bull_levels": [
+        7233.0,
+        7264.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7233 and 7264 named as upside watch targets on reclaim \u2014 not in morning plan. 7223/7210/7242 are morning-plan reaffirmations."
     }
   ]
 }
