@@ -1,0 +1,13 @@
+[
+  {
+    "tweet_id": "2130282493609648176",
+    "timestamp_est": "2026-12-08T07:44:59-05:00",
+    "timestamp_utc": "2026-12-08T12:44:59.000Z",
+    "tweet_text": "Volatility still low in #ES_F but the long is working. Per 230pm newsletter ystd, 7223 reclaims were the long entry and played out. 7264 and 7316 are the big challenges for bulls to recover to regain control\n\nPlan: 7264, 7272, 7292, 7316 next. 7242, 7223 are supports today https://t.co/PADfXUleAK",
+    "added_bull_levels": [
+      7264.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7264 named explicitly as 'big challenge for bulls' and listed in plan as 'next' \u2014 not in morning plan. 7272/7292/7316/7242/7223 are all reaffirmations."
+  }
+]
