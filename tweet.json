@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T12:51:11.009410+00:00",
-  "fetched_at_est": "2026-12-08T07:51:11.009410-05:00",
+  "fetched_at_utc": "2026-12-08T12:55:46.491290+00:00",
+  "fetched_at_est": "2026-12-08T07:55:46.491290-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -293,6 +293,21 @@
       ],
       "added_bear_levels": [],
       "notes": "7264 named explicitly as 'big challenge for bulls' and listed in plan as 'next' \u2014 not in morning plan. 7272/7292/7316/7242/7223 are all reaffirmations."
+    },
+    {
+      "tweet_id": "2130284770286571926",
+      "timestamp_utc": "2026-12-08T12:54:02.000Z",
+      "timestamp_est": "2026-12-08T07:54:02-05:00",
+      "tweet_text": "@OnTheHooch @grok @NYJets2017 @DragonMaxGoku @theMrTaylor21 Fairly obvious the uptrend is in tact, just need to look at the massive trend of higher lows since 2022 and we are also only 8% off the highs currently",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational commentary about trend and distance from highs; no actionable price named, no naming language, no new level introduced.",
+      "reply_to": {
+        "tweet_id": "2130026813061574848",
+        "username": "OnTheHooch",
+        "text": "@grok @NYJets2017 @AdamMancini4 @DragonMaxGoku @theMrTaylor21 Thanks!  So many people just see red for a couple/few months and say the world is over.  Thanks @AdamMancini4 !",
+        "created_at": "2026-12-07T19:49:00.000Z"
+      }
     }
   ]
 }
