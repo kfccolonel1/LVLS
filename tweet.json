@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T13:09:27.816305+00:00",
-  "fetched_at_est": "2026-12-08T08:09:27.816305-05:00",
+  "fetched_at_utc": "2026-12-08T13:14:03.137115+00:00",
+  "fetched_at_est": "2026-12-08T08:14:03.137115-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -292,6 +292,21 @@
         "username": "OnTheHooch",
         "text": "@grok @NYJets2017 @AdamMancini4 @DragonMaxGoku @theMrTaylor21 Thanks!  So many people just see red for a couple/few months and say the world is over.  Thanks @AdamMancini4 !",
         "created_at": "2026-12-07T19:49:00.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130289688552296645",
+      "timestamp_utc": "2026-12-08T13:13:35.000Z",
+      "timestamp_est": "2026-12-08T08:13:35-05:00",
+      "tweet_text": "@LittleStit321 As stated in the text above 7210 wasn't necessary, we could just test it the recover 23 as an alternative long. I took it, it was a fresh entry from last nights newsletter",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7210 and 7223 are referenced as newsletter/morning-plan levels already taken; this is a hindsight trade management comment, not a new actionable level.",
+      "reply_to": {
+        "tweet_id": "2130285456541769782",
+        "username": "LittleStit321",
+        "text": "@AdamMancini4 Did you take this? Not much of a failed breakdown of 7210?",
+        "created_at": "2026-12-08T12:56:46.000Z"
       }
     }
   ]
