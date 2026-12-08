@@ -1,26 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T13:41:37.175789+00:00",
-  "fetched_at_est": "2026-12-08T08:41:37.175789-05:00",
+  "fetched_at_utc": "2026-12-08T13:46:12.889075+00:00",
+  "fetched_at_est": "2026-12-08T08:46:12.889075-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2129935008148205746",
-      "timestamp_utc": "2026-12-07T13:44:12.000Z",
-      "timestamp_est": "2026-12-07T08:44:12-05:00",
-      "tweet_text": "@chris4eye @WazzaK7 Always defer to the newsletter that's the main authority (unless we run out of newsletter levels which happens about once every month or two)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Reply tweet deferring to newsletter authority; no price levels named or actionable signals given.",
-      "reply_to": {
-        "tweet_id": "2129934045698236640",
-        "username": "chris4eye",
-        "text": "@AdamMancini4 @WazzaK7 Is 7225 not high quality anymore? I notice you only post low/mid quality ones on here",
-        "created_at": "2026-12-07T13:40:23.000Z"
-      }
-    },
     {
       "tweet_id": "2129936025518780664",
       "timestamp_utc": "2026-12-07T13:48:15.000Z",
@@ -317,6 +302,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Pure market observation about timing patterns on choppy days; no price level named or actionable trigger identified."
+    },
+    {
+      "tweet_id": "2130297003192021319",
+      "timestamp_utc": "2026-12-08T13:42:39.000Z",
+      "timestamp_est": "2026-12-08T08:42:39-05:00",
+      "tweet_text": "Long worked in #ES_F. Per newsletter, 7223 reclaim was the long trigger (remember, after chop days, ES rallies in the evening). Targets were 7264 (hit), 7316. Bulls must recover both to take control back from bears.\n\n7264, 7272, 7292, 7316 next. 7242 (watch traps), 7223=supports https://t.co/hPle61rdDy",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices (7223, 7264, 7272, 7292, 7316, 7242) are morning plan levels or reaffirmations; 7264 is a minor variant of 7255 but no new naming language for a genuinely new level."
     }
   ]
 }
