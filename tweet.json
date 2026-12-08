@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T13:14:03.137115+00:00",
-  "fetched_at_est": "2026-12-08T08:14:03.137115-05:00",
+  "fetched_at_utc": "2026-12-08T13:18:44.570551+00:00",
+  "fetched_at_est": "2026-12-08T08:18:44.570551-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -307,6 +307,21 @@
         "username": "LittleStit321",
         "text": "@AdamMancini4 Did you take this? Not much of a failed breakdown of 7210?",
         "created_at": "2026-12-08T12:56:46.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130290745252679883",
+      "timestamp_utc": "2026-12-08T13:17:47.000Z",
+      "timestamp_est": "2026-12-08T08:17:47-05:00",
+      "tweet_text": "@WPackTG @Trevormiles16 We were in the late day window approaching the close and as readers know, ES loves to run in the evenings. It chops traders all day, then when they are all chopped and frustrated, makes the clean move after 2pm (often closer to 4pm):\n\nhttps://t.co/clPG5P1zBV",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure market behavior commentary about late-day moves; no actionable price level named whatsoever.",
+      "reply_to": {
+        "tweet_id": "2130282722463748456",
+        "username": "WPackTG",
+        "text": "@AdamMancini4 @Trevormiles16 I thought you said you only trade the faster clear action. the 7225 zone was all just chop? so what was the clear decision to action",
+        "created_at": "2026-12-08T12:45:54.000Z"
       }
     }
   ]
