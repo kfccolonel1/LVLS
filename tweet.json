@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T13:18:44.570551+00:00",
-  "fetched_at_est": "2026-12-08T08:18:44.570551-05:00",
+  "fetched_at_utc": "2026-12-08T13:23:25.590882+00:00",
+  "fetched_at_est": "2026-12-08T08:23:25.590882-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -323,6 +323,15 @@
         "text": "@AdamMancini4 @Trevormiles16 I thought you said you only trade the faster clear action. the 7225 zone was all just chop? so what was the clear decision to action",
         "created_at": "2026-12-08T12:45:54.000Z"
       }
+    },
+    {
+      "tweet_id": "2130291017823773116",
+      "timestamp_utc": "2026-12-08T13:18:52.000Z",
+      "timestamp_est": "2026-12-08T08:18:52-05:00",
+      "tweet_text": "@WPackTG @Trevormiles16 ES typically sticks moves before 11am and after 2pm on choppy days",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure market observation about timing patterns on choppy days; no price level named or actionable trigger identified."
     }
   ]
 }
