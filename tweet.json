@@ -1,25 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T12:46:25.605917+00:00",
-  "fetched_at_est": "2026-12-08T07:46:25.605917-05:00",
+  "fetched_at_utc": "2026-12-08T12:51:11.009410+00:00",
+  "fetched_at_est": "2026-12-08T07:51:11.009410-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2129921613533442334",
-      "timestamp_utc": "2026-12-07T12:50:59.000Z",
-      "timestamp_est": "2026-12-07T07:50:59-05:00",
-      "tweet_text": "Choppy action since the 6pm open last night in #ES_F - don't overtrade chop. 7316 is the bull/bear line today with bears controlling below, bulls above. Expect weak, choppy noise below\n\nPlan today: 7264/7255 (watch traps)=support. 7225 below. 7282 reclaims trigger to 7295, 7316+ https://t.co/wakyZh99sm",
-      "added_bull_levels": [
-        7295.0
-      ],
-      "added_bear_levels": [
-        7264.0,
-        7225.0
-      ],
-      "notes": "7295 is a new trigger target not in morning plan; 7264 is new support watch; 7225 is new bear level below 7255 morning plan level."
-    },
     {
       "tweet_id": "2129925908177784974",
       "timestamp_utc": "2026-12-07T13:08:03.000Z",
