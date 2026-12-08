@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-08T19:59:55.860413+00:00",
-  "fetched_at_est": "2026-12-08T14:59:55.860413-05:00",
+  "fetched_at_utc": "2026-12-08T20:22:37.946706+00:00",
+  "fetched_at_est": "2026-12-08T15:22:37.946706-05:00",
   "last_new_level_added_at_est": "2026-12-08T10:44:04-05:00",
   "todays_new_levels": [
     {
@@ -14,17 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130034994064036262",
-      "timestamp_utc": "2026-12-07T20:21:31.000Z",
-      "timestamp_est": "2026-12-07T15:21:31-05:00",
-      "tweet_text": "Closing update #ES_F: Very slow session but we got a few trades. Newsletter sent out early with entries. 7223-25 reclaims work us back up the levels. 7264 is a major resistance and bears retain full control below 7316. Both those need to recover to allow ES to sustain bounces",
-      "added_bull_levels": [
-        7264.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7264 named explicitly as 'major resistance' \u2014 not in morning plan. 7223/7316 are morning-plan reaffirmations, ignored."
-    },
     {
       "tweet_id": "2130038524187676807",
       "timestamp_utc": "2026-12-07T20:35:33.000Z",
