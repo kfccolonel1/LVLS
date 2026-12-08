@@ -1,0 +1,164 @@
+{
+  "session_date": "2026-12-09",
+  "daily_pivot": 7316.0,
+  "regime_hint": "C5",
+  "significant_lows": [
+    7240.0,
+    7228.0,
+    7217.0,
+    7190.0,
+    7168.0,
+    7152.5,
+    7141.0,
+    7096.0,
+    7085.0,
+    7052.0,
+    7038.0,
+    7002.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7264.0,
+      "major": true
+    },
+    {
+      "price": 7271.0,
+      "major": true
+    },
+    {
+      "price": 7292.0,
+      "major": true
+    },
+    {
+      "price": 7316.0,
+      "major": true
+    },
+    {
+      "price": 7342.0,
+      "major": true
+    },
+    {
+      "price": 7370.0,
+      "major": true
+    },
+    {
+      "price": 7395.0,
+      "major": true
+    },
+    {
+      "price": 7416.0,
+      "major": true
+    },
+    {
+      "price": 7438.0,
+      "major": true
+    },
+    {
+      "price": 7455.0,
+      "major": true
+    },
+    {
+      "price": 7472.0,
+      "major": true
+    },
+    {
+      "price": 7508.0,
+      "major": true
+    },
+    {
+      "price": 7519.0,
+      "major": true
+    },
+    {
+      "price": 7549.0,
+      "major": true
+    },
+    {
+      "price": 7569.0,
+      "major": true
+    },
+    {
+      "price": 7600.0,
+      "major": true
+    },
+    {
+      "price": 7639.0,
+      "major": true
+    },
+    {
+      "price": 7650.0,
+      "major": true
+    },
+    {
+      "price": 7676.0,
+      "major": true
+    },
+    {
+      "price": 7690.0,
+      "major": true
+    },
+    {
+      "price": 7711.0,
+      "major": true
+    },
+    {
+      "price": 7740.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7240.0,
+      "major": true
+    },
+    {
+      "price": 7228.0,
+      "major": true
+    },
+    {
+      "price": 7217.0,
+      "major": true
+    },
+    {
+      "price": 7190.0,
+      "major": true
+    },
+    {
+      "price": 7168.0,
+      "major": true
+    },
+    {
+      "price": 7152.5,
+      "major": true
+    },
+    {
+      "price": 7141.0,
+      "major": true
+    },
+    {
+      "price": 7096.0,
+      "major": true
+    },
+    {
+      "price": 7085.0,
+      "major": true
+    },
+    {
+      "price": 7052.0,
+      "major": true
+    },
+    {
+      "price": 7038.0,
+      "major": true
+    },
+    {
+      "price": 7002.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": true,
+  "notes": "FOMC day. Trader leans bullish but expects traps and volatility. He wants to see ES hold the 7210-7212 shelf of lows, recover 7264, then push to 7316 \u2014 the key pivot. Above 7316 bulls regain control and 7342, 7370, 7416 open up. Below 7210 bears take over. Plan is to size down, wait for clean Failed Breakdown setups rather than chasing, and trade level to level given FOMC randomness.",
+  "fetched_at": "2026-12-08T23:00:20.046833+00:00",
+  "source_hash": "1b8234ad8a9ef81a"
+}
