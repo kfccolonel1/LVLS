@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T12:57:19.291013+00:00",
-  "fetched_at_est": "2026-12-09T07:57:19.291013-05:00",
+  "fetched_at_utc": "2026-12-09T13:11:03.907429+00:00",
+  "fetched_at_est": "2026-12-09T08:11:03.907429-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -245,6 +245,21 @@
         7210.0
       ],
       "notes": "7223 named as long trigger (reclaim=entry), 7242 as next target, 7210 as sell trigger \u2014 all actionable with naming language; not in morning plan."
+    },
+    {
+      "tweet_id": "2130650748572586404",
+      "timestamp_utc": "2026-12-09T13:08:18.000Z",
+      "timestamp_est": "2026-12-09T08:08:18-05:00",
+      "tweet_text": "@ES_Money_Print My system performs best in this type of context. Works best in downtrends, second best in ranging markets like this, then underperforms in strong markets",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about system performance in different market conditions. No price levels named or actionable instructions given.",
+      "reply_to": {
+        "tweet_id": "2130647777537589390",
+        "username": "ES_Money_Print",
+        "text": "@AdamMancini4 This is insane. Every single day bulls are showing up at the lows. That's 3 tick FBD of yesterday's lows.",
+        "created_at": "2026-12-09T12:56:30.000Z"
+      }
     }
   ]
 }
