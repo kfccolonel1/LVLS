@@ -120,5 +120,18 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7264 reclaim is a reaffirmation of morning plan level. 7223/7210 'watch traps' are observational/cautionary mentions, not explicitly named actionable entries with naming language."
+  },
+  {
+    "tweet_id": "2130741076067762260",
+    "timestamp_est": "2026-12-09T14:07:14-05:00",
+    "timestamp_utc": "2026-12-09T19:07:14.000Z",
+    "tweet_text": "Initial FOMC reaction in #ES_F and we have some volatility which means we may get a second trade today. No surprise where we are: Back to the 7223 magnet. Watch recoveries of 7212 now to see 7223, then back to 7242, 7264, 7272, 7290+. Same upside levels.\n\nDownsides in newsletter https://t.co/tyl8bwqL0P",
+    "added_bull_levels": [
+      7212.0,
+      7223.0,
+      7242.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7212 recovery trigger, 7223 magnet, and 7242 target are named actionable levels not in morning plan; 7264/7272/7290 are reaffirmations."
   }
 ]
