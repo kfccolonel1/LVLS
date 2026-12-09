@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T17:21:11.606500+00:00",
-  "fetched_at_est": "2026-12-09T12:21:11.606500-05:00",
+  "fetched_at_utc": "2026-12-09T17:25:47.322710+00:00",
+  "fetched_at_est": "2026-12-09T12:25:47.322710-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -203,6 +203,15 @@
         "text": "@AdamMancini4 @NYJets2017 Good morning Adam,  is still still true about the bearish divergences?",
         "created_at": "2026-12-09T14:52:05.000Z"
       }
+    },
+    {
+      "tweet_id": "2130715107055309305",
+      "timestamp_utc": "2026-12-09T17:24:02.000Z",
+      "timestamp_est": "2026-12-09T12:24:02-05:00",
+      "tweet_text": "Work is done now - ride runner into FOMC. 7210/23 was range support discussed extensively here and in newsletter. Longs triggered. Todays target slate was: 7242, 7264, 7272, 7292, 7316. 3 of 4 are hit.\n\nJust 7316 next then we trend. 7242=support now. 64 reclaims trigger again https://t.co/JWLI8qtHQB",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7210/23, 7242, 7264, 7272, 7292, 7316) are morning-plan levels or reaffirmations; no new actionable levels introduced."
     }
   ]
 }
