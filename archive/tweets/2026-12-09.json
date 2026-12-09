@@ -151,5 +151,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No prices or actionable levels mentioned; tweet is a meta-comment about posting policy and newsletter promotion."
+  },
+  {
+    "tweet_id": "2130748076654522674",
+    "timestamp_est": "2026-12-09T14:35:03-05:00",
+    "timestamp_utc": "2026-12-09T19:35:03.000Z",
+    "tweet_text": "@tanay1210 @the1geek Many of my tweets get 30k+ views but under 100 likes now so just not worth the effort for me continue putting the same effort into posting for free. Busy enough with trading my account + newsletter",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a meta-comment about social media engagement and trading workload; no prices or actionable levels mentioned at all."
+  },
+  {
+    "tweet_id": "2130748409241907275",
+    "timestamp_est": "2026-12-09T14:36:22-05:00",
+    "timestamp_utc": "2026-12-09T19:36:22.000Z",
+    "tweet_text": "@Jbuehler777 I include the short entries in the newsletter for a reason! I don't take them myself but they're actionable still. Just lower win rate",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet explaining newsletter strategy; no price levels named or referenced at all."
   }
 ]
