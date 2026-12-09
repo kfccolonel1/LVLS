@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T13:15:45.589957+00:00",
-  "fetched_at_est": "2026-12-09T08:15:45.589957-05:00",
+  "fetched_at_utc": "2026-12-09T13:20:21.465718+00:00",
+  "fetched_at_est": "2026-12-09T08:20:21.465718-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -28,30 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130290745252679883",
-      "timestamp_utc": "2026-12-08T13:17:47.000Z",
-      "timestamp_est": "2026-12-08T08:17:47-05:00",
-      "tweet_text": "@WPackTG @Trevormiles16 We were in the late day window approaching the close and as readers know, ES loves to run in the evenings. It chops traders all day, then when they are all chopped and frustrated, makes the clean move after 2pm (often closer to 4pm):\n\nhttps://t.co/clPG5P1zBV",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure market behavior commentary about late-day moves; no actionable price level named whatsoever.",
-      "reply_to": {
-        "tweet_id": "2130282722463748456",
-        "username": "WPackTG",
-        "text": "@AdamMancini4 @Trevormiles16 I thought you said you only trade the faster clear action. the 7225 zone was all just chop? so what was the clear decision to action",
-        "created_at": "2026-12-08T12:45:54.000Z"
-      }
-    },
-    {
-      "tweet_id": "2130291017823773116",
-      "timestamp_utc": "2026-12-08T13:18:52.000Z",
-      "timestamp_est": "2026-12-08T08:18:52-05:00",
-      "tweet_text": "@WPackTG @Trevormiles16 ES typically sticks moves before 11am and after 2pm on choppy days",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure market observation about timing patterns on choppy days; no price level named or actionable trigger identified."
-    },
     {
       "tweet_id": "2130297003192021319",
       "timestamp_utc": "2026-12-08T13:42:39.000Z",
