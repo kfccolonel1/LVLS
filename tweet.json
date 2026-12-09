@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T19:37:37.927293+00:00",
-  "fetched_at_est": "2026-12-09T14:37:37.927293-05:00",
+  "fetched_at_utc": "2026-12-09T19:51:22.053843+00:00",
+  "fetched_at_est": "2026-12-09T14:51:22.053843-05:00",
   "last_new_level_added_at_est": "2026-12-09T14:07:14-05:00",
   "todays_new_levels": [
     {
@@ -292,6 +292,17 @@
         "text": "@AdamMancini4 Looks we are in markets where we can buy your long triggers and then turn around at your short levels.. (that you usually don't take)..",
         "created_at": "2026-12-09T19:31:49.000Z"
       }
+    },
+    {
+      "tweet_id": "2130751433699962961",
+      "timestamp_utc": "2026-12-09T19:48:23.000Z",
+      "timestamp_est": "2026-12-09T14:48:23-05:00",
+      "tweet_text": "As newsletter readers were warned, first FOMC move is usually a trap. Nice recovery of 7212 now which ripped to 7223 1st up, then into the 7230's. 7242, 7264 if ES wants more.\n\n7242 reclaims also actionable if we get there. Protect profits, this is pure FOMC noise now https://t.co/AAoVfj2R4v",
+      "added_bull_levels": [
+        7242.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7242 named explicitly as 'actionable' reclaim trigger \u2014 new level not in morning plan. 7264 is a morning plan level (reaffirmation). 7212/7223/7230s are observations."
     }
   ]
 }
