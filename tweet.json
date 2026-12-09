@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T13:20:21.465718+00:00",
-  "fetched_at_est": "2026-12-09T08:20:21.465718-05:00",
+  "fetched_at_utc": "2026-12-09T13:42:59.700763+00:00",
+  "fetched_at_est": "2026-12-09T08:42:59.700763-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -28,15 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130297003192021319",
-      "timestamp_utc": "2026-12-08T13:42:39.000Z",
-      "timestamp_est": "2026-12-08T08:42:39-05:00",
-      "tweet_text": "Long worked in #ES_F. Per newsletter, 7223 reclaim was the long trigger (remember, after chop days, ES rallies in the evening). Targets were 7264 (hit), 7316. Bulls must recover both to take control back from bears.\n\n7264, 7272, 7292, 7316 next. 7242 (watch traps), 7223=supports https://t.co/hPle61rdDy",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices (7223, 7264, 7272, 7292, 7316, 7242) are morning plan levels or reaffirmations; 7264 is a minor variant of 7255 but no new naming language for a genuinely new level."
-    },
     {
       "tweet_id": "2130310583455281191",
       "timestamp_utc": "2026-12-08T14:36:37.000Z",
