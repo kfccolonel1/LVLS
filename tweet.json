@@ -1,26 +1,33 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T12:48:13.600689+00:00",
-  "fetched_at_est": "2026-12-09T07:48:13.600689-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
-  "updates": [
+  "fetched_at_utc": "2026-12-09T12:57:19.291013+00:00",
+  "fetched_at_est": "2026-12-09T07:57:19.291013-05:00",
+  "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
+  "todays_new_levels": [
     {
-      "tweet_id": "2130284770286571926",
-      "timestamp_utc": "2026-12-08T12:54:02.000Z",
-      "timestamp_est": "2026-12-08T07:54:02-05:00",
-      "tweet_text": "@OnTheHooch @grok @NYJets2017 @DragonMaxGoku @theMrTaylor21 Fairly obvious the uptrend is in tact, just need to look at the massive trend of higher lows since 2022 and we are also only 8% off the highs currently",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational commentary about trend and distance from highs; no actionable price named, no naming language, no new level introduced.",
-      "reply_to": {
-        "tweet_id": "2130026813061574848",
-        "username": "OnTheHooch",
-        "text": "@grok @NYJets2017 @AdamMancini4 @DragonMaxGoku @theMrTaylor21 Thanks!  So many people just see red for a couple/few months and say the world is over.  Thanks @AdamMancini4 !",
-        "created_at": "2026-12-07T19:49:00.000Z"
-      }
+      "price": 7223.0,
+      "side": "bull",
+      "added_at_est": "2026-12-09T07:53:18-05:00",
+      "expires_at_est": "2026-12-09T15:53:18-05:00",
+      "from_tweet_id": "2130646972268777665"
     },
+    {
+      "price": 7242.0,
+      "side": "bull",
+      "added_at_est": "2026-12-09T07:53:18-05:00",
+      "expires_at_est": "2026-12-09T15:53:18-05:00",
+      "from_tweet_id": "2130646972268777665"
+    },
+    {
+      "price": 7210.0,
+      "side": "bear",
+      "added_at_est": "2026-12-09T07:53:18-05:00",
+      "expires_at_est": "2026-12-09T15:53:18-05:00",
+      "from_tweet_id": "2130646972268777665"
+    }
+  ],
+  "updates": [
     {
       "tweet_id": "2130289688552296645",
       "timestamp_utc": "2026-12-08T13:13:35.000Z",
@@ -224,6 +231,20 @@
         "text": "@AdamMancini4 Good Afternoon Adam, no trades for me today, it's fine though\n\nJust a quick appreciation of your work and a honest question.\n\nthe 7223 recover is a trade you would have written in the NL 1 year ago? I feel like your teachings are changing (appreciate)\n\nreceived this: thanks https://t.co/m8DZqaKJPK",
         "created_at": "2026-12-08T21:01:41.000Z"
       }
+    },
+    {
+      "tweet_id": "2130646972268777665",
+      "timestamp_utc": "2026-12-09T12:53:18.000Z",
+      "timestamp_est": "2026-12-09T07:53:18-05:00",
+      "tweet_text": "The same trade paid us over and over this week. Its all about 7223 and 7223 reclaims are the long trigger. We got it Monday, yesterday, and 10 minutes ago. 7210/7223 to 7264=chop\n\nPlan: 7242 next, reclaim sees 7264. Then 7272, 7290, 7316. Sell&lt;7210 today. Ride runner until FOMC https://t.co/JzyQrcrI8T",
+      "added_bull_levels": [
+        7223.0,
+        7242.0
+      ],
+      "added_bear_levels": [
+        7210.0
+      ],
+      "notes": "7223 named as long trigger (reclaim=entry), 7242 as next target, 7210 as sell trigger \u2014 all actionable with naming language; not in morning plan."
     }
   ]
 }
