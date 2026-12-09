@@ -102,5 +102,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "All prices mentioned (7210/23, 7242, 7264, 7272, 7292, 7316) are morning-plan levels or reaffirmations; no new actionable levels introduced."
+  },
+  {
+    "tweet_id": "2130716364063347114",
+    "timestamp_est": "2026-12-09T12:29:02-05:00",
+    "timestamp_utc": "2026-12-09T17:29:02.000Z",
+    "tweet_text": "Typo: 4 of 5 are hit",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a typo correction/trade update with no price levels named at all."
   }
 ]
