@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T17:30:28.090293+00:00",
-  "fetched_at_est": "2026-12-09T12:30:28.090293-05:00",
+  "fetched_at_utc": "2026-12-09T17:53:09.754939+00:00",
+  "fetched_at_est": "2026-12-09T12:53:09.754939-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -28,15 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130359983636373678",
-      "timestamp_utc": "2026-12-08T17:52:54.000Z",
-      "timestamp_est": "2026-12-08T12:52:54-05:00",
-      "tweet_text": "Long continues to run nicely in #ES_F. We are stuck in a tight range mostly 7210/7223 to 7264. 7223 reclaims were our long entry given here and in newsletter. Paying over and over. Targets wre 7233 (hit), 7242 (hit), 7264 next. Then we can head to 7316 for the big test https://t.co/9GiJPvjw4f",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7223, 7242, 7264 (\u22487255 morning), 7316 all in morning plan; 7233 is an observation of a hit target, not a new actionable level."
-    },
     {
       "tweet_id": "2130383472271487220",
       "timestamp_utc": "2026-12-08T19:26:15.000Z",
