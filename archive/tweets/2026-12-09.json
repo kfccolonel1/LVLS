@@ -142,5 +142,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply; no price levels named, no actionable language, just commentary on potential volatility."
+  },
+  {
+    "tweet_id": "2130745424700973106",
+    "timestamp_est": "2026-12-09T14:24:31-05:00",
+    "timestamp_utc": "2026-12-09T19:24:31.000Z",
+    "tweet_text": "@the1geek All in newsletter! Won't be posting supports here for free as much anymore. Engagement too low and newsletter readers pay for it.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No prices or actionable levels mentioned; tweet is a meta-comment about posting policy and newsletter promotion."
   }
 ]
