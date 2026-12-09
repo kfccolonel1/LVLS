@@ -57,5 +57,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a reaffirmation of existing newsletter levels with no new prices named or actionable language introducing any new level."
+  },
+  {
+    "tweet_id": "2130679607036617007",
+    "timestamp_est": "2026-12-09T10:02:59-05:00",
+    "timestamp_utc": "2026-12-09T15:02:59.000Z",
+    "tweet_text": "@OnTheHooch Might help us get more volatility afterwards. At this point need to just hope for a big red reversal or entries are very scarce",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure commentary about volatility and trade conditions; no price levels named or actionable triggers identified."
   }
 ]
