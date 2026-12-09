@@ -1,31 +1,10 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T19:56:03.240758+00:00",
-  "fetched_at_est": "2026-12-09T14:56:03.240758-05:00",
+  "fetched_at_utc": "2026-12-09T22:51:30.134913+00:00",
+  "fetched_at_est": "2026-12-09T17:51:30.134913-05:00",
   "last_new_level_added_at_est": "2026-12-09T14:07:14-05:00",
   "todays_new_levels": [
-    {
-      "price": 7223.0,
-      "side": "bull",
-      "added_at_est": "2026-12-09T07:53:18-05:00",
-      "expires_at_est": "2026-12-09T15:53:18-05:00",
-      "from_tweet_id": "2130646972268777665"
-    },
-    {
-      "price": 7242.0,
-      "side": "bull",
-      "added_at_est": "2026-12-09T07:53:18-05:00",
-      "expires_at_est": "2026-12-09T15:53:18-05:00",
-      "from_tweet_id": "2130646972268777665"
-    },
-    {
-      "price": 7210.0,
-      "side": "bear",
-      "added_at_est": "2026-12-09T07:53:18-05:00",
-      "expires_at_est": "2026-12-09T15:53:18-05:00",
-      "from_tweet_id": "2130646972268777665"
-    },
     {
       "price": 7212.0,
       "side": "bull",
@@ -279,6 +258,99 @@
       ],
       "added_bear_levels": [],
       "notes": "7242 named explicitly as 'actionable' reclaim trigger \u2014 new level not in morning plan. 7264 is a morning plan level (reaffirmation). 7212/7223/7230s are observations."
+    },
+    {
+      "tweet_id": "2130759867094986857",
+      "timestamp_utc": "2026-12-09T20:21:54.000Z",
+      "timestamp_est": "2026-12-09T15:21:54-05:00",
+      "tweet_text": "Closing update #ES_F: Excellent FOMC session with good volatility and still going. Newsletter was sent early as there are multiple quality entries in this region we are at now. Expect good follow through this evening",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No specific price levels named; purely a session recap and newsletter reference with no actionable prices introduced."
+    },
+    {
+      "tweet_id": "2130760326803284206",
+      "timestamp_utc": "2026-12-09T20:23:44.000Z",
+      "timestamp_est": "2026-12-09T15:23:44-05:00",
+      "tweet_text": "@Jbuehler777 Too much predicting! FOMC just whips one way then another, just need to react to triggers. It will trap anyone trying to \"predict\"",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about FOMC volatility strategy; no price levels named or actionable triggers cited.",
+      "reply_to": {
+        "tweet_id": "2130753871752601723",
+        "username": "Jbuehler777",
+        "text": "@AdamMancini4 Risk is, that often it seems, that when market moves up after FOMC (or when presser ends) reverse and go to the other side next day.\n\nOf course that can be the short squeeze next day, if sold off a lot..  but can also be the other way around.",
+        "created_at": "2026-12-09T19:58:05.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130763048688247284",
+      "timestamp_utc": "2026-12-09T20:34:33.000Z",
+      "timestamp_est": "2026-12-09T15:34:33-05:00",
+      "tweet_text": "@octoptionist @Jbuehler777 For sure! Today's weakness will help bulls though",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply with no price levels named, no actionable language, no new levels of any kind.",
+      "reply_to": {
+        "tweet_id": "2130762250361491717",
+        "username": "octoptionist",
+        "text": "@AdamMancini4 @Jbuehler777 As you mentioned near the beginning of the day, with the overhead supply, ES can't get ahead of itself if it wants to sustain itself THROUGH it.",
+        "created_at": "2026-12-09T20:31:22.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130764355172204937",
+      "timestamp_utc": "2026-12-09T20:39:44.000Z",
+      "timestamp_est": "2026-12-09T15:39:44-05:00",
+      "tweet_text": "@NYJets2017 Its likely because we had the big \"rubber band\" pullback with this dip today. If bulls want to rally this is the chance",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No price levels named at all; purely directional commentary about a pullback and bull opportunity with no actionable number.",
+      "reply_to": {
+        "tweet_id": "2130762571909148981",
+        "username": "NYJets2017",
+        "text": "@AdamMancini4 I feel that if we reclaim 7212-15 now, esp with $AVGO on deck, we can finally backtest 7319 \u2026 \n\nSeems like the trapping will be done after the 10Q and earnings and we can see a VIX crush and move higher. \n\nLet\u2019s see. Needs to trigger the FBD first",
+        "created_at": "2026-12-09T20:32:39.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130765501383266421",
+      "timestamp_utc": "2026-12-09T20:44:17.000Z",
+      "timestamp_est": "2026-12-09T15:44:17-05:00",
+      "tweet_text": "@ThetaSeller Same spot we've been at since Monday",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply with no price named and no actionable level language. Pure market observation.",
+      "reply_to": {
+        "tweet_id": "2130762370423427251",
+        "username": "ThetaSeller",
+        "text": "@AdamMancini4 Bulls survive? I'm not too sure of that.",
+        "created_at": "2026-12-09T20:31:51.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130765847954374884",
+      "timestamp_utc": "2026-12-09T20:45:40.000Z",
+      "timestamp_est": "2026-12-09T15:45:40-05:00",
+      "tweet_text": "FOMC days are known for 1 thing: Traps, and traps mean Failed Breakdowns. A trap is always preceded by an \"elevator down\" drop. We just sold to 7163. Newsletter readers at 310PM were given the 7168 Failed Breakdown. We are now +66 on that long.\n\n7242, 7264, 7316 next https://t.co/GBzlVE5at9",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7168 FBD is a morning plan level; 7242/7264/7316 are reaffirmations of existing plan levels; 7163 is a price observation. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2130769246578004458",
+      "timestamp_utc": "2026-12-09T20:59:10.000Z",
+      "timestamp_est": "2026-12-09T15:59:10-05:00",
+      "tweet_text": "@Benujpd Just use the non-acceptance protocol then. Much easier!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply tweet with no price levels mentioned at all \u2014 purely conversational protocol advice to a user.",
+      "reply_to": {
+        "tweet_id": "2130766422296977614",
+        "username": "Benujpd",
+        "text": "@AdamMancini4 Adam, do you ever livestream your trading? I\u2019ve tried following your plans in the past, but haven\u2019t been able to clearly identify acceptance. It would be helpful to watch you trade so I can see the conditions as you enter.",
+        "created_at": "2026-12-09T20:47:57.000Z"
+      }
     }
   ]
 }
