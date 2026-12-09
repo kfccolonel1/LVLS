@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T19:19:15.618694+00:00",
-  "fetched_at_est": "2026-12-09T14:19:15.618694-05:00",
+  "fetched_at_utc": "2026-12-09T19:28:26.379249+00:00",
+  "fetched_at_est": "2026-12-09T14:28:26.379249-05:00",
   "last_new_level_added_at_est": "2026-12-09T14:07:14-05:00",
   "todays_new_levels": [
     {
@@ -35,15 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130383472271487220",
-      "timestamp_utc": "2026-12-08T19:26:15.000Z",
-      "timestamp_est": "2026-12-08T14:26:15-05:00",
-      "tweet_text": "There's 7264 hit in #ES_F. 7223 reclaim was the entry given both here for free and in newsletter. Targets given were 7233 (hit), 7242 (hit), 7264 (hit). All done.\n\n7316 is next. While not relevant for day traders, swing traders get the \"Santa Rally\" above. 7316 is critical https://t.co/ljWuS378yF",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7223 entry and 7233/7242/7264/7316 targets are all reaffirmations of morning-plan levels or hindsight references to already-hit targets. No new actionable levels introduced."
-    },
     {
       "tweet_id": "2130390463198708084",
       "timestamp_utc": "2026-12-08T19:54:01.000Z",
@@ -255,6 +246,21 @@
         "username": "PJTrades500",
         "text": "@AdamMancini4 Yea I don\u2019t know man we are one sneeze away from 7109s",
         "created_at": "2026-12-09T19:11:23.000Z"
+      }
+    },
+    {
+      "tweet_id": "2130745424700973106",
+      "timestamp_utc": "2026-12-09T19:24:31.000Z",
+      "timestamp_est": "2026-12-09T14:24:31-05:00",
+      "tweet_text": "@the1geek All in newsletter! Won't be posting supports here for free as much anymore. Engagement too low and newsletter readers pay for it.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices or actionable levels mentioned; tweet is a meta-comment about posting policy and newsletter promotion.",
+      "reply_to": {
+        "tweet_id": "2130744841273508148",
+        "username": "the1geek",
+        "text": "@AdamMancini4 What's next support below 7210?",
+        "created_at": "2026-12-09T19:22:12.000Z"
       }
     }
   ]
