@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T17:53:09.754939+00:00",
-  "fetched_at_est": "2026-12-09T12:53:09.754939-05:00",
+  "fetched_at_utc": "2026-12-09T18:11:16.652121+00:00",
+  "fetched_at_est": "2026-12-09T13:11:16.652121-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -212,6 +212,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Tweet is a typo correction/trade update with no price levels named at all."
+    },
+    {
+      "tweet_id": "2130726518469136592",
+      "timestamp_utc": "2026-12-09T18:09:23.000Z",
+      "timestamp_est": "2026-12-09T13:09:23-05:00",
+      "tweet_text": "Perfectly precise levels today in #ES_F but its noise now until FOMC. 7242 support as posted, tested. Weak now. 7264, 7272, 7292, 7316 were today's targets. All hit except for 7316. 7264 reclaims to trigger back up.\n\n7223, 7210 (watch traps) are below now https://t.co/mZIMD5Kocy",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7264 reclaim is a reaffirmation of morning plan level. 7223/7210 'watch traps' are observational/cautionary mentions, not explicitly named actionable entries with naming language."
     }
   ]
 }
