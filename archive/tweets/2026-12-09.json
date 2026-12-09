@@ -1,0 +1,16 @@
+[
+  {
+    "tweet_id": "2130646972268777665",
+    "timestamp_est": "2026-12-09T07:53:18-05:00",
+    "timestamp_utc": "2026-12-09T12:53:18.000Z",
+    "tweet_text": "The same trade paid us over and over this week. Its all about 7223 and 7223 reclaims are the long trigger. We got it Monday, yesterday, and 10 minutes ago. 7210/7223 to 7264=chop\n\nPlan: 7242 next, reclaim sees 7264. Then 7272, 7290, 7316. Sell&lt;7210 today. Ride runner until FOMC https://t.co/JzyQrcrI8T",
+    "added_bull_levels": [
+      7223.0,
+      7242.0
+    ],
+    "added_bear_levels": [
+      7210.0
+    ],
+    "notes": "7223 named as long trigger (reclaim=entry), 7242 as next target, 7210 as sell trigger \u2014 all actionable with naming language; not in morning plan."
+  }
+]
