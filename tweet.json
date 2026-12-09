@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T13:42:59.700763+00:00",
-  "fetched_at_est": "2026-12-09T08:42:59.700763-05:00",
+  "fetched_at_utc": "2026-12-09T13:56:35.641303+00:00",
+  "fetched_at_est": "2026-12-09T08:56:35.641303-05:00",
   "last_new_level_added_at_est": "2026-12-09T07:53:18-05:00",
   "todays_new_levels": [
     {
@@ -212,6 +212,15 @@
         "text": "@AdamMancini4 This is insane. Every single day bulls are showing up at the lows. That's 3 tick FBD of yesterday's lows.",
         "created_at": "2026-12-09T12:56:30.000Z"
       }
+    },
+    {
+      "tweet_id": "2130662043976163657",
+      "timestamp_utc": "2026-12-09T13:53:11.000Z",
+      "timestamp_est": "2026-12-09T08:53:11-05:00",
+      "tweet_text": "Long continues to pay in #ES_F. We are rangebound 7210/7223 to 7264 and 7223 reclaims are paying over and over. Today's targets were 7242, 7264, then breakout to 7272, 7290, 7316. Most the action today will be after FOMC, don't overtrade before then. Everything 7264-7210=chop https://t.co/UKfz6VEZUY",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7210, 7223, 7242, 7264, 7272, 7290, 7316) are observations of current range action or reaffirmations of morning plan levels; no new actionable levels named."
     }
   ]
 }
