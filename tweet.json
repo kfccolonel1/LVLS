@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-09T19:51:22.053843+00:00",
-  "fetched_at_est": "2026-12-09T14:51:22.053843-05:00",
+  "fetched_at_utc": "2026-12-09T19:56:03.240758+00:00",
+  "fetched_at_est": "2026-12-09T14:56:03.240758-05:00",
   "last_new_level_added_at_est": "2026-12-09T14:07:14-05:00",
   "todays_new_levels": [
     {
@@ -35,30 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130390463198708084",
-      "timestamp_utc": "2026-12-08T19:54:01.000Z",
-      "timestamp_est": "2026-12-08T14:54:01-05:00",
-      "tweet_text": "Closing update #ES_F: After the rally from the 7223 reclaim long given here and in newsletter, we are at the first big inflection point up at 7264. Above here we see 7272, 7292, then 7316 which is a major macro pivot. Newsletter just sent with entries in this region. Move coming",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7264 mentioned as 'first big inflection point' but not in morning plan; however it reads as a reaffirmation/newsletter reference rather than a newly named actionable level introduced here. 7272, 7292, 7316 are all morning-plan levels."
-    },
-    {
-      "tweet_id": "2130390857941729508",
-      "timestamp_utc": "2026-12-08T19:55:35.000Z",
-      "timestamp_est": "2026-12-08T14:55:35-05:00",
-      "tweet_text": "@NYJets2017 As long as bulls don't rush it. We've got some early bearish divergences forming on the higher time frames. It can be worked off if we build structure/price takes its time below 7316 which would allow a sustained rally into the new year. There are many big resistances above 7316",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7316 is already in the morning plan; tweet is commentary on market structure/divergences with no new actionable price levels named.",
-      "reply_to": {
-        "tweet_id": "2130383862689562843",
-        "username": "NYJets2017",
-        "text": "@AdamMancini4 Excellent entries as always @AdamMancini4 \n\nYou think Santa comes on any sustained reclaim of 7316? \n\nAfter tomorrow\u2019s cluster of catalysts\u2026 any holds above = Santa rally? \n\nHonestly would be a nice break to get the old grind up days of the past!",
-        "created_at": "2026-12-08T19:27:48.000Z"
-      }
-    },
     {
       "tweet_id": "2130446579949531537",
       "timestamp_utc": "2026-12-08T23:37:01.000Z",
