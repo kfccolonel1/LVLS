@@ -1,26 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T12:57:13.376733+00:00",
-  "fetched_at_est": "2026-12-10T07:57:13.376733-05:00",
+  "fetched_at_utc": "2026-12-10T13:10:55.156850+00:00",
+  "fetched_at_est": "2026-12-10T08:10:55.156850-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2130650748572586404",
-      "timestamp_utc": "2026-12-09T13:08:18.000Z",
-      "timestamp_est": "2026-12-09T08:08:18-05:00",
-      "tweet_text": "@ES_Money_Print My system performs best in this type of context. Works best in downtrends, second best in ranging markets like this, then underperforms in strong markets",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about system performance in different market conditions. No price levels named or actionable instructions given.",
-      "reply_to": {
-        "tweet_id": "2130647777537589390",
-        "username": "ES_Money_Print",
-        "text": "@AdamMancini4 This is insane. Every single day bulls are showing up at the lows. That's 3 tick FBD of yesterday's lows.",
-        "created_at": "2026-12-09T12:56:30.000Z"
-      }
-    },
     {
       "tweet_id": "2130662043976163657",
       "timestamp_utc": "2026-12-09T13:53:11.000Z",
@@ -338,6 +323,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7210-15 and 7223 are supports mentioned but not in naming/actionable language as new levels; 7244/7264/7290 are morning-plan reaffirmations. No genuinely new major levels."
+    },
+    {
+      "tweet_id": "2131012653476929809",
+      "timestamp_utc": "2026-12-10T13:06:23.000Z",
+      "timestamp_est": "2026-12-10T08:06:23-05:00",
+      "tweet_text": "TYPO: 7168 reclaim was the entry given in newsletter, not 7163 reclaim",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Typo correction referencing 7168 (already in morning plan). No new actionable level introduced."
     }
   ]
 }
