@@ -145,5 +145,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply to a user; no price levels named, no actionable language, purely commentary about historical performance."
+  },
+  {
+    "tweet_id": "2131067975293899023",
+    "timestamp_est": "2026-12-10T11:46:13-05:00",
+    "timestamp_utc": "2026-12-10T16:46:13.000Z",
+    "tweet_text": "@jlitz7878 I did trade them for about 15-16 years but they were lowering my returns. Failed Breakdown/long only far better especially in downtrending markets. Would not recommend shorting ES",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply about trading philosophy/strategy preference. No prices mentioned, no actionable levels named."
+  },
+  {
+    "tweet_id": "2131068072500789581",
+    "timestamp_est": "2026-12-10T11:46:36-05:00",
+    "timestamp_utc": "2026-12-10T16:46:36.000Z",
+    "tweet_text": "@RichAlford Yes I'd switch as soon as the new one comes out",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply to user about switching subscriptions; no price levels mentioned at all."
   }
 ]
