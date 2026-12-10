@@ -138,7 +138,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136, which would open a path back toward 7210-15 and eventually 7316. He will only buy Failed Breakdowns (flush of a low, then recovery), not chase. The key pivot is 7210-15: bears remain in control below it and bulls need to reclaim it to stop the selling. 7316 is the broader bull/bear line. Bear case starts below 7066.",
-  "fetched_at": "2026-12-10T21:47:21.502063+00:00",
-  "source_hash": "360ccfcb04af7231"
+  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136 as stepping stones back toward 7210-15. Those reclaims are the trigger entries; without them there is nothing to do. The daily pivot is 7210-15: bulls need to recover that zone to stop the bearish trend, while price staying below it keeps bears in control. Below 7066 opens a potential breakdown toward 7040 and 7002.",
+  "fetched_at": "2026-12-10T22:16:21.991433+00:00",
+  "source_hash": "d7ae7e2cea2cbbce"
 }
