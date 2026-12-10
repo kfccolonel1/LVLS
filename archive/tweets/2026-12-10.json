@@ -43,5 +43,35 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure commentary on volatility and market conditions; no price levels named or actionable triggers of any kind."
+  },
+  {
+    "tweet_id": "2131019918816542925",
+    "timestamp_est": "2026-12-10T08:35:15-05:00",
+    "timestamp_utc": "2026-12-10T13:35:15.000Z",
+    "tweet_text": "@Jbuehler777 I do for fun on some weekends but I've been cutting back on that as well. Unfortunately many people can't seperate that from day trading (my actual job) and I often get more commentary about that than I do about my actual system. So I have to \"pick a lane\" unfortunately.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a personal/conversational reply about work-life balance; no price levels or actionable trading information mentioned."
+  },
+  {
+    "tweet_id": "2131020180339749030",
+    "timestamp_est": "2026-12-10T08:36:18-05:00",
+    "timestamp_utc": "2026-12-10T13:36:18.000Z",
+    "tweet_text": "@lamarroemer Can enter 600 points higher if you still think it has a level to level move left! Would require some extremely anomalous circumstances though such as wick that moved that distance in the normal window in which the non-acceptance protocol would occur",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet discussing hypothetical entry '600 points higher' as math/distance commentary, no explicit actionable price named."
+  },
+  {
+    "tweet_id": "2131020623191105949",
+    "timestamp_est": "2026-12-10T08:38:03-05:00",
+    "timestamp_utc": "2026-12-10T13:38:03.000Z",
+    "tweet_text": "This has been a dream market for #ES_F day traders. Yesterday, the 7168 Failed Breakdown was our long trigger given at 310pm to readers. It paid 3x for +126, +138, and +68 points last eve. For now, still glued to the 7223 magnet\n\nWatch 7215 reclaims to see 7223, 7234, 7244+ https://t.co/LA7B5RJkdH",
+    "added_bull_levels": [
+      7223.0,
+      7234.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7223 named as 'magnet' and actionable watch target; 7234 named as next level above in 'Watch...to see' chain. Both are new, not in morning plan."
   }
 ]
