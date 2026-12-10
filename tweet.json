@@ -1,10 +1,18 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T13:29:21.573313+00:00",
-  "fetched_at_est": "2026-12-10T08:29:21.573313-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-10T13:38:32.679240+00:00",
+  "fetched_at_est": "2026-12-10T08:38:32.679240-05:00",
+  "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7234.0,
+      "side": "bull",
+      "added_at_est": "2026-12-10T08:38:03-05:00",
+      "expires_at_est": "2026-12-10T16:38:03-05:00",
+      "from_tweet_id": "2131020623191105949"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2130662043976163657",
@@ -377,6 +385,48 @@
         "text": "@AdamMancini4 Just got paid again..  I can understand you love these markets",
         "created_at": "2026-12-10T13:21:29.000Z"
       }
+    },
+    {
+      "tweet_id": "2131019918816542925",
+      "timestamp_utc": "2026-12-10T13:35:15.000Z",
+      "timestamp_est": "2026-12-10T08:35:15-05:00",
+      "tweet_text": "@Jbuehler777 I do for fun on some weekends but I've been cutting back on that as well. Unfortunately many people can't seperate that from day trading (my actual job) and I often get more commentary about that than I do about my actual system. So I have to \"pick a lane\" unfortunately.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a personal/conversational reply about work-life balance; no price levels or actionable trading information mentioned.",
+      "reply_to": {
+        "tweet_id": "2131018640908788085",
+        "username": "Jbuehler777",
+        "text": "@AdamMancini4 I understand your approach, although you often give also your outlook of bigger picture and what you think path would be.\n\nBut yes it was great for your strategy giving you nice reclaims over and over.",
+        "created_at": "2026-12-10T13:30:11.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131020180339749030",
+      "timestamp_utc": "2026-12-10T13:36:18.000Z",
+      "timestamp_est": "2026-12-10T08:36:18-05:00",
+      "tweet_text": "@lamarroemer Can enter 600 points higher if you still think it has a level to level move left! Would require some extremely anomalous circumstances though such as wick that moved that distance in the normal window in which the non-acceptance protocol would occur",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply tweet discussing hypothetical entry '600 points higher' as math/distance commentary, no explicit actionable price named.",
+      "reply_to": {
+        "tweet_id": "2131015483784659337",
+        "username": "lamarroemer",
+        "text": "@AdamMancini4 Have you ever entered a non acceptance protocol 120 points higher? Can\u2019t wait to read newsletter tonight.",
+        "created_at": "2026-12-10T13:17:38.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131020623191105949",
+      "timestamp_utc": "2026-12-10T13:38:03.000Z",
+      "timestamp_est": "2026-12-10T08:38:03-05:00",
+      "tweet_text": "This has been a dream market for #ES_F day traders. Yesterday, the 7168 Failed Breakdown was our long trigger given at 310pm to readers. It paid 3x for +126, +138, and +68 points last eve. For now, still glued to the 7223 magnet\n\nWatch 7215 reclaims to see 7223, 7234, 7244+ https://t.co/LA7B5RJkdH",
+      "added_bull_levels": [
+        7223.0,
+        7234.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7223 named as 'magnet' and actionable watch target; 7234 named as next level above in 'Watch...to see' chain. Both are new, not in morning plan."
     }
   ]
 }
