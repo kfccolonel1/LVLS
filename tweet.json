@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T16:17:27.757034+00:00",
-  "fetched_at_est": "2026-12-10T11:17:27.757034-05:00",
+  "fetched_at_utc": "2026-12-10T16:22:03.508297+00:00",
+  "fetched_at_est": "2026-12-10T11:22:03.508297-05:00",
   "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
   "todays_new_levels": [
     {
@@ -14,21 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130699170310668472",
-      "timestamp_utc": "2026-12-09T16:20:43.000Z",
-      "timestamp_est": "2026-12-09T11:20:43-05:00",
-      "tweet_text": "@jdswain3 @NYJets2017 Yes but its very important not to predict, just react to the triggers",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about trading methodology; no price levels named or referenced whatsoever.",
-      "reply_to": {
-        "tweet_id": "2130676863781511200",
-        "username": "jdswain3",
-        "text": "@AdamMancini4 @NYJets2017 Good morning Adam,  is still still true about the bearish divergences?",
-        "created_at": "2026-12-09T14:52:05.000Z"
-      }
-    },
     {
       "tweet_id": "2130715107055309305",
       "timestamp_utc": "2026-12-09T17:24:02.000Z",
