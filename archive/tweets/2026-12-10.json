@@ -292,5 +292,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply to a user with no price levels mentioned at all \u2014 purely conversational."
+  },
+  {
+    "tweet_id": "2131094177991594130",
+    "timestamp_est": "2026-12-10T13:30:20-05:00",
+    "timestamp_utc": "2026-12-10T18:30:20.000Z",
+    "tweet_text": "@jake_lamotta_23 @YannickJamey That will use the new March contract since it will be for Tuesday. Full instructions are in the \"housekeeping notices\" section at the top of the newsletter",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is an admin/housekeeping reply about contract rollover instructions. No prices or actionable levels mentioned."
   }
 ]
