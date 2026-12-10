@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T13:57:01.506413+00:00",
-  "fetched_at_est": "2026-12-10T08:57:01.506413-05:00",
+  "fetched_at_utc": "2026-12-10T14:28:38.932008+00:00",
+  "fetched_at_est": "2026-12-10T09:28:38.932008-05:00",
   "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
   "todays_new_levels": [
     {
@@ -427,6 +427,24 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Tweet is a referral to newsletter with no explicit price named; no actionable level introduced."
+    },
+    {
+      "tweet_id": "2131032289526104163",
+      "timestamp_utc": "2026-12-10T14:24:25.000Z",
+      "timestamp_est": "2026-12-10T09:24:25-05:00",
+      "tweet_text": "Last late afternoon/evening was likely (due to FOMC) the most lucrative 12hr window for #ES_F 2026 with the 7165 Failed Breakdown paying out 3x for +126, +138 and +68 points. Today is protect profit mode.\n\n7210-15 must reclaim to rally again to 7223, 7242, 7264+ https://t.co/D3p3BHXM98",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7210-15 and 7223 are observations/targets in context of recap; 7242 and 7264 are morning-plan levels. No genuinely new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2131032775096713651",
+      "timestamp_utc": "2026-12-10T14:26:20.000Z",
+      "timestamp_est": "2026-12-10T09:26:20-05:00",
+      "tweet_text": "Note: Downside support entries/levels only in newsletter going forward",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No specific price levels named; tweet is a procedural/format announcement about newsletter content, not an actionable level."
     }
   ]
 }
