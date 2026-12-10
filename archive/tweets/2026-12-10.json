@@ -328,5 +328,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure directional commentary with no specific price named; no actionable level introduced."
+  },
+  {
+    "tweet_id": "2131106513368584261",
+    "timestamp_est": "2026-12-10T14:19:21-05:00",
+    "timestamp_utc": "2026-12-10T19:19:21.000Z",
+    "tweet_text": "@AStendorr ES is still in a healthy bull market on a macro level, the bearish control is purely from an intraday perspective (which is what I trade)",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure macro commentary with no actionable price named; no levels of any kind mentioned."
   }
 ]
