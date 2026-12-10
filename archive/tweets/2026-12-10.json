@@ -34,5 +34,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet with general market commentary only; no price levels named, no actionable signals whatsoever."
+  },
+  {
+    "tweet_id": "2131017529128579219",
+    "timestamp_est": "2026-12-10T08:25:45-05:00",
+    "timestamp_utc": "2026-12-10T13:25:45.000Z",
+    "tweet_text": "@Jbuehler777 Day traders don't care about direction! Just care about volatility...generally though volatility is better in downtrends (which is why I hate trading uptrends) but we can get great volatility in rangebound markets like this week as well)",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure commentary on volatility and market conditions; no price levels named or actionable triggers of any kind."
   }
 ]
