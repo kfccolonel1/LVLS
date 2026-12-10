@@ -319,5 +319,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about historical volatility; no price levels named or actionable language used."
+  },
+  {
+    "tweet_id": "2131100995669172240",
+    "timestamp_est": "2026-12-10T13:57:25-05:00",
+    "timestamp_utc": "2026-12-10T18:57:25.000Z",
+    "tweet_text": "@AStendorr Bears still retain full control technically as discussed in newsletter. Won't change until we start to recover major backtest shelves.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure directional commentary with no specific price named; no actionable level introduced."
   }
 ]
