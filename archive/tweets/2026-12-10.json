@@ -235,5 +235,26 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No price levels mentioned at all; tweet is general commentary about evening rally tendencies after close sell-offs, with no actionable prices named."
+  },
+  {
+    "tweet_id": "2131090492469256679",
+    "timestamp_est": "2026-12-10T13:15:41-05:00",
+    "timestamp_utc": "2026-12-10T18:15:41.000Z",
+    "tweet_text": "Volatility low &amp; little to do in #ES_F. This has been the best 24hr window of 2026 in terms of entry frequency /follow through. Protect gains. Bears control under 7210. Don't knife catch, reclaims only\n\n7136 must reclaim to rip (likely late day/evening). 7108 reclaim below there https://t.co/7Qb4SvIQBi",
+    "added_bull_levels": [
+      7136.0,
+      7108.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7136 and 7108 named as explicit reclaim triggers for bull action \u2014 not in morning plan. '7136 must reclaim to rip' and '7108 reclaim below there' satisfy naming+actionable criteria."
+  },
+  {
+    "tweet_id": "2131090576309178497",
+    "timestamp_est": "2026-12-10T13:16:01-05:00",
+    "timestamp_utc": "2026-12-10T18:16:01.000Z",
+    "tweet_text": "https://t.co/GBwsd7DMub",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a URL with no extractable text or price levels to analyze."
   }
 ]
