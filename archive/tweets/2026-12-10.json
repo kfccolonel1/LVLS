@@ -127,5 +127,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply about system performance in different market conditions; no price levels named or actionable triggers mentioned."
+  },
+  {
+    "tweet_id": "2131066835030405209",
+    "timestamp_est": "2026-12-10T11:41:41-05:00",
+    "timestamp_utc": "2026-12-10T16:41:41.000Z",
+    "tweet_text": "Note: 7136 recoveries are also an actionable entry. All other entries and levels are in newsletter. I do not share full content here anymore due to low engagement/due to the fact newsletter readers pay for it",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7136 is not in morning plan, but it is very close to 7141 (morning plan). However, the tweet references 'newsletter' levels not shared here \u2014 7136 recovery is actionable but ambiguous enough to defer. Conservative bias applied."
+  },
+  {
+    "tweet_id": "2131067013460324360",
+    "timestamp_est": "2026-12-10T11:42:23-05:00",
+    "timestamp_utc": "2026-12-10T16:42:23.000Z",
+    "tweet_text": "@PJTrades500 Doesn't get better! Looked back in my records and we havn't had a 24 hour window like this in nearly two years",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply to a user; no price levels named, no actionable language, purely commentary about historical performance."
   }
 ]
