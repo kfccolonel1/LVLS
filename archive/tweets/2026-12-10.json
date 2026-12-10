@@ -256,5 +256,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a URL with no extractable text or price levels to analyze."
+  },
+  {
+    "tweet_id": "2131091533843886084",
+    "timestamp_est": "2026-12-10T13:19:50-05:00",
+    "timestamp_utc": "2026-12-10T18:19:50.000Z",
+    "tweet_text": "@chris4eye Had the 7210-15 reclaim this morning, nothing good since. Will be lots of entries this evening/later today though!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7210-15 is a reaffirmation of morning plan level 7212.5; rest is commentary on trade action and future outlook with no new actionable price named."
+  },
+  {
+    "tweet_id": "2131091785531490798",
+    "timestamp_est": "2026-12-10T13:20:50-05:00",
+    "timestamp_utc": "2026-12-10T18:20:50.000Z",
+    "tweet_text": "@CraigWittig I'm not liking anything down here. Low volatility grind, I don't touch this. If we get a snap back to recover 7108 or 7136 in particular I'd be getting long again",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7108 and 7136 are conversational recovery references in a reply, not explicitly named as new major levels with actionable naming language."
   }
 ]
