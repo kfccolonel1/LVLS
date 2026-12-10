@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T21:10:51.912149+00:00",
-  "fetched_at_est": "2026-12-10T16:10:51.912149-05:00",
+  "fetched_at_utc": "2026-12-10T21:15:33.222209+00:00",
+  "fetched_at_est": "2026-12-10T16:15:33.222209-05:00",
   "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
   "todays_new_levels": [
     {
@@ -536,6 +536,21 @@
         "username": "NYJets2017",
         "text": "@AdamMancini4 Isn\u2019t it 7136, the NVDA spike base that needs to recover, 7108 is a tiny low \u2026 30 point low. \n\n7136 is a 170 pt low",
         "created_at": "2026-12-10T20:45:18.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131135044471111865",
+      "timestamp_utc": "2026-12-10T21:12:43.000Z",
+      "timestamp_est": "2026-12-10T16:12:43-05:00",
+      "tweet_text": "@lamarroemer @NYJets2017 Went to ~7168 not 7163. If i wrote 63 it was a typo. Same entry still applies using the non-acceptance protocol",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Correction/clarification of existing morning plan level 7168; no new actionable level introduced, just a typo correction and reaffirmation.",
+      "reply_to": {
+        "tweet_id": "2131134336120270939",
+        "username": "lamarroemer",
+        "text": "@NYJets2017 @AdamMancini4 Did anyone else have ES going to 7163 a third time like the newsletter said, or did he probably just play the back test  at 7169 instead of the reclaim the newsletter shows.",
+        "created_at": "2026-12-10T21:09:54.000Z"
       }
     }
   ]
