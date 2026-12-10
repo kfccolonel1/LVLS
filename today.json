@@ -138,7 +138,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136, which would open a path back toward 7210-15 and eventually 7316. He will only enter on Failed Breakdowns (flush a low, recover it, then long). The key pivot is 7210-15: bulls need to reclaim this level (and then 7316) to stop the selling pressure; below it bears remain in control. No directional prediction \u2014 he reacts to triggers level by level.",
-  "fetched_at": "2026-12-10T21:35:54.015090+00:00",
-  "source_hash": "4f1abece586ebeb9"
+  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136, which would open a path back toward 7210-15 and eventually 7316. He will only buy Failed Breakdowns (flush of a low, then recovery), not chase. The key pivot is 7210-15: bears remain in control below it and bulls need to reclaim it to stop the selling. 7316 is the broader bull/bear line. Bear case starts below 7066.",
+  "fetched_at": "2026-12-10T21:47:21.502063+00:00",
+  "source_hash": "360ccfcb04af7231"
 }
