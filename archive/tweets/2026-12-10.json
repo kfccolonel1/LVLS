@@ -301,5 +301,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is an admin/housekeeping reply about contract rollover instructions. No prices or actionable levels mentioned."
+  },
+  {
+    "tweet_id": "2131098363667808345",
+    "timestamp_est": "2026-12-10T13:46:58-05:00",
+    "timestamp_utc": "2026-12-10T18:46:58.000Z",
+    "tweet_text": "@AStendorr Hopefully it continues! Might see some green around the holidays unfortunately but then hopefully vol continues into Jan",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about seasonal market outlook. No prices, no actionable levels, no naming language whatsoever."
+  },
+  {
+    "tweet_id": "2131098519813402793",
+    "timestamp_est": "2026-12-10T13:47:35-05:00",
+    "timestamp_utc": "2026-12-10T18:47:35.000Z",
+    "tweet_text": "@jbranchini1 Yesterday was up there - went back in my records havn't seen that kind of whipsaw in nearly two years",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about historical volatility; no price levels named or actionable language used."
   }
 ]
