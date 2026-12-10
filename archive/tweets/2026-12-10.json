@@ -217,5 +217,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about timing/pattern speculation; no actionable price level named at all."
+  },
+  {
+    "tweet_id": "2131087901140332906",
+    "timestamp_est": "2026-12-10T13:05:23-05:00",
+    "timestamp_utc": "2026-12-10T18:05:23.000Z",
+    "tweet_text": "@repetak In newsletter - no longer posting downside supports here",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No price levels mentioned; tweet is a meta-commentary about where content is posted, not an actionable level."
+  },
+  {
+    "tweet_id": "2131088214584611010",
+    "timestamp_est": "2026-12-10T13:06:38-05:00",
+    "timestamp_utc": "2026-12-10T18:06:38.000Z",
+    "tweet_text": "@ArcherCapitall @jdswain3 If ES sells into the close we very frequently rally in the evening. Its a well known statistically tendency in ES. On these days I like stalking entries in the final hour or early evening.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No price levels mentioned at all; tweet is general commentary about evening rally tendencies after close sell-offs, with no actionable prices named."
   }
 ]
