@@ -1,25 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T04:55:17.584998+00:00",
-  "fetched_at_est": "2026-12-09T23:55:17.584998-05:00",
+  "fetched_at_utc": "2026-12-10T12:57:13.376733+00:00",
+  "fetched_at_est": "2026-12-10T07:57:13.376733-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2130646972268777665",
-      "timestamp_utc": "2026-12-09T12:53:18.000Z",
-      "timestamp_est": "2026-12-09T07:53:18-05:00",
-      "tweet_text": "The same trade paid us over and over this week. Its all about 7223 and 7223 reclaims are the long trigger. We got it Monday, yesterday, and 10 minutes ago. 7210/7223 to 7264=chop\n\nPlan: 7242 next, reclaim sees 7264. Then 7272, 7290, 7316. Sell&lt;7210 today. Ride runner until FOMC https://t.co/JzyQrcrI8T",
-      "added_bull_levels": [
-        7223.0,
-        7242.0
-      ],
-      "added_bear_levels": [
-        7210.0
-      ],
-      "notes": "7223 named as long trigger (reclaim=entry), 7242 as next target, 7210 as sell trigger \u2014 all actionable with naming language; not in morning plan."
-    },
     {
       "tweet_id": "2130650748572586404",
       "timestamp_utc": "2026-12-09T13:08:18.000Z",
@@ -343,6 +329,15 @@
         "text": "EVERY FAILED BREAKDOWN HIT \ud83d\ude02\n\nHow do we play this one @AdamMancini4 lol. \n\n#es_f #futures #stocks #SPX #SPY https://t.co/yYSdJZ3KGg",
         "created_at": "2026-12-09T23:28:30.000Z"
       }
+    },
+    {
+      "tweet_id": "2131009870161912036",
+      "timestamp_utc": "2026-12-10T12:55:19.000Z",
+      "timestamp_est": "2026-12-10T07:55:19-05:00",
+      "tweet_text": "Day 4 at the 7223 magnet but we were paid massively yesterday in #ES_F. Per 310pm newsletter, 7163 reclaims were our longer trigger. Afterwards, we got this *3x*, paying +136, +138, and +68.\n\nPlan: Ride runner. 7210-15, 7223=supports. 7234, 7244 (watch reclaims), 7264, 7290 next https://t.co/Rw9izVV7rk",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7210-15 and 7223 are supports mentioned but not in naming/actionable language as new levels; 7244/7264/7290 are morning-plan reaffirmations. No genuinely new major levels."
     }
   ]
 }
