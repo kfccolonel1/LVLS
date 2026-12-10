@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T20:43:27.084299+00:00",
-  "fetched_at_est": "2026-12-10T15:43:27.084299-05:00",
+  "fetched_at_utc": "2026-12-10T20:48:02.778377+00:00",
+  "fetched_at_est": "2026-12-10T15:48:02.778377-05:00",
   "last_new_level_added_at_est": "2026-12-10T13:15:41-05:00",
   "todays_new_levels": [
     {
@@ -28,30 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130765501383266421",
-      "timestamp_utc": "2026-12-09T20:44:17.000Z",
-      "timestamp_est": "2026-12-09T15:44:17-05:00",
-      "tweet_text": "@ThetaSeller Same spot we've been at since Monday",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply with no price named and no actionable level language. Pure market observation.",
-      "reply_to": {
-        "tweet_id": "2130762370423427251",
-        "username": "ThetaSeller",
-        "text": "@AdamMancini4 Bulls survive? I'm not too sure of that.",
-        "created_at": "2026-12-09T20:31:51.000Z"
-      }
-    },
-    {
-      "tweet_id": "2130765847954374884",
-      "timestamp_utc": "2026-12-09T20:45:40.000Z",
-      "timestamp_est": "2026-12-09T15:45:40-05:00",
-      "tweet_text": "FOMC days are known for 1 thing: Traps, and traps mean Failed Breakdowns. A trap is always preceded by an \"elevator down\" drop. We just sold to 7163. Newsletter readers at 310PM were given the 7168 Failed Breakdown. We are now +66 on that long.\n\n7242, 7264, 7316 next https://t.co/GBzlVE5at9",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7168 FBD is a morning plan level; 7242/7264/7316 are reaffirmations of existing plan levels; 7163 is a price observation. No new actionable levels introduced."
-    },
     {
       "tweet_id": "2130769246578004458",
       "timestamp_utc": "2026-12-09T20:59:10.000Z",
