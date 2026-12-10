@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T13:43:19.687505+00:00",
-  "fetched_at_est": "2026-12-10T08:43:19.687505-05:00",
+  "fetched_at_utc": "2026-12-10T13:57:01.506413+00:00",
+  "fetched_at_est": "2026-12-10T08:57:01.506413-05:00",
   "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130662043976163657",
-      "timestamp_utc": "2026-12-09T13:53:11.000Z",
-      "timestamp_est": "2026-12-09T08:53:11-05:00",
-      "tweet_text": "Long continues to pay in #ES_F. We are rangebound 7210/7223 to 7264 and 7223 reclaims are paying over and over. Today's targets were 7242, 7264, then breakout to 7272, 7290, 7316. Most the action today will be after FOMC, don't overtrade before then. Everything 7264-7210=chop https://t.co/UKfz6VEZUY",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7210, 7223, 7242, 7264, 7272, 7290, 7316) are observations of current range action or reaffirmations of morning plan levels; no new actionable levels named."
-    },
     {
       "tweet_id": "2130674302643257523",
       "timestamp_utc": "2026-12-09T14:41:54.000Z",
