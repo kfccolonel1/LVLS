@@ -1,31 +1,60 @@
 {
-  "session_date": "2026-12-10",
-  "daily_pivot": 7316.0,
-  "regime_hint": "C2",
+  "session_date": "2026-12-11",
+  "daily_pivot": 7210.0,
+  "regime_hint": "C4",
   "significant_lows": [
-    7212.5,
-    7190.0,
-    7168.0,
-    7152.5,
-    7141.0,
-    7096.0,
     7085.0,
-    7052.0,
-    7038.0,
+    7066.0,
+    7040.0,
+    7030.0,
     7002.0,
-    6982.0
+    6982.0,
+    6967.0,
+    6956.0,
+    6941.0,
+    6925.0,
+    6900.0,
+    6879.0
   ],
   "bull_levels": [
     {
-      "price": 7244.0,
+      "price": 7108.0,
       "major": true
     },
     {
-      "price": 7255.0,
+      "price": 7136.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
+      "major": true
+    },
+    {
+      "price": 7168.0,
+      "major": true
+    },
+    {
+      "price": 7180.0,
+      "major": true
+    },
+    {
+      "price": 7212.5,
+      "major": true
+    },
+    {
+      "price": 7242.0,
       "major": true
     },
     {
       "price": 7264.0,
+      "major": true
+    },
+    {
+      "price": 7272.0,
+      "major": true
+    },
+    {
+      "price": 7282.0,
       "major": true
     },
     {
@@ -37,11 +66,11 @@
       "major": true
     },
     {
-      "price": 7342.0,
+      "price": 7335.0,
       "major": true
     },
     {
-      "price": 7370.0,
+      "price": 7362.0,
       "major": true
     },
     {
@@ -55,95 +84,23 @@
     {
       "price": 7438.0,
       "major": true
-    },
-    {
-      "price": 7455.0,
-      "major": true
-    },
-    {
-      "price": 7472.0,
-      "major": true
-    },
-    {
-      "price": 7508.0,
-      "major": true
-    },
-    {
-      "price": 7519.0,
-      "major": true
-    },
-    {
-      "price": 7549.0,
-      "major": true
-    },
-    {
-      "price": 7569.0,
-      "major": true
-    },
-    {
-      "price": 7600.0,
-      "major": true
-    },
-    {
-      "price": 7639.0,
-      "major": true
-    },
-    {
-      "price": 7650.0,
-      "major": true
-    },
-    {
-      "price": 7676.0,
-      "major": true
-    },
-    {
-      "price": 7690.0,
-      "major": true
-    },
-    {
-      "price": 7711.0,
-      "major": true
-    },
-    {
-      "price": 7740.0,
-      "major": true
     }
   ],
   "bear_levels": [
-    {
-      "price": 7212.5,
-      "major": true
-    },
-    {
-      "price": 7190.0,
-      "major": true
-    },
-    {
-      "price": 7168.0,
-      "major": true
-    },
-    {
-      "price": 7152.5,
-      "major": true
-    },
-    {
-      "price": 7141.0,
-      "major": true
-    },
-    {
-      "price": 7096.0,
-      "major": true
-    },
     {
       "price": 7085.0,
       "major": true
     },
     {
-      "price": 7052.0,
+      "price": 7066.0,
       "major": true
     },
     {
-      "price": 7038.0,
+      "price": 7040.0,
+      "major": true
+    },
+    {
+      "price": 7030.0,
       "major": true
     },
     {
@@ -153,11 +110,35 @@
     {
       "price": 6982.0,
       "major": true
+    },
+    {
+      "price": 6967.0,
+      "major": true
+    },
+    {
+      "price": 6956.0,
+      "major": true
+    },
+    {
+      "price": 6941.0,
+      "major": true
+    },
+    {
+      "price": 6925.0,
+      "major": true
+    },
+    {
+      "price": 6900.0,
+      "major": true
+    },
+    {
+      "price": 6879.0,
+      "major": true
     }
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "ES has been stuck in a tight range between 7210-15 and 7264 all week. The trader is holding a 10% long runner from Wednesday's 7212 failed-breakdown trade and leans bullish. He wants to see ES break above 7264, then reclaim 7316 \u2014 the key bull/bear dividing line. Above 7316 the path opens to 7342, 7370, and 7416. Below 7210 the bulls lose control and the bias flips bearish.",
-  "fetched_at": "2026-12-09T22:52:30.144278+00:00",
-  "source_hash": "29ab0f32b712b152"
+  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136 as stepping stones back toward the 7210-15 zone. He will only enter on Failed Breakdowns (flush a low, recover it, then buy). The daily pivot is 7210-15: bulls need to reclaim this level (and ultimately 7316) to regain control; below it, bears remain in charge and most bounces are expected to stay weak.",
+  "fetched_at": "2026-12-10T21:05:07.075470+00:00",
+  "source_hash": "938592f6b646fcd6"
 }
