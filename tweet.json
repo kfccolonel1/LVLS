@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T18:21:34.630713+00:00",
-  "fetched_at_est": "2026-12-10T13:21:34.630713-05:00",
+  "fetched_at_utc": "2026-12-10T18:26:23.672021+00:00",
+  "fetched_at_est": "2026-12-10T13:26:23.672021-05:00",
   "last_new_level_added_at_est": "2026-12-10T13:15:41-05:00",
   "todays_new_levels": [
     {
@@ -596,6 +596,36 @@
         "username": "CraigWittig",
         "text": "@AdamMancini4 Are we liking the entry just below 7100? I am a NL sub!",
         "created_at": "2026-12-10T18:11:58.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131092916416254356",
+      "timestamp_utc": "2026-12-10T18:25:19.000Z",
+      "timestamp_est": "2026-12-10T13:25:19-05:00",
+      "tweet_text": "@YannickJamey Yes, I'll be rolling on Monday at 6pm this week!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a scheduling/logistical reply to a user about rolling futures, no price levels mentioned at all.",
+      "reply_to": {
+        "tweet_id": "2131092519924687323",
+        "username": "YannickJamey",
+        "text": "@AdamMancini4 Hey Adam, just checking you\u2019re still using Dec contract levels correct? We\u2019re currently at around 7086",
+        "created_at": "2026-12-10T18:23:45.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131092999224316023",
+      "timestamp_utc": "2026-12-10T18:25:39.000Z",
+      "timestamp_est": "2026-12-10T13:25:39-05:00",
+      "tweet_text": "@Trevormiles16 Yes, fairly simple one there!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to a user with no price levels mentioned at all \u2014 purely conversational.",
+      "reply_to": {
+        "tweet_id": "2131092285630960071",
+        "username": "Trevormiles16",
+        "text": "@AdamMancini4 What\u2019s at 7108? Is it just the 11:50am low?",
+        "created_at": "2026-12-10T18:22:49.000Z"
       }
     }
   ]
