@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T21:06:16.120473+00:00",
-  "fetched_at_est": "2026-12-10T16:06:16.120473-05:00",
+  "fetched_at_utc": "2026-12-10T21:10:51.912149+00:00",
+  "fetched_at_est": "2026-12-10T16:10:51.912149-05:00",
   "last_new_level_added_at_est": "2026-12-10T08:38:03-05:00",
   "todays_new_levels": [
     {
@@ -522,6 +522,21 @@
       ],
       "added_bear_levels": [],
       "notes": "7108 is explicitly named as a must-reclaim trigger to reverse bear control \u2014 actionable bull trigger not in morning plan."
+    },
+    {
+      "tweet_id": "2131134481369333917",
+      "timestamp_utc": "2026-12-10T21:10:29.000Z",
+      "timestamp_est": "2026-12-10T16:10:29-05:00",
+      "tweet_text": "@NYJets2017 7108 is just a trade. For a bigger squeeze we need 7136. As I wrote in newsletter I view everything between 7136 and 6986 as being a \"black hole\" technically and there is nothing quality in that region for longs",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7108, 7136, 6986\u22486982) are already in the morning plan; this is a reaffirmation/explanation of existing levels, not new actionable ones.",
+      "reply_to": {
+        "tweet_id": "2131128145524719629",
+        "username": "NYJets2017",
+        "text": "@AdamMancini4 Isn\u2019t it 7136, the NVDA spike base that needs to recover, 7108 is a tiny low \u2026 30 point low. \n\n7136 is a 170 pt low",
+        "created_at": "2026-12-10T20:45:18.000Z"
+      }
     }
   ]
 }
