@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-10T19:26:05.553775+00:00",
-  "fetched_at_est": "2026-12-10T14:26:05.553775-05:00",
+  "fetched_at_utc": "2026-12-10T19:35:11.452261+00:00",
+  "fetched_at_est": "2026-12-10T14:35:11.452261-05:00",
   "last_new_level_added_at_est": "2026-12-10T13:15:41-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2130748076654522674",
-      "timestamp_utc": "2026-12-09T19:35:03.000Z",
-      "timestamp_est": "2026-12-09T14:35:03-05:00",
-      "tweet_text": "@tanay1210 @the1geek Many of my tweets get 30k+ views but under 100 likes now so just not worth the effort for me continue putting the same effort into posting for free. Busy enough with trading my account + newsletter",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a meta-comment about social media engagement and trading workload; no prices or actionable levels mentioned at all.",
-      "reply_to": {
-        "tweet_id": "2130747184081735738",
-        "username": "tanay1210",
-        "text": "@AdamMancini4 @the1geek I seriously wonder the engagement part!what traders are doing. I am not even sure most on x following accounts are serious about making money or just want to be right etc",
-        "created_at": "2026-12-09T19:31:30.000Z"
-      }
-    },
     {
       "tweet_id": "2130748409241907275",
       "timestamp_utc": "2026-12-09T19:36:22.000Z",
