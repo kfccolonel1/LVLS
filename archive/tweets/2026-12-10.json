@@ -337,5 +337,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure macro commentary with no actionable price named; no levels of any kind mentioned."
+  },
+  {
+    "tweet_id": "2131116475209437564",
+    "timestamp_est": "2026-12-10T14:58:56-05:00",
+    "timestamp_utc": "2026-12-10T19:58:56.000Z",
+    "tweet_text": "Note: Its been an excellent 24hrs with numerous quality entries, before a big drop off in volatility this afternoon as we settled back into an untradable grind. Bears retain full control. 7108 must reclaim to reverse. Downside entries and supports are in newsletter (just sent)",
+    "added_bull_levels": [
+      7108.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7108 is explicitly named as a must-reclaim trigger to reverse bear control \u2014 actionable bull trigger not in morning plan."
   }
 ]
