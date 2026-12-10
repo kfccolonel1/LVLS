@@ -243,5 +243,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet with no price levels mentioned at all \u2014 purely conversational protocol advice to a user."
+  },
+  {
+    "tweet_id": "2130860625920495793",
+    "timestamp_est": "2026-12-09T22:02:17-05:00",
+    "timestamp_utc": "2026-12-10T03:02:17.000Z",
+    "tweet_text": "@Raptor_Futes Would've had to have very quick fingers for that one! Double dip Failed Breakdown though",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet describing a price action observation ('double dip Failed Breakdown') with no explicit price named and no actionable level introduced."
   }
 ]
