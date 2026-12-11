@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T18:17:21.647152+00:00",
-  "fetched_at_est": "2026-12-11T13:17:21.647152-05:00",
+  "fetched_at_utc": "2026-12-11T18:21:56.908952+00:00",
+  "fetched_at_est": "2026-12-11T13:21:56.908952-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,36 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131091533843886084",
-      "timestamp_utc": "2026-12-10T18:19:50.000Z",
-      "timestamp_est": "2026-12-10T13:19:50-05:00",
-      "tweet_text": "@chris4eye Had the 7210-15 reclaim this morning, nothing good since. Will be lots of entries this evening/later today though!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7210-15 is a reaffirmation of morning plan level 7212.5; rest is commentary on trade action and future outlook with no new actionable price named.",
-      "reply_to": {
-        "tweet_id": "2131090696400404771",
-        "username": "chris4eye",
-        "text": "@AdamMancini4 No trades for me today! Lovely selloff looks like possible trade this evening",
-        "created_at": "2026-12-10T18:16:30.000Z"
-      }
-    },
-    {
-      "tweet_id": "2131091785531490798",
-      "timestamp_utc": "2026-12-10T18:20:50.000Z",
-      "timestamp_est": "2026-12-10T13:20:50-05:00",
-      "tweet_text": "@CraigWittig I'm not liking anything down here. Low volatility grind, I don't touch this. If we get a snap back to recover 7108 or 7136 in particular I'd be getting long again",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7108 and 7136 are conversational recovery references in a reply, not explicitly named as new major levels with actionable naming language.",
-      "reply_to": {
-        "tweet_id": "2131089557294588003",
-        "username": "CraigWittig",
-        "text": "@AdamMancini4 Are we liking the entry just below 7100? I am a NL sub!",
-        "created_at": "2026-12-10T18:11:58.000Z"
-      }
-    },
     {
       "tweet_id": "2131092916416254356",
       "timestamp_utc": "2026-12-10T18:25:19.000Z",
