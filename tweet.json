@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T16:55:16.936135+00:00",
-  "fetched_at_est": "2026-12-11T11:55:16.936135-05:00",
+  "fetched_at_utc": "2026-12-11T17:13:30.021189+00:00",
+  "fetched_at_est": "2026-12-11T12:13:30.021189-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -555,6 +555,21 @@
         "username": "chris4eye",
         "text": "@AdamMancini4 You\u2019re the GOAT man. Best analysis on Twitter. Substack is a gold mine when used properly",
         "created_at": "2026-12-11T16:39:15.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131437177435476036",
+      "timestamp_utc": "2026-12-11T17:13:17.000Z",
+      "timestamp_est": "2026-12-11T12:13:17-05:00",
+      "tweet_text": "@AStendorr Too much trying to predict there. Price moves non-linearly and in complex paths that trap people trying to predict. Will be very bullish if 7210-15 recovers",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7210-15 is a reaffirmation of morning plan level 7210/7212.5; no new actionable level introduced.",
+      "reply_to": {
+        "tweet_id": "2131433579469279347",
+        "username": "AStendorr",
+        "text": "@AdamMancini4 After the whipsaw of that range and then losing it , isn\u2019t that pretty bearish to lose a range after that time and will take a good chunk of time to reclaim ? I mean in uptrends when consolidation occurs often  revolves to couple of hundred points ?",
+        "created_at": "2026-12-11T16:59:00.000Z"
       }
     }
   ]
