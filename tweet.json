@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T13:11:46.385623+00:00",
-  "fetched_at_est": "2026-12-11T08:11:46.385623-05:00",
+  "fetched_at_utc": "2026-12-11T13:20:57.849516+00:00",
+  "fetched_at_est": "2026-12-11T08:20:57.849516-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:08:57-05:00",
   "todays_new_levels": [
     {
@@ -576,6 +576,21 @@
         "username": "AStendorr",
         "text": "@AdamMancini4 Would be chasing up here after the overnight rally ?",
         "created_at": "2026-12-11T13:00:53.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131377691160985746",
+      "timestamp_utc": "2026-12-11T13:16:55.000Z",
+      "timestamp_est": "2026-12-11T08:16:55-05:00",
+      "tweet_text": "@OnTheHooch 7210-15 shelf was a big one that price was stuck at all week. Usually see quite abit of selling when it finally cracks (we trapped it over and over). Bulls definitely want to hold that 7025 region now though or will probably need to take out November lows before we get a big rip",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7210-15 and 7025/7030 are observations and reaffirmations of morning-plan levels (7210, 7212.5, 7030, 7002); no new actionable levels named.",
+      "reply_to": {
+        "tweet_id": "2131375743385116696",
+        "username": "OnTheHooch",
+        "text": "@AdamMancini4 Minimal squeeze considering the huge drop yesterday...we'll see if bulls can put in a credible retrace of even half.  Need to get some legs so we can cruise in Santa time and relax.",
+        "created_at": "2026-12-11T13:09:10.000Z"
       }
     }
   ]
