@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T17:13:30.021189+00:00",
-  "fetched_at_est": "2026-12-11T12:13:30.021189-05:00",
+  "fetched_at_utc": "2026-12-11T17:31:40.539319+00:00",
+  "fetched_at_est": "2026-12-11T12:31:40.539319-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,15 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131078913774481499",
-      "timestamp_utc": "2026-12-10T17:29:41.000Z",
-      "timestamp_est": "2026-12-10T12:29:41-05:00",
-      "tweet_text": "We've had trade after trade after trade for 24hrs now in the wake of FOMC and now job is just protect profits. Last good entry was the 7210-15 reclaim which hit 7223, 7242, 7264 provided targets in #ES_F. Bears control under 7210-15.\n\n7136 must reclaim to see 7168, 7190, 7210-15 https://t.co/RsKunyr7ek",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7136 reclaim trigger and all listed targets (7168, 7190, 7210-15, 7242, 7264) are morning plan levels or observations of prior trade outcomes; no new actionable levels introduced."
-    },
     {
       "tweet_id": "2131081676407115824",
       "timestamp_utc": "2026-12-10T17:40:39.000Z",
