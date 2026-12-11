@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans cautiously bullish but acknowledges bears are fully in control below 7210-15. He will wait for failed breakdown setups at key support levels (7108, 7042, 7015, 7002) rather than blindly buying dips. The daily pivot is 7210-7215: above it bulls regain control and can target 7272 and 7316; below it bears remain dominant. Contract rolls to March (ESH2027) starting Monday 6pm ET.",
-  "fetched_at": "2026-12-11T21:36:04.981197+00:00",
-  "source_hash": "4f02e8200157f0ea"
+  "notes": "Bears are in control below 7210-15, the key pivot. The trader leans that ES can attempt to rally toward 7108 and 7136, which must be recovered to reach 7210-15. He will look for failed breakdown setups at planned support levels rather than chasing. Above 7210-15 bulls regain control; below it bears remain in charge. He holds a 10% long runner from Friday's 7108 trade and will only add on clean failed breakdown triggers.",
+  "fetched_at": "2026-12-11T21:55:31.871021+00:00",
+  "source_hash": "2ed45dc3791a279c"
 }
