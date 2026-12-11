@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T18:58:24.693732+00:00",
-  "fetched_at_est": "2026-12-11T13:58:24.693732-05:00",
+  "fetched_at_utc": "2026-12-11T19:12:00.495498+00:00",
+  "fetched_at_est": "2026-12-11T14:12:00.495498-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -355,6 +355,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7002, 7040, 7066, 7085, 7108, 7136, 7210-15) are morning-plan levels or observations of targets already hit; no new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2131466264702836794",
+      "timestamp_utc": "2026-12-11T19:08:52.000Z",
+      "timestamp_est": "2026-12-11T14:08:52-05:00",
+      "tweet_text": "@Noel45953026771 Then we retrace the move and get another entry! Remember red is good, red is required to setup the squeezes and create volatility. No red=no trades",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices mentioned at all; purely motivational commentary about red days and volatility. No actionable levels named.",
+      "reply_to": {
+        "tweet_id": "2131455997067825217",
+        "username": "Noel45953026771",
+        "text": "@AdamMancini4 What if we retrace the move?",
+        "created_at": "2026-12-11T18:28:04.000Z"
+      }
     }
   ]
 }
