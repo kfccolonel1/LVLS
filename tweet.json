@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T15:38:17.446918+00:00",
-  "fetched_at_est": "2026-12-11T10:38:17.446918-05:00",
+  "fetched_at_utc": "2026-12-11T16:41:31.349286+00:00",
+  "fetched_at_est": "2026-12-11T11:41:31.349286-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,30 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131065749347430462",
-      "timestamp_utc": "2026-12-10T16:37:22.000Z",
-      "timestamp_est": "2026-12-10T11:37:22-05:00",
-      "tweet_text": "Most lucrative 24hrs of 2026 for #ES_F Failed Breakdown trading continues. Last entry was the 7210-15 reclaim to trigger long to 7223 (hit), 7242 (hit), 7264 (hit). No need to trade anymore today, but 7168 reclaims trigger back if we luck out and get more entries. Protect gains https://t.co/tesxlx7XT1",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7210-15 reclaim is a trade entry recap; 7223/7242 are hit targets; 7264 and 7168 are morning plan levels. All references are hindsight or reaffirmations."
-    },
-    {
-      "tweet_id": "2131066151039828407",
-      "timestamp_utc": "2026-12-10T16:38:58.000Z",
-      "timestamp_est": "2026-12-10T11:38:58-05:00",
-      "tweet_text": "@sgpt2009 Appreciate it! Market has made it easy though the past few months. My system performs best in downtrending/ranging conditions. If we return to uptrend I'd expect slightly lower returns",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply about system performance in different market conditions; no price levels named or actionable triggers mentioned.",
-      "reply_to": {
-        "tweet_id": "2131063763906515266",
-        "username": "sgpt2009",
-        "text": "@AdamMancini4 I\u2019m a NL subscriber and your strategies has helped me generate best returns (average 25%) this year compared to before. Thank you, Adam",
-        "created_at": "2026-12-10T16:29:29.000Z"
-      }
-    },
     {
       "tweet_id": "2131066835030405209",
       "timestamp_utc": "2026-12-10T16:41:41.000Z",
