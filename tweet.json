@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T18:31:07.212229+00:00",
-  "fetched_at_est": "2026-12-11T13:31:07.212229-05:00",
+  "fetched_at_utc": "2026-12-11T18:49:18.334538+00:00",
+  "fetched_at_est": "2026-12-11T13:49:18.334538-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,36 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131098363667808345",
-      "timestamp_utc": "2026-12-10T18:46:58.000Z",
-      "timestamp_est": "2026-12-10T13:46:58-05:00",
-      "tweet_text": "@AStendorr Hopefully it continues! Might see some green around the holidays unfortunately but then hopefully vol continues into Jan",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about seasonal market outlook. No prices, no actionable levels, no naming language whatsoever.",
-      "reply_to": {
-        "tweet_id": "2131092248162959614",
-        "username": "AStendorr",
-        "text": "@AdamMancini4 A lot of back to back red days last couple of months",
-        "created_at": "2026-12-10T18:22:40.000Z"
-      }
-    },
-    {
-      "tweet_id": "2131098519813402793",
-      "timestamp_utc": "2026-12-10T18:47:35.000Z",
-      "timestamp_est": "2026-12-10T13:47:35-05:00",
-      "tweet_text": "@jbranchini1 Yesterday was up there - went back in my records havn't seen that kind of whipsaw in nearly two years",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about historical volatility; no price levels named or actionable language used.",
-      "reply_to": {
-        "tweet_id": "2131094427191963678",
-        "username": "jbranchini1",
-        "text": "@AdamMancini4 What\u2019s the record for Vix spikes in day \ud83e\udd14",
-        "created_at": "2026-12-10T18:31:19.000Z"
-      }
-    },
     {
       "tweet_id": "2131100995669172240",
       "timestamp_utc": "2026-12-10T18:57:25.000Z",
