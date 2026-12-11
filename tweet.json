@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T13:02:24.124497+00:00",
-  "fetched_at_est": "2026-12-11T08:02:24.124497-05:00",
+  "fetched_at_utc": "2026-12-11T13:07:07.012919+00:00",
+  "fetched_at_est": "2026-12-11T08:07:07.012919-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2131012653476929809",
-      "timestamp_utc": "2026-12-10T13:06:23.000Z",
-      "timestamp_est": "2026-12-10T08:06:23-05:00",
-      "tweet_text": "TYPO: 7168 reclaim was the entry given in newsletter, not 7163 reclaim",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Typo correction referencing 7168 (already in morning plan). No new actionable level introduced."
-    },
     {
       "tweet_id": "2131016469505089576",
       "timestamp_utc": "2026-12-10T13:21:33.000Z",
@@ -543,6 +534,21 @@
         "username": "AbualsaudYousef",
         "text": "@AdamMancini4 What 7066 represents?",
         "created_at": "2026-12-11T12:50:36.000Z"
+      }
+    },
+    {
+      "tweet_id": "2131374003897897399",
+      "timestamp_utc": "2026-12-11T13:02:16.000Z",
+      "timestamp_est": "2026-12-11T08:02:16-05:00",
+      "tweet_text": "@Stevenphoto_MSP All entries were Thursday morning or after FOMC Wednesday and I give only a tiny handful of entries out each day (it was mostly one entry all week at 7168). There is nothing to interpret, the entries are simply, there is only a few of them, and instructions clearly given",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply tweet explaining past entries (7168 is a morning plan level); no new actionable levels named.",
+      "reply_to": {
+        "tweet_id": "2131373281080971604",
+        "username": "Stevenphoto_MSP",
+        "text": "@AdamMancini4 Most lucrative only if you sleep during the day and can interpret your thousand S/R levels",
+        "created_at": "2026-12-11T12:59:23.000Z"
       }
     }
   ]
