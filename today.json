@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Bears are in control below 7210-15, the key pivot. The trader leans that ES can attempt to rally toward 7108 and 7136, which must be recovered to reach 7210-15. He will look for failed breakdown setups at planned support levels rather than chasing. Above 7210-15 bulls regain control; below it bears remain in charge. He holds a 10% long runner from Friday's 7108 trade and will only add on clean failed breakdown triggers.",
-  "fetched_at": "2026-12-11T21:55:31.871021+00:00",
-  "source_hash": "2ed45dc3791a279c"
+  "notes": "Trader leans slightly bullish but acknowledges bears are firmly in control below 7210-15. He will wait for failed breakdown setups at key supports (7108, 7085, 7042, 7015, 7002) rather than blindly buying dips. The pivot is 7210-15: above it bulls regain control and can push toward 7272-7316; below it bears remain dominant and ES could slide toward 6900 or even 6787.",
+  "fetched_at": "2026-12-11T22:15:00.232218+00:00",
+  "source_hash": "3face61313a1ec4b"
 }
