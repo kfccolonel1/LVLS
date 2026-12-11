@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T14:43:43.247701+00:00",
-  "fetched_at_est": "2026-12-11T09:43:43.247701-05:00",
+  "fetched_at_utc": "2026-12-11T15:15:23.408074+00:00",
+  "fetched_at_est": "2026-12-11T10:15:23.408074-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -592,6 +592,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All mentioned prices (7002, 7108, 7136) are morning-plan levels; rest is trade outcome commentary and reaffirmation of prior entries."
+    },
+    {
+      "tweet_id": "2131406467421114816",
+      "timestamp_utc": "2026-12-11T15:11:16.000Z",
+      "timestamp_est": "2026-12-11T10:11:16-05:00",
+      "tweet_text": "Noisy, untradable chop in #ES_F. Last clean, A+ entry was the 7002 Failed Breakdown which was given in newsletter and overnight traders got. We went +93. 7040 support today as posted and we keep sweeping it.\n\n7066, 7070, 7085, 7108 above. Bears control under 7108/7136 (rip above) https://t.co/SHNVSZZLBH",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7002, 7040, 7066, 7085, 7108, 7136) are in the morning plan. Commentary is observation/reaffirmation only."
     }
   ]
 }
