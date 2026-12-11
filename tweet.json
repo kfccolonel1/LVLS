@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T19:12:00.495498+00:00",
-  "fetched_at_est": "2026-12-11T14:12:00.495498-05:00",
+  "fetched_at_utc": "2026-12-11T19:21:10.904874+00:00",
+  "fetched_at_est": "2026-12-11T14:21:10.904874-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131106513368584261",
-      "timestamp_utc": "2026-12-10T19:19:21.000Z",
-      "timestamp_est": "2026-12-10T14:19:21-05:00",
-      "tweet_text": "@AStendorr ES is still in a healthy bull market on a macro level, the bearish control is purely from an intraday perspective (which is what I trade)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure macro commentary with no actionable price named; no levels of any kind mentioned.",
-      "reply_to": {
-        "tweet_id": "2131102142970646871",
-        "username": "AStendorr",
-        "text": "@AdamMancini4 Yes , still IMO since June 2nd was a big topping pattern , and now moving fast towards bear market",
-        "created_at": "2026-12-10T19:01:59.000Z"
-      }
-    },
     {
       "tweet_id": "2131116475209437564",
       "timestamp_utc": "2026-12-10T19:58:56.000Z",
