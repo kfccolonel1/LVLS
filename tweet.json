@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T18:49:18.334538+00:00",
-  "fetched_at_est": "2026-12-11T13:49:18.334538-05:00",
+  "fetched_at_utc": "2026-12-11T18:58:24.693732+00:00",
+  "fetched_at_est": "2026-12-11T13:58:24.693732-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131100995669172240",
-      "timestamp_utc": "2026-12-10T18:57:25.000Z",
-      "timestamp_est": "2026-12-10T13:57:25-05:00",
-      "tweet_text": "@AStendorr Bears still retain full control technically as discussed in newsletter. Won't change until we start to recover major backtest shelves.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure directional commentary with no specific price named; no actionable level introduced.",
-      "reply_to": {
-        "tweet_id": "2131099801450172753",
-        "username": "AStendorr",
-        "text": "@AdamMancini4 Will prob continue the whole trump term with interest rates this elevated and hawkish fed will put pressure on index for a good while",
-        "created_at": "2026-12-10T18:52:41.000Z"
-      }
-    },
     {
       "tweet_id": "2131106513368584261",
       "timestamp_utc": "2026-12-10T19:19:21.000Z",
