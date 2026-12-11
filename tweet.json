@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T19:48:32.799180+00:00",
-  "fetched_at_est": "2026-12-11T14:48:32.799180-05:00",
+  "fetched_at_utc": "2026-12-11T20:02:13.364599+00:00",
+  "fetched_at_est": "2026-12-11T15:02:13.364599-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -21,17 +21,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131116475209437564",
-      "timestamp_utc": "2026-12-10T19:58:56.000Z",
-      "timestamp_est": "2026-12-10T14:58:56-05:00",
-      "tweet_text": "Note: Its been an excellent 24hrs with numerous quality entries, before a big drop off in volatility this afternoon as we settled back into an untradable grind. Bears retain full control. 7108 must reclaim to reverse. Downside entries and supports are in newsletter (just sent)",
-      "added_bull_levels": [
-        7108.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7108 is explicitly named as a must-reclaim trigger to reverse bear control \u2014 actionable bull trigger not in morning plan."
-    },
     {
       "tweet_id": "2131134481369333917",
       "timestamp_utc": "2026-12-10T21:10:29.000Z",
