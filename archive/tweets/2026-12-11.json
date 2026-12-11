@@ -85,5 +85,34 @@
       7015.0
     ],
     "notes": "7015 named explicitly as an actionable FBD (Failed Breakdown) candidate \u2014 new level not in morning plan."
+  },
+  {
+    "tweet_id": "2131385816970559891",
+    "timestamp_est": "2026-12-11T08:49:12-05:00",
+    "timestamp_utc": "2026-12-11T13:49:12.000Z",
+    "tweet_text": "Note: There are several downside entries below 7040 which are discussed in newsletter only. Since the overnight low formed after newsletter came out though, watch for Failed breakdowns of 6994.",
+    "added_bull_levels": [
+      6994.0
+    ],
+    "added_bear_levels": [],
+    "notes": "Trader explicitly names 6994 as a 'watch for Failed Breakdown' candidate \u2014 actionable FBD setup language on a price not in the morning plan."
+  },
+  {
+    "tweet_id": "2131386087759097966",
+    "timestamp_est": "2026-12-11T08:50:17-05:00",
+    "timestamp_utc": "2026-12-11T13:50:17.000Z",
+    "tweet_text": "@AStendorr That would be predicting, could be 2mins, could be 3hrs. Depends on what the momentum looks like. If we get some massive headline and rip through violently we may need no acceptance. If we grind slowly into it and spend hours consolidating, then it takes hours and we long when we",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a conversational reply about timing/momentum mechanics with no specific price level named or actionable trigger identified."
+  },
+  {
+    "tweet_id": "2131386231401611676",
+    "timestamp_est": "2026-12-11T08:50:51-05:00",
+    "timestamp_utc": "2026-12-11T13:50:51.000Z",
+    "tweet_text": "@AStendorr I just need to see strong momentum in any case",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply tweet expressing a general condition ('strong momentum') with no price named, no actionable level, pure conversational commentary."
   }
 ]
