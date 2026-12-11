@@ -1,0 +1,158 @@
+{
+  "session_date": "2026-12-14",
+  "daily_pivot": 7210.0,
+  "regime_hint": "C4",
+  "significant_lows": [
+    7085.0,
+    7066.0,
+    7042.0,
+    7015.0,
+    7002.0,
+    6982.0,
+    6960.0,
+    6941.0,
+    6925.0,
+    6900.0,
+    6879.0,
+    6858.0,
+    6810.0,
+    6787.5
+  ],
+  "bull_levels": [
+    {
+      "price": 7108.0,
+      "major": true
+    },
+    {
+      "price": 7136.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
+      "major": true
+    },
+    {
+      "price": 7168.0,
+      "major": true
+    },
+    {
+      "price": 7180.0,
+      "major": true
+    },
+    {
+      "price": 7195.0,
+      "major": true
+    },
+    {
+      "price": 7212.5,
+      "major": true
+    },
+    {
+      "price": 7242.0,
+      "major": true
+    },
+    {
+      "price": 7264.0,
+      "major": true
+    },
+    {
+      "price": 7272.0,
+      "major": true
+    },
+    {
+      "price": 7282.0,
+      "major": true
+    },
+    {
+      "price": 7290.0,
+      "major": true
+    },
+    {
+      "price": 7316.0,
+      "major": true
+    },
+    {
+      "price": 7335.0,
+      "major": true
+    },
+    {
+      "price": 7362.0,
+      "major": true
+    },
+    {
+      "price": 7395.0,
+      "major": true
+    },
+    {
+      "price": 7416.0,
+      "major": true
+    },
+    {
+      "price": 7438.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7085.0,
+      "major": true
+    },
+    {
+      "price": 7066.0,
+      "major": true
+    },
+    {
+      "price": 7042.0,
+      "major": true
+    },
+    {
+      "price": 7015.0,
+      "major": true
+    },
+    {
+      "price": 7002.0,
+      "major": true
+    },
+    {
+      "price": 6982.0,
+      "major": true
+    },
+    {
+      "price": 6960.0,
+      "major": true
+    },
+    {
+      "price": 6941.0,
+      "major": true
+    },
+    {
+      "price": 6925.0,
+      "major": true
+    },
+    {
+      "price": 6900.0,
+      "major": true
+    },
+    {
+      "price": 6879.0,
+      "major": true
+    },
+    {
+      "price": 6858.0,
+      "major": true
+    },
+    {
+      "price": 6810.0,
+      "major": true
+    },
+    {
+      "price": 6787.5,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader leans cautiously bullish but acknowledges bears fully control below 7210-15. He will look to go long only on high-quality failed breakdowns - especially recoveries of 7108 and 7136 - as stepping stones back toward 7210-15, then 7316. No chasing; he waits for price to flush a support and recover it before entering. The daily pivot is 7210-15: above it bulls regain control and higher targets open up; below it bears remain in charge and bounces are suspect.",
+  "fetched_at": "2026-12-11T19:30:17.940694+00:00",
+  "source_hash": "79de681af66b4800"
+}
