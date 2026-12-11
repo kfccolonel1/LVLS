@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans slightly bullish but acknowledges bears are fully in control below 7210-15. He will wait for failed breakdowns at key support levels (7108, then 7136) before going long, targeting a backtest of 7210-15 and potentially 7316. The pivot is 7210-15: above it bulls regain control; below it bears remain in charge. No directional prediction \u2014 just reacting to setups level by level.",
-  "fetched_at": "2026-12-11T19:59:40.787469+00:00",
-  "source_hash": "af1ab64c1a8fd80b"
+  "notes": "Bears remain in control below 7210-7215, the key pivot where the week's range support broke down. The trader is holding a 10% long runner from Friday's 7108 bounce and leans that bulls can push back up toward 7136 then 7212 if supports hold. He will look to buy failed breakdowns at levels like 7108, 7042, 7015, or 7002 rather than chase. Below 7002, risk opens to 6982 and eventually 6787, over 100 points lower with little support in between.",
+  "fetched_at": "2026-12-11T20:09:35.966412+00:00",
+  "source_hash": "72759526f286721f"
 }
