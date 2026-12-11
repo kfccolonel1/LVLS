@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T13:53:20.443535+00:00",
-  "fetched_at_est": "2026-12-11T08:53:20.443535-05:00",
+  "fetched_at_utc": "2026-12-11T13:58:06.132502+00:00",
+  "fetched_at_est": "2026-12-11T08:58:06.132502-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -595,6 +595,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Reply tweet expressing a general condition ('strong momentum') with no price named, no actionable level, pure conversational commentary."
+    },
+    {
+      "tweet_id": "2131387246079307945",
+      "timestamp_utc": "2026-12-11T13:54:53.000Z",
+      "timestamp_est": "2026-12-11T08:54:53-05:00",
+      "tweet_text": "@sohappytimenow Markets tired! We had extreme volatility on Wednesday and Thursday (why there were so many good entries). Volatility expands and contracts. If bulls won yesterday it would be the same ordeal except we'd be 200 points higher and chopping instead of 200 points lower",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure commentary on volatility cycles and hypothetical directional scenarios. No actionable price named, no naming language used.",
+      "reply_to": {
+        "tweet_id": "2131385479178174844",
+        "username": "sohappytimenow",
+        "text": "@AdamMancini4 Why is there no volatility? Could it be because it's the end of the year?",
+        "created_at": "2026-12-11T13:47:52.000Z"
+      }
     }
   ]
 }
