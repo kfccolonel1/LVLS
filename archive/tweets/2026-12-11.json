@@ -25,5 +25,18 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet explaining past entries (7168 is a morning plan level); no new actionable levels named."
+  },
+  {
+    "tweet_id": "2131375685574722020",
+    "timestamp_est": "2026-12-11T08:08:57-05:00",
+    "timestamp_utc": "2026-12-11T13:08:57.000Z",
+    "tweet_text": "@AStendorr I won't touch anything in this region. Only trading above 7108 or below 6989 today. I'd take the overnight low FBD though. Otherwise, just a profit protection day!",
+    "added_bull_levels": [
+      7108.0
+    ],
+    "added_bear_levels": [
+      6989.0
+    ],
+    "notes": "6989 is new (not in morning plan); 7108 reaffirmed as actionable trigger with explicit 'only trading above/below' language. 6989 qualifies as new actionable bear trigger."
   }
 ]
