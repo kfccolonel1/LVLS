@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T17:40:46.203598+00:00",
-  "fetched_at_est": "2026-12-11T12:40:46.203598-05:00",
+  "fetched_at_utc": "2026-12-11T17:45:21.897114+00:00",
+  "fetched_at_est": "2026-12-11T12:45:21.897114-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131081863641067963",
-      "timestamp_utc": "2026-12-10T17:41:24.000Z",
-      "timestamp_est": "2026-12-10T12:41:24-05:00",
-      "tweet_text": "@ninjarrr90 Might get a few more today though! Though action is slowing a little bit now. Hopefully can get another fast flush",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about market action slowing; no price levels named or actionable triggers mentioned.",
-      "reply_to": {
-        "tweet_id": "2131080713898443099",
-        "username": "ninjarrr90",
-        "text": "@AdamMancini4 3 great trades since I woke up \ud83d\ude1c",
-        "created_at": "2026-12-10T17:36:50.000Z"
-      }
-    },
     {
       "tweet_id": "2131083924327825688",
       "timestamp_utc": "2026-12-10T17:49:35.000Z",
@@ -547,6 +532,15 @@
         "text": "@AdamMancini4 After the whipsaw of that range and then losing it , isn\u2019t that pretty bearish to lose a range after that time and will take a good chunk of time to reclaim ? I mean in uptrends when consolidation occurs often  revolves to couple of hundred points ?",
         "created_at": "2026-12-11T16:59:00.000Z"
       }
+    },
+    {
+      "tweet_id": "2131445108671123644",
+      "timestamp_utc": "2026-12-11T17:44:48.000Z",
+      "timestamp_est": "2026-12-11T12:44:48-05:00",
+      "tweet_text": "Overnight, #ES_F saw a big Failed Breakdown of the November 25th 11am low, triggering longs per newsletter. 7040 was also a key support today given here. Targets were 7066, 7070, 7085, 7108. All hit.\n\nNow bulls need to base out below 7136. Then we see 7210-15 next week https://t.co/tuUxgL71xo",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7040, 7066, 7085, 7108, 7136, 7210-15) are morning plan levels or hindsight observations of targets hit. No new actionable levels introduced."
     }
   ]
 }
