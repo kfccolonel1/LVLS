@@ -1,20 +1,22 @@
 {
-  "session_date": "2026-12-11",
+  "session_date": "2026-12-14",
   "daily_pivot": 7210.0,
   "regime_hint": "C4",
   "significant_lows": [
     7085.0,
     7066.0,
-    7040.0,
-    7030.0,
+    7042.0,
+    7015.0,
     7002.0,
     6982.0,
-    6967.0,
-    6956.0,
+    6960.0,
     6941.0,
     6925.0,
     6900.0,
-    6879.0
+    6879.0,
+    6858.0,
+    6810.0,
+    6787.5
   ],
   "bull_levels": [
     {
@@ -35,6 +37,10 @@
     },
     {
       "price": 7180.0,
+      "major": true
+    },
+    {
+      "price": 7195.0,
       "major": true
     },
     {
@@ -96,11 +102,11 @@
       "major": true
     },
     {
-      "price": 7040.0,
+      "price": 7042.0,
       "major": true
     },
     {
-      "price": 7030.0,
+      "price": 7015.0,
       "major": true
     },
     {
@@ -112,11 +118,7 @@
       "major": true
     },
     {
-      "price": 6967.0,
-      "major": true
-    },
-    {
-      "price": 6956.0,
+      "price": 6960.0,
       "major": true
     },
     {
@@ -134,11 +136,23 @@
     {
       "price": 6879.0,
       "major": true
+    },
+    {
+      "price": 6858.0,
+      "major": true
+    },
+    {
+      "price": 6810.0,
+      "major": true
+    },
+    {
+      "price": 6787.5,
+      "major": true
     }
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans long, waiting for ES to reclaim 7108 then 7136 as stepping stones back toward 7210-15. Those reclaims are the trigger entries; without them there is nothing to do. The daily pivot is 7210-15: bulls need to recover that zone to stop the bearish trend, while price staying below it keeps bears in control. Below 7066 opens a potential breakdown toward 7040 and 7002.",
-  "fetched_at": "2026-12-10T22:16:21.991433+00:00",
-  "source_hash": "d7ae7e2cea2cbbce"
+  "notes": "Trader leans cautiously bullish but acknowledges bears fully control below 7210-15. He will look to go long only on high-quality failed breakdowns - especially recoveries of 7108 and 7136 - as stepping stones back toward 7210-15, then 7316. No chasing; he waits for price to flush a support and recover it before entering. The daily pivot is 7210-15: above it bulls regain control and higher targets open up; below it bears remain in charge and bounces are suspect.",
+  "fetched_at": "2026-12-11T19:30:17.940694+00:00",
+  "source_hash": "79de681af66b4800"
 }
