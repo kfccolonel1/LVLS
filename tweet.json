@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T18:26:32.019349+00:00",
-  "fetched_at_est": "2026-12-11T13:26:32.019349-05:00",
+  "fetched_at_utc": "2026-12-11T18:31:07.212229+00:00",
+  "fetched_at_est": "2026-12-11T13:31:07.212229-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131094177991594130",
-      "timestamp_utc": "2026-12-10T18:30:20.000Z",
-      "timestamp_est": "2026-12-10T13:30:20-05:00",
-      "tweet_text": "@jake_lamotta_23 @YannickJamey That will use the new March contract since it will be for Tuesday. Full instructions are in the \"housekeeping notices\" section at the top of the newsletter",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is an admin/housekeeping reply about contract rollover instructions. No prices or actionable levels mentioned.",
-      "reply_to": {
-        "tweet_id": "2131093386006581492",
-        "username": "jake_lamotta_23",
-        "text": "@AdamMancini4 @YannickJamey So today\u2019s NL coming out in the afternoon (for Monday, 12/14) will be the last one to use the Dec contract, am I right?",
-        "created_at": "2026-12-10T18:27:11.000Z"
-      }
-    },
     {
       "tweet_id": "2131098363667808345",
       "timestamp_utc": "2026-12-10T18:46:58.000Z",
@@ -406,6 +391,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7040, 7066, 7085, 7108, 7136, 7210-15) are morning plan levels or hindsight observations of targets hit. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2131455706272285171",
+      "timestamp_utc": "2026-12-11T18:26:55.000Z",
+      "timestamp_est": "2026-12-11T13:26:55-05:00",
+      "tweet_text": "Volatility low again in #ES_F. All targets were run for today (entries were either the 7002 newsletter Failed Breakdown for overnight traders, or the 7040 sweep/recovery). Targets were 7066, 7070, 7085, 7108. All hit.\n\nNow, we base out below 7136, then recover to see 7210-15 https://t.co/tWzZL1GtfX",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7002, 7040, 7066, 7085, 7108, 7136, 7210-15) are morning-plan levels or observations of targets already hit; no new actionable levels introduced."
     }
   ]
 }
