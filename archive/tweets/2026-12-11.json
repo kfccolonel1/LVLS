@@ -65,5 +65,25 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No specific price levels named; tweet is conversational explanation about newsletter methodology and lean importance, no actionable prices introduced."
+  },
+  {
+    "tweet_id": "2131384610198376610",
+    "timestamp_est": "2026-12-11T08:44:24-05:00",
+    "timestamp_utc": "2026-12-11T13:44:24.000Z",
+    "tweet_text": "There is no volatility now in #ES_F and I don't touch low vol. We've had plenty this week, protect gains until we get those big, fast sells and rips again. Bears have full and total control under 7108/7136\n\n7040=weak support. 7066 fast reclaims see 7070, 7085, 7096, 7108 https://t.co/ZayxFj3Hce",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "All prices mentioned (7108, 7136, 7040, 7066, 7085, 7096 midpoint ~7096) are either morning-plan levels or observations/reaffirmations. No new actionable levels introduced."
+  },
+  {
+    "tweet_id": "2131384794806174172",
+    "timestamp_est": "2026-12-11T08:45:08-05:00",
+    "timestamp_utc": "2026-12-11T13:45:08.000Z",
+    "tweet_text": "Note: There are several downside entries below 7040 which are discussed in newsletter only. Since the overnight low formed after newsletter came out though, watch for Failed breakdowns of 7015 if we do get a sell.",
+    "added_bull_levels": [],
+    "added_bear_levels": [
+      7015.0
+    ],
+    "notes": "7015 named explicitly as an actionable FBD (Failed Breakdown) candidate \u2014 new level not in morning plan."
   }
 ]
