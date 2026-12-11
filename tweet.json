@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T16:50:41.932018+00:00",
-  "fetched_at_est": "2026-12-11T11:50:41.932018-05:00",
+  "fetched_at_utc": "2026-12-11T16:55:16.936135+00:00",
+  "fetched_at_est": "2026-12-11T11:55:16.936135-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,21 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131069395992551643",
-      "timestamp_utc": "2026-12-10T16:51:52.000Z",
-      "timestamp_est": "2026-12-10T11:51:52-05:00",
-      "tweet_text": "@dwe1963 Appreciate it! I used to post much more comprehensively (sell below levels, downside levels etc) but many of my posts get 30k, 40k views etc and sometimes under 100 likes, so basically giving out very valuable/time consuming information for people not even engaging with it. Focus",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a conversational reply about posting habits and engagement; no prices or actionable levels mentioned at all.",
-      "reply_to": {
-        "tweet_id": "2131068718046199919",
-        "username": "dwe1963",
-        "text": "@AdamMancini4 I appreciate your posts throughout the day. As you have posted the levels in your newsletters, the posts are like \u201cbreaking news \u201c. I cut out all the other posts that mean nothing to make sure I see yours. Thanks for your work &amp; dedication.",
-        "created_at": "2026-12-10T16:49:10.000Z"
-      }
-    },
     {
       "tweet_id": "2131078913774481499",
       "timestamp_utc": "2026-12-10T17:29:41.000Z",
@@ -547,6 +532,30 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7002, 7040, 7066, 7070, 7085, 7108, 7136, 7210-15) are already in the morning plan. Tweet is a progress/reaffirmation update only."
+    },
+    {
+      "tweet_id": "2131432543480430997",
+      "timestamp_utc": "2026-12-11T16:54:53.000Z",
+      "timestamp_est": "2026-12-11T11:54:53-05:00",
+      "tweet_text": "All targets for today cleared in #ES_F. 7002 overnight low Failed Breakdown given in newsletter was best long, with 7040 sweeps lower quality. Target slate today was 7066, 7070, 7085, 7108. All hit.\n\nBears control under 7136. Recoveries there take us back to 7210-15+ https://t.co/IXafuqoDvZ",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7002, 7040, 7066, 7085, 7108, 7136, 7210) are in morning plan or described as already-hit targets; no new actionable levels named."
+    },
+    {
+      "tweet_id": "2131432593530765794",
+      "timestamp_utc": "2026-12-11T16:55:05.000Z",
+      "timestamp_est": "2026-12-11T11:55:05-05:00",
+      "tweet_text": "@chris4eye Thanks for the subscribe!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a simple thank-you reply with no price levels or actionable language whatsoever.",
+      "reply_to": {
+        "tweet_id": "2131428609856352491",
+        "username": "chris4eye",
+        "text": "@AdamMancini4 You\u2019re the GOAT man. Best analysis on Twitter. Substack is a gold mine when used properly",
+        "created_at": "2026-12-11T16:39:15.000Z"
+      }
     }
   ]
 }
