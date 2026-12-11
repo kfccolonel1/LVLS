@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T04:18:10.093826+00:00",
-  "fetched_at_est": "2026-12-10T23:18:10.093826-05:00",
+  "fetched_at_utc": "2026-12-11T12:48:32.537593+00:00",
+  "fetched_at_est": "2026-12-11T07:48:32.537593-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -529,6 +529,15 @@
         "text": "@NYJets2017 @AdamMancini4 Did anyone else have ES going to 7163 a third time like the newsletter said, or did he probably just play the back test  at 7169 instead of the reclaim the newsletter shows.",
         "created_at": "2026-12-10T21:09:54.000Z"
       }
+    },
+    {
+      "tweet_id": "2131370089664356618",
+      "timestamp_utc": "2026-12-11T12:46:42.000Z",
+      "timestamp_est": "2026-12-11T07:46:42-05:00",
+      "tweet_text": "Price mostly unchanged from the close yesterday in #ES_F as volatility finally slowing after the most lucrative week of 2026. Bears fully and completely control today below 7108/7136.\n\nPlan: 7040=support. 7066 reclaims see 7070, 7085, 7096, 7108. Then 7136 above which we can https://t.co/nabO4nmlYZ",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned prices (7040, 7066, 7085, 7108, 7136) are in the morning plan. No new actionable levels introduced."
     }
   ]
 }
