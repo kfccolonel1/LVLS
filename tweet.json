@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T16:41:31.349286+00:00",
-  "fetched_at_est": "2026-12-11T11:41:31.349286-05:00",
+  "fetched_at_utc": "2026-12-11T16:46:06.860593+00:00",
+  "fetched_at_est": "2026-12-11T11:46:06.860593-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,30 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131066835030405209",
-      "timestamp_utc": "2026-12-10T16:41:41.000Z",
-      "timestamp_est": "2026-12-10T11:41:41-05:00",
-      "tweet_text": "Note: 7136 recoveries are also an actionable entry. All other entries and levels are in newsletter. I do not share full content here anymore due to low engagement/due to the fact newsletter readers pay for it",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7136 is not in morning plan, but it is very close to 7141 (morning plan). However, the tweet references 'newsletter' levels not shared here \u2014 7136 recovery is actionable but ambiguous enough to defer. Conservative bias applied."
-    },
-    {
-      "tweet_id": "2131067013460324360",
-      "timestamp_utc": "2026-12-10T16:42:23.000Z",
-      "timestamp_est": "2026-12-10T11:42:23-05:00",
-      "tweet_text": "@PJTrades500 Doesn't get better! Looked back in my records and we havn't had a 24 hour window like this in nearly two years",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply to a user; no price levels named, no actionable language, purely commentary about historical performance.",
-      "reply_to": {
-        "tweet_id": "2131053775234478115",
-        "username": "PJTrades500",
-        "text": "@AdamMancini4 Dream market?",
-        "created_at": "2026-12-10T15:49:47.000Z"
-      }
-    },
     {
       "tweet_id": "2131067975293899023",
       "timestamp_utc": "2026-12-10T16:46:13.000Z",
