@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-11T17:59:10.705630+00:00",
-  "fetched_at_est": "2026-12-11T12:59:10.705630-05:00",
+  "fetched_at_utc": "2026-12-11T18:08:16.137537+00:00",
+  "fetched_at_est": "2026-12-11T13:08:16.137537-05:00",
   "last_new_level_added_at_est": "2026-12-11T08:49:12-05:00",
   "todays_new_levels": [
     {
@@ -28,36 +28,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2131087901140332906",
-      "timestamp_utc": "2026-12-10T18:05:23.000Z",
-      "timestamp_est": "2026-12-10T13:05:23-05:00",
-      "tweet_text": "@repetak In newsletter - no longer posting downside supports here",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No price levels mentioned; tweet is a meta-commentary about where content is posted, not an actionable level.",
-      "reply_to": {
-        "tweet_id": "2131087284552519720",
-        "username": "repetak",
-        "text": "@AdamMancini4 What\u2019s next support here",
-        "created_at": "2026-12-10T18:02:56.000Z"
-      }
-    },
-    {
-      "tweet_id": "2131088214584611010",
-      "timestamp_utc": "2026-12-10T18:06:38.000Z",
-      "timestamp_est": "2026-12-10T13:06:38-05:00",
-      "tweet_text": "@ArcherCapitall @jdswain3 If ES sells into the close we very frequently rally in the evening. Its a well known statistically tendency in ES. On these days I like stalking entries in the final hour or early evening.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No price levels mentioned at all; tweet is general commentary about evening rally tendencies after close sell-offs, with no actionable prices named.",
-      "reply_to": {
-        "tweet_id": "2131087406879424689",
-        "username": "ArcherCapitall",
-        "text": "@AdamMancini4 @jdswain3 There\u2019s been countless times we get a small evening rip after an elevator like this, elevator more on Friday to set up a bullish div, then rip Sunday/Monday.  I\u2019d say it seems more likely than not",
-        "created_at": "2026-12-10T18:03:26.000Z"
-      }
-    },
     {
       "tweet_id": "2131090492469256679",
       "timestamp_utc": "2026-12-10T18:15:41.000Z",
