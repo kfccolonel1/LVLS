@@ -114,5 +114,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet expressing a general condition ('strong momentum') with no price named, no actionable level, pure conversational commentary."
+  },
+  {
+    "tweet_id": "2131387246079307945",
+    "timestamp_est": "2026-12-11T08:54:53-05:00",
+    "timestamp_utc": "2026-12-11T13:54:53.000Z",
+    "tweet_text": "@sohappytimenow Markets tired! We had extreme volatility on Wednesday and Thursday (why there were so many good entries). Volatility expands and contracts. If bulls won yesterday it would be the same ordeal except we'd be 200 points higher and chopping instead of 200 points lower",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure commentary on volatility cycles and hypothetical directional scenarios. No actionable price named, no naming language used."
   }
 ]
