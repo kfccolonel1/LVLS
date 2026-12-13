@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Bears are fully in control below the 7210-7215 shelf that broke last week. The trader holds a 10% long runner from Friday's 7108 bounce and leans toward more upside if key levels recover. He will look to go long on bounces off 7085, 7042, or 7015 (or failed breakdowns below those), targeting 7108 then 7136 then 7212. The pivot is 7210-7215: above it bulls regain control; below it bears remain in charge. No new shorts planned.",
-  "fetched_at": "2026-12-13T22:18:09.637106+00:00",
-  "source_hash": "9ae8884e86082e3b"
+  "notes": "Bears are in control below 7210-15, the key pivot level. The trader leans that ES can bounce up to test 7108 then 7136 as stepping stones back toward 7210-15, using failed-breakdown entries at those levels. Bulls need to hold 7015 on the downside. Above 7210-15 bulls regain control; below it bears remain in charge. No new trades until a planned setup triggers.",
+  "fetched_at": "2026-12-13T22:47:07.999696+00:00",
+  "source_hash": "abb3198c1a133841"
 }
