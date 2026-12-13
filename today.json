@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Bears are in control below 7210-15, the key pivot level. The trader leans that ES can bounce up to test 7108 then 7136 as stepping stones back toward 7210-15, using failed-breakdown entries at those levels. Bulls need to hold 7015 on the downside. Above 7210-15 bulls regain control; below it bears remain in charge. No new trades until a planned setup triggers.",
-  "fetched_at": "2026-12-13T22:47:07.999696+00:00",
-  "source_hash": "abb3198c1a133841"
+  "notes": "Bears are in control below 7210-7215, the key pivot. The trader is already holding a small long runner from Friday's 7108 bounce. For Monday he will look for failed-breakdown long entries at levels like 7108 and 7136 to push back toward 7210-7215. If bulls reclaim 7136 then 7108, 7210-7215 becomes the target; clearing that opens 7272 and 7316. Below 7002 bears regain momentum toward 6982 and eventually 6900.",
+  "fetched_at": "2026-12-13T22:57:03.500663+00:00",
+  "source_hash": "f1a44f3e6e64debf"
 }
