@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans slightly bullish but acknowledges bears are firmly in control below 7210-15. He will wait for failed breakdown setups at key supports (7108, 7085, 7042, 7015, 7002) rather than blindly buying dips. The pivot is 7210-15: above it bulls regain control and can push toward 7272-7316; below it bears remain dominant and ES could slide toward 6900 or even 6787.",
-  "fetched_at": "2026-12-11T22:15:00.232218+00:00",
-  "source_hash": "3face61313a1ec4b"
+  "notes": "Trader holds a 10% long runner from Friday's 7108 bounce. He leans slightly bullish but acknowledges bears are fully in control below 7210-15. He will look for failed-breakdown entries near 7108 and 7136 to push back toward 7210-15, and only turns more cautious if ES breaks below 7002. The pivot is 7210-15: above it bulls regain control; below it bears remain dominant.",
+  "fetched_at": "2026-12-13T19:43:55.743146+00:00",
+  "source_hash": "a26d76809c565776"
 }
