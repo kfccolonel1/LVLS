@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-14T18:43:59.290135+00:00",
-  "fetched_at_est": "2026-12-14T13:43:59.290135-05:00",
+  "fetched_at_utc": "2026-12-14T20:00:04.258945+00:00",
+  "fetched_at_est": "2026-12-14T15:00:04.258945-05:00",
   "last_new_level_added_at_est": "2026-12-14T12:21:55-05:00",
   "todays_new_levels": [
     {
@@ -229,6 +229,90 @@
         "username": "staffmarkmeek6",
         "text": "@AdamMancini4 Adam Im curious.. at what point do you stop taking longs in a corrective soon to be bear market?",
         "created_at": "2026-12-14T17:23:25.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132555343515279452",
+      "timestamp_utc": "2026-12-14T19:16:29.000Z",
+      "timestamp_est": "2026-12-14T14:16:29-05:00",
+      "tweet_text": "@andrewdc208 They're in the newsletter still!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to a user directing them to the newsletter; no price named, no actionable level, pure conversational redirect.",
+      "reply_to": {
+        "tweet_id": "2132552775749992618",
+        "username": "andrewdc208",
+        "text": "@AdamMancini4 thats a shame the downside levels were so helpful",
+        "created_at": "2026-12-14T19:06:17.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132555909520048169",
+      "timestamp_utc": "2026-12-14T19:18:44.000Z",
+      "timestamp_est": "2026-12-14T14:18:44-05:00",
+      "tweet_text": "Note: Tonights newsletter will feature updated levels as I roll over from December front month, to March front month. Starting at 6pm this evening, all levels will be March contract. Newsletter will be out shortly, but 7015 reclaim is paying out nicely",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7015 is a morning-plan level (reaffirmation); remainder is administrative rollover notice with no new actionable price named."
+    },
+    {
+      "tweet_id": "2132558041107063212",
+      "timestamp_utc": "2026-12-14T19:27:12.000Z",
+      "timestamp_est": "2026-12-14T14:27:12-05:00",
+      "tweet_text": "@sallore102 @NYJets2017 6pm this evening. I'm never bullish or  bearish. I'm a day trader, day traders need volatility so we always want downside since downside creates vol",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about trading philosophy and volatility preference; no price levels named or actionable triggers of any kind.",
+      "reply_to": {
+        "tweet_id": "2132555959260074364",
+        "username": "sallore102",
+        "text": "@AdamMancini4 @NYJets2017 am i reading this wrong adam\nR u bearish ???\nWhen switch to March Contracts ?",
+        "created_at": "2026-12-14T19:18:56.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132559664017518829",
+      "timestamp_utc": "2026-12-14T19:33:39.000Z",
+      "timestamp_est": "2026-12-14T14:33:39-05:00",
+      "tweet_text": "@gettin__it It only dipped below once at 1230PM or so when we sold to 7004, so one could trade the recovery after that. One couldve also just bought it directly but I always want to trade the failed breakdowns",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply explaining a past trade setup around 7004 (morning plan level); no new actionable level named, just hindsight trade description.",
+      "reply_to": {
+        "tweet_id": "2132556432155480319",
+        "username": "gettin__it",
+        "text": "@AdamMancini4 Hi Adam on the 7015 it dipped so many times back down under do you take and retake these trades as long as the failed breakdown is still in effect? Or do you just do it once and leave runner to work. It\u2019s never straight forward obviously",
+        "created_at": "2026-12-14T19:20:49.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132560090096087123",
+      "timestamp_utc": "2026-12-14T19:35:21.000Z",
+      "timestamp_est": "2026-12-14T14:35:21-05:00",
+      "tweet_text": "@NYJets2017 Yes. The trouble with higher lows is it creates all sort of problems for bulls when they crack! As long as we can maintain that trendline though it is fine",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational commentary about trendline dynamics with no specific price named or actionable level introduced.",
+      "reply_to": {
+        "tweet_id": "2132550799972827444",
+        "username": "NYJets2017",
+        "text": "@AdamMancini4 We are forming higher lows structurally \n\nIf today\u2019s low rips back to 7130s, I think it would be more bullish \n\nRight now it still feels that we can lose today and last weeks low - which would like cancel that Santa guy",
+        "created_at": "2026-12-14T18:58:26.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132561823639478515",
+      "timestamp_utc": "2026-12-14T19:42:14.000Z",
+      "timestamp_est": "2026-12-14T14:42:14-05:00",
+      "tweet_text": "@chrisAn00930062 @SprinklerRs newsletter was just sent with new March levels. I roll when tradingview does which is at 6pm this eve",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Administrative reply about newsletter timing and contract rollover \u2014 no actionable price levels named.",
+      "reply_to": {
+        "tweet_id": "2132558111932068135",
+        "username": "chrisAn00930062",
+        "text": "@SprinklerRs @AdamMancini4 I know he switched over but his references still seem to be December futures.  The newsletter should definitely be March",
+        "created_at": "2026-12-14T19:27:29.000Z"
       }
     }
   ]
