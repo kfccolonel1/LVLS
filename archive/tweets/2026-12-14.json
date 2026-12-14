@@ -61,5 +61,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a casual conversational reply with no price levels, no actionable language, and no trading context whatsoever."
+  },
+  {
+    "tweet_id": "2132517288406639091",
+    "timestamp_est": "2026-12-14T11:45:16-05:00",
+    "timestamp_utc": "2026-12-14T16:45:16.000Z",
+    "tweet_text": "This is mid day chop in #ES_F, but some small vol pickup now may setup an afternoon long if we are lucky. Today has paid out. 7085 reclaim was the long given. Targets were 7096, 7108, 7136\n\n7085 reclaims actionable again. Downside entries (there are many now) given in newsletter https://t.co/SNz3UCXmIk",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7085 is a morning plan level (reaffirmation); 7096 and 7108 are morning plan levels; no new actionable prices introduced."
+  },
+  {
+    "tweet_id": "2132518196666355800",
+    "timestamp_est": "2026-12-14T11:48:53-05:00",
+    "timestamp_utc": "2026-12-14T16:48:53.000Z",
+    "tweet_text": "@squawk_hawk Hopefully, but structure is consolidating now in an extremely bullish manner. Could see a massive holiday rally which would mean little to do from day trading perspective. Hopefully I'm wrong and we got lots of red though!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational market commentary about holiday rally potential; no price levels named, no actionable triggers or entries mentioned."
   }
 ]
