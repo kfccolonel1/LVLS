@@ -124,5 +124,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a URL with no extractable text content; no price levels or actionable language present to analyze."
+  },
+  {
+    "tweet_id": "2132526509730431033",
+    "timestamp_est": "2026-12-14T12:21:55-05:00",
+    "timestamp_utc": "2026-12-14T17:21:55.000Z",
+    "tweet_text": "Levels are ultra precise today and no shortage of entries. 7015 was next support down. We just held *exact* in #ES_F and rallied 15 points. 7042 must recover to return up the levels to 7071, 7085+. Anything else today is bonus as we already had the 7085 reclaim this morning https://t.co/4ScjuTXU5f",
+    "added_bull_levels": [
+      7071.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7071 named as a recovery target ('return up the levels to 7071') not in morning plan; all other prices (7015, 7042, 7085) are reaffirmations of published levels."
   }
 ]
