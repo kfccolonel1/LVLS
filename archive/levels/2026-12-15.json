@@ -1,0 +1,158 @@
+{
+  "session_date": "2026-12-15",
+  "daily_pivot": 7200.0,
+  "regime_hint": "C4",
+  "significant_lows": [
+    7135.0,
+    7106.0,
+    7079.0,
+    7066.0,
+    7046.0,
+    7024.0,
+    7010.0,
+    6986.5,
+    6964.0,
+    6943.0,
+    6922.0,
+    6874.0,
+    6851.5,
+    6835.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7166.0,
+      "major": true
+    },
+    {
+      "price": 7194.0,
+      "major": true
+    },
+    {
+      "price": 7200.0,
+      "major": true
+    },
+    {
+      "price": 7232.0,
+      "major": true
+    },
+    {
+      "price": 7244.0,
+      "major": true
+    },
+    {
+      "price": 7259.0,
+      "major": true
+    },
+    {
+      "price": 7276.5,
+      "major": true
+    },
+    {
+      "price": 7306.0,
+      "major": true
+    },
+    {
+      "price": 7328.0,
+      "major": true
+    },
+    {
+      "price": 7336.0,
+      "major": true
+    },
+    {
+      "price": 7346.0,
+      "major": true
+    },
+    {
+      "price": 7354.0,
+      "major": true
+    },
+    {
+      "price": 7380.0,
+      "major": true
+    },
+    {
+      "price": 7399.0,
+      "major": true
+    },
+    {
+      "price": 7426.0,
+      "major": true
+    },
+    {
+      "price": 7459.0,
+      "major": true
+    },
+    {
+      "price": 7480.0,
+      "major": true
+    },
+    {
+      "price": 7502.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7135.0,
+      "major": true
+    },
+    {
+      "price": 7106.0,
+      "major": true
+    },
+    {
+      "price": 7079.0,
+      "major": true
+    },
+    {
+      "price": 7066.0,
+      "major": true
+    },
+    {
+      "price": 7046.0,
+      "major": true
+    },
+    {
+      "price": 7024.0,
+      "major": true
+    },
+    {
+      "price": 7010.0,
+      "major": true
+    },
+    {
+      "price": 6986.5,
+      "major": true
+    },
+    {
+      "price": 6964.0,
+      "major": true
+    },
+    {
+      "price": 6943.0,
+      "major": true
+    },
+    {
+      "price": 6922.0,
+      "major": true
+    },
+    {
+      "price": 6874.0,
+      "major": true
+    },
+    {
+      "price": 6851.5,
+      "major": true
+    },
+    {
+      "price": 6835.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader leans bullish as long as 7079 holds. He wants to see ES bounce off supports near 7079-7106, then work up to reclaim 7200. Getting back above 7200 opens a path to 7232, 7244, and the key 7274-7279 shelf. The daily pivot is 7200: above it bulls gradually regain control and can target 7274-7279 and eventually 7380; below it bears remain in charge and rallies are likely to stall.",
+  "fetched_at": "2026-12-14T20:01:04.273139+00:00",
+  "source_hash": "e138621aa9d48c52"
+}
