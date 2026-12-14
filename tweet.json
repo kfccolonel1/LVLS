@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-14T13:52:23.612974+00:00",
-  "fetched_at_est": "2026-12-14T08:52:23.612974-05:00",
+  "fetched_at_utc": "2026-12-14T15:18:24.395095+00:00",
+  "fetched_at_est": "2026-12-14T10:18:24.395095-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -41,6 +41,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7002, 7066, 7085, 7108, 7136) are already in the morning plan or are hindsight references to previously posted targets. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2132494754478715379",
+      "timestamp_utc": "2026-12-14T15:15:43.000Z",
+      "timestamp_est": "2026-12-14T10:15:43-05:00",
+      "tweet_text": "Good follow through to start the day in #ES_F. 7085 traps were the entry given here and in newsletter. We trapped it, and ripped. Today's targets are 7096 (hit), 7108 (hit), 7136 (still up there, but we retested already last evening).\n\nAbove 7136 we rally to 7210-15, 7316+ https://t.co/aJKBMtpldA",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7085, 7096, 7108, 7136, 7210-15\u21927212.5, 7316) are morning-plan levels or hit-target observations; no new actionable levels introduced."
     }
   ]
 }
