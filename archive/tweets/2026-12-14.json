@@ -144,5 +144,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure directional commentary with no actionable price named; no level extracted."
+  },
+  {
+    "tweet_id": "2132530651416899660",
+    "timestamp_est": "2026-12-14T12:38:22-05:00",
+    "timestamp_utc": "2026-12-14T17:38:22.000Z",
+    "tweet_text": "@OnTheHooch @tanay1210 @squawk_hawk The week between Christmas and new years is basically always slow anyway!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Casual conversational reply about holiday market conditions; no price levels named or actionable language used."
   }
 ]
