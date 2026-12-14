@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-14T17:40:17.505727+00:00",
-  "fetched_at_est": "2026-12-14T12:40:17.505727-05:00",
+  "fetched_at_utc": "2026-12-14T18:30:23.602150+00:00",
+  "fetched_at_est": "2026-12-14T13:30:23.602150-05:00",
   "last_new_level_added_at_est": "2026-12-14T12:21:55-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132180764754313304",
-      "timestamp_utc": "2026-12-13T18:28:02.000Z",
-      "timestamp_est": "2026-12-13T13:28:02-05:00",
-      "tweet_text": "I didnt make money consistently intraday until I began thinking in terms of processes, not one off opinions (mine, or anyone elses). The question is never \"what do I think will happen\", it should be \"what does my process dictate I do.\" Processes make money, people/emotion lose it",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is philosophical commentary on trading mindset/process. No prices, levels, or actionable signals mentioned whatsoever."
-    },
     {
       "tweet_id": "2132458333118353680",
       "timestamp_utc": "2026-12-14T12:51:00.000Z",
