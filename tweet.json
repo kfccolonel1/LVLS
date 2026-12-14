@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-14T16:49:21.984948+00:00",
-  "fetched_at_est": "2026-12-14T11:49:21.984948-05:00",
+  "fetched_at_utc": "2026-12-14T16:54:07.549208+00:00",
+  "fetched_at_est": "2026-12-14T11:54:07.549208-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -106,6 +106,21 @@
         "username": "squawk_hawk",
         "text": "@AdamMancini4 We will start selling again soon",
         "created_at": "2026-12-14T16:45:47.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132518810754191823",
+      "timestamp_utc": "2026-12-14T16:51:19.000Z",
+      "timestamp_est": "2026-12-14T11:51:19-05:00",
+      "tweet_text": "@tradivate Bears retain full control so as long as bears control they work quite well!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure directional commentary ('bears retain full control') with no price named, no actionable level, no naming language. Nothing to extract.",
+      "reply_to": {
+        "tweet_id": "2132517510713168112",
+        "username": "tradivate",
+        "text": "@AdamMancini4 Although I don\u2019t short - this might be the best 2 month stretch of backtest shorts working cleanly",
+        "created_at": "2026-12-14T16:46:09.000Z"
       }
     }
   ]
