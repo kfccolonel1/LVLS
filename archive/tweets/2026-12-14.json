@@ -153,5 +153,25 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Casual conversational reply about holiday market conditions; no price levels named or actionable language used."
+  },
+  {
+    "tweet_id": "2132546661813727284",
+    "timestamp_est": "2026-12-14T13:41:59-05:00",
+    "timestamp_utc": "2026-12-14T18:41:59.000Z",
+    "tweet_text": "7015 a key level today in #ES_F discussed in newsletter. Sweeps and recoveries were actionable. We swept it, recovered, ripped. 7042 was first major target up, tagged. Next up is 7071, 7085 then we can head to 7136 again.\n\nThis time, it likely clears and takes us to 7210-15 https://t.co/WwZOgRfpC4",
+    "added_bull_levels": [
+      7071.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7071 named explicitly as 'Next up' target \u2014 new actionable bull level not in morning plan. 7042, 7085, 7136, 7210/7212.5 are all morning-plan reaffirmations."
+  },
+  {
+    "tweet_id": "2132546801098260875",
+    "timestamp_est": "2026-12-14T13:42:32-05:00",
+    "timestamp_utc": "2026-12-14T18:42:32.000Z",
+    "tweet_text": "@staffmarkmeek6 I never stop taking longs, its my edge. My system works best in downtrends and  bear markets and it underperforms in uptrends/bull markets",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about trading philosophy/edge. No prices or actionable levels mentioned at all."
   }
 ]
