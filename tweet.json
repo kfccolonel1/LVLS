@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-14T16:58:47.385436+00:00",
-  "fetched_at_est": "2026-12-14T11:58:47.385436-05:00",
+  "fetched_at_utc": "2026-12-14T17:03:28.513014+00:00",
+  "fetched_at_est": "2026-12-14T12:03:28.513014-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -131,6 +131,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "No specific actionable price levels named; tweet is an administrative/policy note about contract rollover and newsletter access, with no new entry/watch/trigger prices cited."
+    },
+    {
+      "tweet_id": "2132521805084495941",
+      "timestamp_utc": "2026-12-14T17:03:13.000Z",
+      "timestamp_est": "2026-12-14T12:03:13-05:00",
+      "tweet_text": "7042 was next support down in #ES_F per newsletter and excellent defense of that zone and we are +15 now. Anything else is bonus today. Per morning tweet 7085 reclaim was today's long and we ran to  7096 (hit), 7108 (hit), targets. 7136 still up there, above which we trend https://t.co/HEnZfPq8kI",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7042, 7085, 7096, 7108, 7136) are morning-plan levels or hit-target observations. No new actionable levels introduced."
     }
   ]
 }
