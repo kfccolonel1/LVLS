@@ -7,5 +7,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "All prices mentioned (7002, 7066, 7085, 7108, 7136, 7042, 7096, 7210) are either morning-plan levels or hindsight references to prior triggers/targets. No new actionable levels introduced."
+  },
+  {
+    "tweet_id": "2132469715339780566",
+    "timestamp_est": "2026-12-14T08:36:14-05:00",
+    "timestamp_utc": "2026-12-14T13:36:14.000Z",
+    "tweet_text": "NOTE: These are still December prices. I roll to March at 6pm tonight, at the same time TradingView does",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is purely an administrative note about contract roll timing. No actionable price levels named whatsoever."
   }
 ]
