@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Bears remain in control below 7274-7279. The trader leans bullish as long as 7079 holds, watching for a move back up to 7200 and then 7274-7279. The key pivot is 7200: above it, bulls can push toward 7232, 7244, and 7274-7279; below it, bears stay in charge. Main long setups are a failed breakdown of today's low near 7068-7079, or a flush and recovery of 7066 or 7046.",
-  "fetched_at": "2026-12-14T20:49:52.175589+00:00",
-  "source_hash": "3ffe57d88c2e27c9"
+  "notes": "Bears remain in control below 7274-7279. The trader leans cautiously bullish as long as 7079 holds, watching for ES to reclaim 7200 and then push toward 7232, 7244, and 7274-7279. A hold above 7274-7279 would open 7380. The key pivot is 7200: above it, bulls can work toward the prior breakdown shelf; below it, bears stay in charge and longs should be taken only level to level with tight profit management.",
+  "fetched_at": "2026-12-14T22:35:36.413733+00:00",
+  "source_hash": "300fb39c59082369"
 }
