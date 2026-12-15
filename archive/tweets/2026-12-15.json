@@ -28,5 +28,27 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7135, 7079 are morning-plan levels; 7116 and 7130 are mentioned as 'en route' waypoints without explicit actionable naming language \u2014 conversational route references, not new major levels."
+  },
+  {
+    "tweet_id": "2132851438640320697",
+    "timestamp_est": "2026-12-15T09:53:04-05:00",
+    "timestamp_utc": "2026-12-15T14:53:04.000Z",
+    "tweet_text": "We got paid on a heavy long last evening in #ES_F. The ~7053-7058 Friday low Failed Breakdown given to newsletter readers. We swept ~4pm, recovered, ripped +70. Anything else today is bonus.\n\n7079 was today's support. Watch sweeps. 7089, 7116, 7130-35 upsides for today. https://t.co/QL8axZMlEZ",
+    "added_bull_levels": [
+      7089.0,
+      7116.0,
+      7132.5
+    ],
+    "added_bear_levels": [],
+    "notes": "7089, 7116, and 7130-35 (mid ~7132.5) are explicitly named as upside targets/watch levels not in the morning plan; 7079 is already published."
+  },
+  {
+    "tweet_id": "2132851569607463065",
+    "timestamp_est": "2026-12-15T09:53:35-05:00",
+    "timestamp_utc": "2026-12-15T14:53:35.000Z",
+    "tweet_text": "Note: These are all March levels now. And also note I no longer provide downside entries/levels for free here. They are only in newsletter going forward due to low engagement",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Administrative/policy announcement only. No actionable price levels named whatsoever."
   }
 ]
