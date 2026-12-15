@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T19:39:05.514331+00:00",
-  "fetched_at_est": "2026-12-15T14:39:05.514331-05:00",
+  "fetched_at_utc": "2026-12-15T19:43:40.913932+00:00",
+  "fetched_at_est": "2026-12-15T14:43:40.913932-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -35,21 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132561823639478515",
-      "timestamp_utc": "2026-12-14T19:42:14.000Z",
-      "timestamp_est": "2026-12-14T14:42:14-05:00",
-      "tweet_text": "@chrisAn00930062 @SprinklerRs newsletter was just sent with new March levels. I roll when tradingview does which is at 6pm this eve",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Administrative reply about newsletter timing and contract rollover \u2014 no actionable price levels named.",
-      "reply_to": {
-        "tweet_id": "2132558111932068135",
-        "username": "chrisAn00930062",
-        "text": "@SprinklerRs @AdamMancini4 I know he switched over but his references still seem to be December futures.  The newsletter should definitely be March",
-        "created_at": "2026-12-14T19:27:29.000Z"
-      }
-    },
     {
       "tweet_id": "2132632931021545828",
       "timestamp_utc": "2026-12-15T00:24:47.000Z",
