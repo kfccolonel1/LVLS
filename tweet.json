@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T18:52:54.901331+00:00",
-  "fetched_at_est": "2026-12-15T13:52:54.901331-05:00",
+  "fetched_at_utc": "2026-12-15T19:02:08.304482+00:00",
+  "fetched_at_est": "2026-12-15T14:02:08.304482-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -401,6 +401,30 @@
         "text": "@AdamMancini4 It already broke the floor of the green megaphone days ago and not recovering back in!",
         "created_at": "2026-12-15T18:43:54.000Z"
       }
+    },
+    {
+      "tweet_id": "2132912978118975527",
+      "timestamp_utc": "2026-12-15T18:57:36.000Z",
+      "timestamp_est": "2026-12-15T13:57:36-05:00",
+      "tweet_text": "@chris4eye @the1geek There's been lots of entries today already but for now I'd only engage above 7010",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7010 is already in the morning plan; tweet is a reaffirmation of that level, not a new one.",
+      "reply_to": {
+        "tweet_id": "2132911916141920441",
+        "username": "chris4eye",
+        "text": "@AdamMancini4 @the1geek Are you still looking for newsletter levels below? Or sit on hands kinda day",
+        "created_at": "2026-12-15T18:53:23.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132913297234317411",
+      "timestamp_utc": "2026-12-15T18:58:52.000Z",
+      "timestamp_est": "2026-12-15T13:58:52-05:00",
+      "tweet_text": "@chris4eye @the1geek (I'd also take the major newsletter entries mentioned but I won't state those publically. There is one big one in particular)",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Vague reference to undisclosed newsletter entries; no specific price named or actionable level stated publicly."
     }
   ]
 }
