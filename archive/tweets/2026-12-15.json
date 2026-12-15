@@ -59,5 +59,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply agreeing with another user; no specific price named, no actionable level introduced."
+  },
+  {
+    "tweet_id": "2132854471617327262",
+    "timestamp_est": "2026-12-15T10:05:07-05:00",
+    "timestamp_utc": "2026-12-15T15:05:07.000Z",
+    "tweet_text": "@TheTypeCo All the entries are good but I tend to emphasize the best ones. Usually the lower quality ones I'll specifically say I wouldn't take this. Anytime I say there is an actionable Failed Breakdown though its always something I'd engage",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply explaining trade methodology; no price levels named or actionable levels introduced."
   }
 ]
