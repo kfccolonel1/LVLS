@@ -152,7 +152,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans mildly bullish as long as 7079 holds. He will look to buy failed breakdowns at key supports below, targeting a move up to 7200. The daily pivot is 7200: above it bulls regain footing and can push toward 7274-7279; below it bears stay in control and rallies should be sold into level by level.",
-  "fetched_at": "2026-12-14T22:45:15.644733+00:00",
-  "source_hash": "226b0cd2c88470f8"
+  "notes": "Bears are in control below 7274-7279. The trader leans cautiously bullish as long as 7079 holds, watching for failed breakdown setups to buy dips. The key pivot is 7200: above it, ES can push toward 7232 then 7274-7279; below it, bears stay in charge. He will wait for price to flush and recover levels rather than chase, taking profits step by step.",
+  "fetched_at": "2026-12-15T19:30:23.639336+00:00",
+  "source_hash": "32d01e67127a4448"
 }
