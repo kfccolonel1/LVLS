@@ -77,5 +77,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply referencing a vague 'dead zone' with no specific actionable price named; no naming language, no explicit level given."
+  },
+  {
+    "tweet_id": "2132857250846793769",
+    "timestamp_est": "2026-12-15T10:16:09-05:00",
+    "timestamp_utc": "2026-12-15T15:16:09.000Z",
+    "tweet_text": "@the1geek I don't give out levels here for free anymore unfortunately due to low engagement. They can be found in newsletter.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No price levels mentioned at all; tweet is a reply explaining where to find levels, purely conversational."
   }
 ]
