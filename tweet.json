@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T17:03:40.485867+00:00",
-  "fetched_at_est": "2026-12-15T12:03:40.485867-05:00",
+  "fetched_at_utc": "2026-12-15T17:21:46.628226+00:00",
+  "fetched_at_est": "2026-12-15T12:21:46.628226-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -35,30 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132525729954910380",
-      "timestamp_utc": "2026-12-14T17:18:49.000Z",
-      "timestamp_est": "2026-12-14T12:18:49-05:00",
-      "tweet_text": "@brownforldr You could just buy 7042 as the excerpt says",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7042 is already in today's morning plan. This is a reaffirmation reply, not a new level.",
-      "reply_to": {
-        "tweet_id": "2132523021269172551",
-        "username": "brownforldr",
-        "text": "@AdamMancini4 In your newsletter you said to wait to 7031 before buying in at 7042. How should we trade this as we never hit 7031.",
-        "created_at": "2026-12-14T17:08:03.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132525820979679596",
-      "timestamp_utc": "2026-12-14T17:19:10.000Z",
-      "timestamp_est": "2026-12-14T12:19:10-05:00",
-      "tweet_text": "https://t.co/CVs07tOCM9",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a URL with no extractable text content; no price levels or actionable language present to analyze."
-    },
     {
       "tweet_id": "2132526509730431033",
       "timestamp_utc": "2026-12-14T17:21:55.000Z",
@@ -399,6 +375,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7024, 7010, 7066, 7079) are in the morning plan. Tweet is a reaffirmation and trade observation, not a new actionable level."
+    },
+    {
+      "tweet_id": "2132888392216326201",
+      "timestamp_utc": "2026-12-15T17:19:54.000Z",
+      "timestamp_est": "2026-12-15T12:19:54-05:00",
+      "tweet_text": "We are into mid-day chop now in #ES_F and we've had numerous good newsletter trades. 1) The 7058 Failed Breakdown 4pm yesterday that paid +66 2) Multiple traps of 7024. Bears retain control under the 7130-35 shelf.\n\n7024 reclaims to pop to 7066, 7079 above which we see 7130-35 https://t.co/ngoT7Cm2BM",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7058 is hindsight trade reference, 7024/7066/7079/7130-35 are all morning plan levels. No new actionable levels named."
     }
   ]
 }
