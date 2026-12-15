@@ -1,7 +1,7 @@
 {
   "session_date": "2026-12-16",
   "daily_pivot": 7010.0,
-  "regime_hint": "C2",
+  "regime_hint": "C4",
   "significant_lows": [
     7010.0,
     6988.0,
@@ -147,7 +147,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans bullish but only if ES can reclaim 7010 and push toward 7079, then 7135. Recovering 7135 is the key step for bulls to take real control and open the door to 7195-7200. The daily pivot is 7010: above it, bulls can build toward 7079 and higher; below 6988, bears stay in charge and breakdown shorts become possible. No major events scheduled.",
-  "fetched_at": "2026-12-15T19:56:24.524901+00:00",
-  "source_hash": "8cc9ee16cc44ec4f"
+  "notes": "Trader leans bullish but only after price reclaims 7010. If 7010 holds, next targets are 7079 then 7135; clearing 7135 is the key step for bulls to regain control toward 7200. Failed Breakdown setups at 7010 and nearby shelves are the main entry triggers. The pivot is 7010: above it bulls can push higher; below 6988 bears stay in charge and breakdown shorts become possible.",
+  "fetched_at": "2026-12-15T20:06:18.694528+00:00",
+  "source_hash": "733b3677958f0a3c"
 }
