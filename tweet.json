@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T16:45:24.075515+00:00",
-  "fetched_at_est": "2026-12-15T11:45:24.075515-05:00",
+  "fetched_at_utc": "2026-12-15T16:49:59.525589+00:00",
+  "fetched_at_est": "2026-12-15T11:49:59.525589-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -35,21 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132518196666355800",
-      "timestamp_utc": "2026-12-14T16:48:53.000Z",
-      "timestamp_est": "2026-12-14T11:48:53-05:00",
-      "tweet_text": "@squawk_hawk Hopefully, but structure is consolidating now in an extremely bullish manner. Could see a massive holiday rally which would mean little to do from day trading perspective. Hopefully I'm wrong and we got lots of red though!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational market commentary about holiday rally potential; no price levels named, no actionable triggers or entries mentioned.",
-      "reply_to": {
-        "tweet_id": "2132517416836190373",
-        "username": "squawk_hawk",
-        "text": "@AdamMancini4 We will start selling again soon",
-        "created_at": "2026-12-14T16:45:47.000Z"
-      }
-    },
     {
       "tweet_id": "2132518810754191823",
       "timestamp_utc": "2026-12-14T16:51:19.000Z",
