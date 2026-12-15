@@ -147,7 +147,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans slightly bullish but bears remain in control. He is holding a runner from the 7010 reclaim and will look for failed breakdowns of support levels to add longs. Key pivot is 7010: above it, bulls can target 7079 then 7135; below 6988, bears extend the sell. Bulls must reclaim 7135 and then 7195-7200 to shift momentum. No new shorts planned.",
-  "fetched_at": "2026-12-15T20:55:00.087716+00:00",
-  "source_hash": "a5a237b7e30c48f1"
+  "notes": "Trader leans bullish but cautiously: waiting for ES to reclaim and hold 7010, then target 7079, 7135, and eventually 7200. Bears remain in control until those shelves recover. The key pivot is 7010 \u2014 above it bulls can push toward 7135+; below 6988 bears regain momentum. No scheduled events. Plan is to trade Failed Breakdowns only, locking in gains level by level.",
+  "fetched_at": "2026-12-15T21:04:53.774820+00:00",
+  "source_hash": "194c387ccd181899"
 }
