@@ -1,7 +1,7 @@
 {
   "session_date": "2026-12-16",
   "daily_pivot": 7010.0,
-  "regime_hint": "C4",
+  "regime_hint": "C2",
   "significant_lows": [
     7010.0,
     6988.0,
@@ -147,7 +147,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader holds a runner from the 7010 reclaim and leans bull for Dec 16. He wants ES to hold and reclaim 7010, then push up to 7079 and clear 7135 \u2014 that is the key level bulls must recover to gain real control. Above 7135 opens 7195-7200. Bears stay in charge below 6988. The pivot is 7010: above it the bias is for a bounce toward 7079 and higher; below it bears resume control and downside risk grows sharply.",
-  "fetched_at": "2026-12-15T20:25:42.687304+00:00",
-  "source_hash": "3b26eceb0140b927"
+  "notes": "Trader holds a runner from yesterday's 7010 reclaim and leans bullish for the session. He wants ES to reclaim and hold 7010, then push to 7079, 7135, and eventually 7195-7200. The key pivot is 7010: above it bulls can work toward 7135 (the level that must recover for bulls to take real control); below 6988 bears are back in charge. No new longs are planned unless a Failed Breakdown setup triggers near listed support levels.",
+  "fetched_at": "2026-12-15T20:35:36.254637+00:00",
+  "source_hash": "65e81f94c3c9ceb9"
 }
