@@ -1,0 +1,23 @@
+[
+  {
+    "tweet_id": "2132819341242515619",
+    "timestamp_est": "2026-12-15T07:45:31-05:00",
+    "timestamp_utc": "2026-12-15T12:45:31.000Z",
+    "tweet_text": "Around the 4pm yesterday, #ES_F triggered us long. Per newsletter sent 1hr before, Failed Breakdown's of Friday's 7053-7058 low were actionable. We swept it to 7039, trapped bears, reclaimed, went +60\n\nPlan: Ride runner. 7116, 7130, 7135 next. Then, rip 7200. 7079, 7066=supports https://t.co/EI5DpnGo9P",
+    "added_bull_levels": [
+      7116.0,
+      7130.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7116 and 7130 named as next upside targets ('next' naming language); 7135, 7200, 7079, 7066 are all in the morning plan already."
+  },
+  {
+    "tweet_id": "2132819477876347372",
+    "timestamp_est": "2026-12-15T07:46:04-05:00",
+    "timestamp_utc": "2026-12-15T12:46:04.000Z",
+    "tweet_text": "Note: ES has rolled. These are now all March levels",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Administrative note about contract roll to March; no new actionable price levels named."
+  }
+]
