@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T15:18:38.478646+00:00",
-  "fetched_at_est": "2026-12-15T10:18:38.478646-05:00",
+  "fetched_at_utc": "2026-12-15T15:23:19.039645+00:00",
+  "fetched_at_est": "2026-12-15T10:23:19.039645-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -425,6 +425,36 @@
         "username": "the1geek",
         "text": "@AdamMancini4 What's the support below 7000?",
         "created_at": "2026-12-15T15:13:44.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132858663685501033",
+      "timestamp_utc": "2026-12-15T15:21:46.000Z",
+      "timestamp_est": "2026-12-15T10:21:46-05:00",
+      "tweet_text": "@hard_work_ever I used to post extensively for free but engagement has been steadily dropping and its simply too much work to continue with so few people engaging. Also not fair to newsletter readers. If it doesn't improve I'll drop to just a morning post per day or move exclusively to",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a meta-comment about posting habits and engagement; no price levels mentioned at all.",
+      "reply_to": {
+        "tweet_id": "2132857184144801902",
+        "username": "hard_work_ever",
+        "text": "@AdamMancini4 What a pity! People should LIKE more your posts in order to mantain this free stuff you have provided for years.",
+        "created_at": "2026-12-15T15:15:53.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132858948432622002",
+      "timestamp_utc": "2026-12-15T15:22:54.000Z",
+      "timestamp_est": "2026-12-15T10:22:54-05:00",
+      "tweet_text": "@noonelikeme81 Santa Rally window is the last 5 trading days of this year and first two of the new year statistically. Its very typically green!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure seasonal commentary about Santa Rally window; no price levels named, no actionable entries, targets, or triggers of any kind.",
+      "reply_to": {
+        "tweet_id": "2132857764237959219",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 So are we going to see green Christmas?",
+        "created_at": "2026-12-15T15:18:12.000Z"
       }
     }
   ]
