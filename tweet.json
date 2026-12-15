@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-15T15:13:54.988923+00:00",
-  "fetched_at_est": "2026-12-15T10:13:54.988923-05:00",
+  "fetched_at_utc": "2026-12-15T15:18:38.478646+00:00",
+  "fetched_at_est": "2026-12-15T10:18:38.478646-05:00",
   "last_new_level_added_at_est": "2026-12-15T09:53:04-05:00",
   "todays_new_levels": [
     {
@@ -35,15 +35,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132494754478715379",
-      "timestamp_utc": "2026-12-14T15:15:43.000Z",
-      "timestamp_est": "2026-12-14T10:15:43-05:00",
-      "tweet_text": "Good follow through to start the day in #ES_F. 7085 traps were the entry given here and in newsletter. We trapped it, and ripped. Today's targets are 7096 (hit), 7108 (hit), 7136 (still up there, but we retested already last evening).\n\nAbove 7136 we rally to 7210-15, 7316+ https://t.co/aJKBMtpldA",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7085, 7096, 7108, 7136, 7210-15\u21927212.5, 7316) are morning-plan levels or hit-target observations; no new actionable levels introduced."
-    },
     {
       "tweet_id": "2132499581631893729",
       "timestamp_utc": "2026-12-14T15:34:54.000Z",
@@ -419,6 +410,21 @@
         "username": "NYJets2017",
         "text": "@AdamMancini4 @TheTypeCo Lots of quality here \u2026 below ON low bulls have one last shot before 500+ point sell \n\nThis market looks terrible and bulls better get it together before it\u2019s too late \n\nIt\u2019s good to see weak hands (any new traders or investors) learn that the market isn\u2019t always easy",
         "created_at": "2026-12-15T15:06:41.000Z"
+      }
+    },
+    {
+      "tweet_id": "2132857250846793769",
+      "timestamp_utc": "2026-12-15T15:16:09.000Z",
+      "timestamp_est": "2026-12-15T10:16:09-05:00",
+      "tweet_text": "@the1geek I don't give out levels here for free anymore unfortunately due to low engagement. They can be found in newsletter.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No price levels mentioned at all; tweet is a reply explaining where to find levels, purely conversational.",
+      "reply_to": {
+        "tweet_id": "2132856640273838128",
+        "username": "the1geek",
+        "text": "@AdamMancini4 What's the support below 7000?",
+        "created_at": "2026-12-15T15:13:44.000Z"
       }
     }
   ]
