@@ -86,5 +86,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No price levels mentioned at all; tweet is a reply explaining where to find levels, purely conversational."
+  },
+  {
+    "tweet_id": "2132858663685501033",
+    "timestamp_est": "2026-12-15T10:21:46-05:00",
+    "timestamp_utc": "2026-12-15T15:21:46.000Z",
+    "tweet_text": "@hard_work_ever I used to post extensively for free but engagement has been steadily dropping and its simply too much work to continue with so few people engaging. Also not fair to newsletter readers. If it doesn't improve I'll drop to just a morning post per day or move exclusively to",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a meta-comment about posting habits and engagement; no price levels mentioned at all."
+  },
+  {
+    "tweet_id": "2132858948432622002",
+    "timestamp_est": "2026-12-15T10:22:54-05:00",
+    "timestamp_utc": "2026-12-15T15:22:54.000Z",
+    "tweet_text": "@noonelikeme81 Santa Rally window is the last 5 trading days of this year and first two of the new year statistically. Its very typically green!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure seasonal commentary about Santa Rally window; no price levels named, no actionable entries, targets, or triggers of any kind."
   }
 ]
