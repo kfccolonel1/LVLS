@@ -67,5 +67,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No prices named; tweet is a policy/meta announcement about newsletter content, not an actionable level."
+  },
+  {
+    "tweet_id": "2133215688445825099",
+    "timestamp_est": "2026-12-16T10:00:28-05:00",
+    "timestamp_utc": "2026-12-16T15:00:28.000Z",
+    "tweet_text": "@tanay1210 @OnTheHooch Quite abit of technical damage accumulated. Typically though while in correction territory big Failed Breakdowns like the one we saw last night should produce sustained lows, if it doesn't we will probably continue into technical bear market territory",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure technical commentary/observation about correction territory and failed breakdowns. No actionable price levels named."
   }
 ]
