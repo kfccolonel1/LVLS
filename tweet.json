@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T16:40:55.067847+00:00",
-  "fetched_at_est": "2026-12-16T11:40:55.067847-05:00",
+  "fetched_at_utc": "2026-12-16T17:21:38.590913+00:00",
+  "fetched_at_est": "2026-12-16T12:21:38.590913-05:00",
   "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
   "todays_new_levels": [
     {
@@ -21,15 +21,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132888392216326201",
-      "timestamp_utc": "2026-12-15T17:19:54.000Z",
-      "timestamp_est": "2026-12-15T12:19:54-05:00",
-      "tweet_text": "We are into mid-day chop now in #ES_F and we've had numerous good newsletter trades. 1) The 7058 Failed Breakdown 4pm yesterday that paid +66 2) Multiple traps of 7024. Bears retain control under the 7130-35 shelf.\n\n7024 reclaims to pop to 7066, 7079 above which we see 7130-35 https://t.co/ngoT7Cm2BM",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7058 is hindsight trade reference, 7024/7066/7079/7130-35 are all morning plan levels. No new actionable levels named."
-    },
     {
       "tweet_id": "2132889366163083564",
       "timestamp_utc": "2026-12-15T17:23:46.000Z",
