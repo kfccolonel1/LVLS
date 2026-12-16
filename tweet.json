@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T15:14:00.748452+00:00",
-  "fetched_at_est": "2026-12-16T10:14:00.748452-05:00",
+  "fetched_at_utc": "2026-12-16T15:18:41.547111+00:00",
+  "fetched_at_est": "2026-12-16T10:18:41.547111-05:00",
   "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
   "todays_new_levels": [
     {
@@ -21,21 +21,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132857250846793769",
-      "timestamp_utc": "2026-12-15T15:16:09.000Z",
-      "timestamp_est": "2026-12-15T10:16:09-05:00",
-      "tweet_text": "@the1geek I don't give out levels here for free anymore unfortunately due to low engagement. They can be found in newsletter.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No price levels mentioned at all; tweet is a reply explaining where to find levels, purely conversational.",
-      "reply_to": {
-        "tweet_id": "2132856640273838128",
-        "username": "the1geek",
-        "text": "@AdamMancini4 What's the support below 7000?",
-        "created_at": "2026-12-15T15:13:44.000Z"
-      }
-    },
     {
       "tweet_id": "2132858663685501033",
       "timestamp_utc": "2026-12-15T15:21:46.000Z",
@@ -440,6 +425,17 @@
         "text": "@AdamMancini4 I took the 6960 FB again just now, T1 &amp; T2 hit, runner...\nWas the 60FB not a valid trade the 2nd time?",
         "created_at": "2026-12-16T15:07:30.000Z"
       }
+    },
+    {
+      "tweet_id": "2133220155178303604",
+      "timestamp_utc": "2026-12-16T15:18:12.000Z",
+      "timestamp_est": "2026-12-16T10:18:12-05:00",
+      "tweet_text": "Bulls held where they had to hold (so far). It was the Failed Breakdown of the 6960-58 Nov 20th low that triggered the Failed Breakdown last evening that took us to 7010. We just retested 6960-58, and defended. That must hold.\n\n6986 big lvl here. 6996, 7010 above, then rally https://t.co/vogyYWFWat",
+      "added_bull_levels": [
+        6986.0
+      ],
+      "added_bear_levels": [],
+      "notes": "6986 explicitly named 'big lvl here' \u2014 new actionable level not in morning plan. 6996 is new but minor connector; 6958/6960 and 7010 are morning-plan reaffirmations."
     }
   ]
 }
