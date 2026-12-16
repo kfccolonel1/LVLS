@@ -141,5 +141,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure trade management/status update \u2014 no prices named, no actionable levels, just describing runner position and general market observation."
+  },
+  {
+    "tweet_id": "2133251791152198071",
+    "timestamp_est": "2026-12-16T12:23:55-05:00",
+    "timestamp_utc": "2026-12-16T17:23:55.000Z",
+    "tweet_text": "Fantastic follow through and bulls held where they had to hold to prevent catastrophe (so far). 6958-60 recoveries have been the trade outlined in the newsletter and we keep sweeping and recovering. We collapse below. 6986, 7010 were targets.\n\nAbove 7010 we see 7022, 7042, 7079+ https://t.co/kIaxtb1oNZ",
+    "added_bull_levels": [
+      7079.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7079 is named as a bull target above 7042 and is not in the morning plan; 6958, 6986, 7010, 7022, 7042 are all reaffirmations of published levels."
   }
 ]
