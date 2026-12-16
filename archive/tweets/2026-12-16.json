@@ -105,5 +105,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply to a user clarifying a typo/calculation error. No actionable price levels named whatsoever."
+  },
+  {
+    "tweet_id": "2133222996244345243",
+    "timestamp_est": "2026-12-16T10:29:30-05:00",
+    "timestamp_utc": "2026-12-16T15:29:30.000Z",
+    "tweet_text": "@OnTheHooch @tanay1210 Its the biggest nearby low and its also located below some big trendline supports as well. Also 13% off the highs so generally, bulls really want to hold it!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply about a level being 13% off highs with trendline context \u2014 no explicit price named, no actionable naming language used."
   }
 ]
