@@ -1,9 +1,9 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T14:55:16.067598+00:00",
-  "fetched_at_est": "2026-12-16T09:55:16.067598-05:00",
-  "last_new_level_added_at_est": "2026-12-16T07:57:55-05:00",
+  "fetched_at_utc": "2026-12-16T15:00:00.068710+00:00",
+  "fetched_at_est": "2026-12-16T10:00:00.068710-05:00",
+  "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
   "todays_new_levels": [
     {
       "price": 7079.0,
@@ -11,24 +11,16 @@
       "added_at_est": "2026-12-16T07:57:55-05:00",
       "expires_at_est": "2026-12-16T15:57:55-05:00",
       "from_tweet_id": "2133184850328797690"
+    },
+    {
+      "price": 6986.0,
+      "side": "bull",
+      "added_at_est": "2026-12-16T09:57:09-05:00",
+      "expires_at_est": "2026-12-16T17:57:09-05:00",
+      "from_tweet_id": "2133214855813599306"
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132852588844294150",
-      "timestamp_utc": "2026-12-15T14:57:38.000Z",
-      "timestamp_est": "2026-12-15T09:57:38-05:00",
-      "tweet_text": "@jyblazze Yes would be a nice double dip Failed Breakdown zone",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply agreeing with another user; no specific price named, no actionable level introduced.",
-      "reply_to": {
-        "tweet_id": "2132852073754689759",
-        "username": "jyblazze",
-        "text": "@AdamMancini4 Adam, what do you of the 4pm low of day FBD (mainly 7040 FBD)? Looks very actionable",
-        "created_at": "2026-12-15T14:55:35.000Z"
-      }
-    },
     {
       "tweet_id": "2132854471617327262",
       "timestamp_utc": "2026-12-15T15:05:07.000Z",
@@ -428,6 +420,26 @@
         "text": "@AdamMancini4 Last chance indeed - we lose the overnight low I feel 6400-6500 fast\n\nExcellent FBD as always \n\nQuestion - after the roll the levels (incl back adj) don\u2019t match yours. \n\nEg. 11/20\nESH27 = 6964.25 \nESZ26 = 6898\nRoll spread 63.75\n\nNeither = 6960 !! \n\nWhat to do? Help @AdamMancini4",
         "created_at": "2026-12-16T14:45:43.000Z"
       }
+    },
+    {
+      "tweet_id": "2133214855813599306",
+      "timestamp_utc": "2026-12-16T14:57:09.000Z",
+      "timestamp_est": "2026-12-16T09:57:09-05:00",
+      "tweet_text": "Last evening we got a quality Failed Breakdown long (given in newsletter) of 6960 (nov 20th low) that took #ES_F back to the 7010 magnet. That had to recover to resume up, and we rejected. Bulls in *very* deep trouble if this Failed Breakdown invalidates \n\n6986 reclaims to rally https://t.co/YnuCNK0ekD",
+      "added_bull_levels": [
+        6986.0
+      ],
+      "added_bear_levels": [],
+      "notes": "6986 is explicitly named as a reclaim trigger for rally \u2014 new actionable bull level not in morning plan."
+    },
+    {
+      "tweet_id": "2133214968258363883",
+      "timestamp_utc": "2026-12-16T14:57:36.000Z",
+      "timestamp_est": "2026-12-16T09:57:36-05:00",
+      "tweet_text": "Note: Downside levels and profit takes etc are all in newsletter. I no longer include them for free here anymore",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices named; tweet is a policy/meta announcement about newsletter content, not an actionable level."
     }
   ]
 }
