@@ -29,5 +29,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Conversational reply discussing market context (intraday vs big picture, failed breakdown mention). No specific actionable price levels named."
+  },
+  {
+    "tweet_id": "2133213225680338954",
+    "timestamp_est": "2026-12-16T09:50:40-05:00",
+    "timestamp_utc": "2026-12-16T14:50:40.000Z",
+    "tweet_text": "@Jbuehler777 @OnTheHooch I dont have opinions - I just follow objectivr indicators of trend. We are very objectively in a correction within a bull market by all established definitions (can ask AI!)",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure market commentary/opinion about trend direction; no actionable price levels named whatsoever."
+  },
+  {
+    "tweet_id": "2133213836589084843",
+    "timestamp_est": "2026-12-16T09:53:06-05:00",
+    "timestamp_utc": "2026-12-16T14:53:06.000Z",
+    "tweet_text": "@NYJets2017 The issue is the roll gap fluctuates and isnt stable. It spreads from 63 to 65 or so, there may be a cpuple point difference until Dec expires in two days",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply explaining roll gap spread (63-65 pts) on futures contract expiry; no actionable ES price level named, purely technical/conversational explanation."
   }
 ]
