@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T16:17:58.097216+00:00",
-  "fetched_at_est": "2026-12-16T11:17:58.097216-05:00",
+  "fetched_at_utc": "2026-12-16T16:31:34.049670+00:00",
+  "fetched_at_est": "2026-12-16T11:31:34.049670-05:00",
   "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
   "todays_new_levels": [
     {
@@ -403,6 +403,15 @@
         "text": "@AdamMancini4 @tanay1210 I was thinking the November low was a good one, and I guess it was for some time.",
         "created_at": "2026-12-16T15:25:10.000Z"
       }
+    },
+    {
+      "tweet_id": "2133238341273301338",
+      "timestamp_utc": "2026-12-16T16:30:28.000Z",
+      "timestamp_est": "2026-12-16T11:30:28-05:00",
+      "tweet_text": "Mid day chop for #ES_F and levels respecting well. Today is all about 6960. It was the reclaim here (Nov 20th low) that triggered long last eve - per newsletter - to 7010 this morning. \n\n6958-60 testing again now. Long way down below. 86 reclaims to rally. 58-86=pure chop https://t.co/XYEnArhpBY",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "6958/6960/6986 all in morning plan; '86 reclaims to rally' and '58-86=pure chop' are management/observation refs, not new actionable levels."
     }
   ]
 }
