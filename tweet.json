@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T15:09:25.428263+00:00",
-  "fetched_at_est": "2026-12-16T10:09:25.428263-05:00",
+  "fetched_at_utc": "2026-12-16T15:14:00.748452+00:00",
+  "fetched_at_est": "2026-12-16T10:14:00.748452-05:00",
   "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
   "todays_new_levels": [
     {
@@ -424,6 +424,21 @@
         "username": "tanay1210",
         "text": "@OnTheHooch @AdamMancini4 Price is almost on the edge of hitting a death cross on the moving averages! Day Traders should welcome the bear market inmho",
         "created_at": "2026-12-16T14:48:53.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133218586537955608",
+      "timestamp_utc": "2026-12-16T15:11:58.000Z",
+      "timestamp_est": "2026-12-16T10:11:58-05:00",
+      "tweet_text": "@RogerDeReu Yes oerfectly valid. Would technically be a \"Failed Breakdown retest\"",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to user describing a pattern concept ('Failed Breakdown retest') with no specific price named or actionable level introduced.",
+      "reply_to": {
+        "tweet_id": "2133217461764043159",
+        "username": "RogerDeReu",
+        "text": "@AdamMancini4 I took the 6960 FB again just now, T1 &amp; T2 hit, runner...\nWas the 60FB not a valid trade the 2nd time?",
+        "created_at": "2026-12-16T15:07:30.000Z"
       }
     }
   ]
