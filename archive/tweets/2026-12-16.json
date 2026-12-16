@@ -47,5 +47,25 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply explaining roll gap spread (63-65 pts) on futures contract expiry; no actionable ES price level named, purely technical/conversational explanation."
+  },
+  {
+    "tweet_id": "2133214855813599306",
+    "timestamp_est": "2026-12-16T09:57:09-05:00",
+    "timestamp_utc": "2026-12-16T14:57:09.000Z",
+    "tweet_text": "Last evening we got a quality Failed Breakdown long (given in newsletter) of 6960 (nov 20th low) that took #ES_F back to the 7010 magnet. That had to recover to resume up, and we rejected. Bulls in *very* deep trouble if this Failed Breakdown invalidates \n\n6986 reclaims to rally https://t.co/YnuCNK0ekD",
+    "added_bull_levels": [
+      6986.0
+    ],
+    "added_bear_levels": [],
+    "notes": "6986 is explicitly named as a reclaim trigger for rally \u2014 new actionable bull level not in morning plan."
+  },
+  {
+    "tweet_id": "2133214968258363883",
+    "timestamp_est": "2026-12-16T09:57:36-05:00",
+    "timestamp_utc": "2026-12-16T14:57:36.000Z",
+    "tweet_text": "Note: Downside levels and profit takes etc are all in newsletter. I no longer include them for free here anymore",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "No prices named; tweet is a policy/meta announcement about newsletter content, not an actionable level."
   }
 ]
