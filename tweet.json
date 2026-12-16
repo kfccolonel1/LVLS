@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T14:19:03.890485+00:00",
-  "fetched_at_est": "2026-12-16T09:19:03.890485-05:00",
+  "fetched_at_utc": "2026-12-16T14:55:16.067598+00:00",
+  "fetched_at_est": "2026-12-16T09:55:16.067598-05:00",
   "last_new_level_added_at_est": "2026-12-16T07:57:55-05:00",
   "todays_new_levels": [
     {
@@ -14,28 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132851438640320697",
-      "timestamp_utc": "2026-12-15T14:53:04.000Z",
-      "timestamp_est": "2026-12-15T09:53:04-05:00",
-      "tweet_text": "We got paid on a heavy long last evening in #ES_F. The ~7053-7058 Friday low Failed Breakdown given to newsletter readers. We swept ~4pm, recovered, ripped +70. Anything else today is bonus.\n\n7079 was today's support. Watch sweeps. 7089, 7116, 7130-35 upsides for today. https://t.co/QL8axZMlEZ",
-      "added_bull_levels": [
-        7089.0,
-        7116.0,
-        7132.5
-      ],
-      "added_bear_levels": [],
-      "notes": "7089, 7116, and 7130-35 (mid ~7132.5) are explicitly named as upside targets/watch levels not in the morning plan; 7079 is already published."
-    },
-    {
-      "tweet_id": "2132851569607463065",
-      "timestamp_utc": "2026-12-15T14:53:35.000Z",
-      "timestamp_est": "2026-12-15T09:53:35-05:00",
-      "tweet_text": "Note: These are all March levels now. And also note I no longer provide downside entries/levels for free here. They are only in newsletter going forward due to low engagement",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Administrative/policy announcement only. No actionable price levels named whatsoever."
-    },
     {
       "tweet_id": "2132852588844294150",
       "timestamp_utc": "2026-12-15T14:57:38.000Z",
@@ -419,6 +397,36 @@
         "username": "OnTheHooch",
         "text": "@AdamMancini4 Are we at key levels where more red isn't as bullish?  Or just means we take a little more good flush I'd guess.  We held up well last night, figured would get a little lower.",
         "created_at": "2026-12-16T14:12:47.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133213225680338954",
+      "timestamp_utc": "2026-12-16T14:50:40.000Z",
+      "timestamp_est": "2026-12-16T09:50:40-05:00",
+      "tweet_text": "@Jbuehler777 @OnTheHooch I dont have opinions - I just follow objectivr indicators of trend. We are very objectively in a correction within a bull market by all established definitions (can ask AI!)",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure market commentary/opinion about trend direction; no actionable price levels named whatsoever.",
+      "reply_to": {
+        "tweet_id": "2133211888083407321",
+        "username": "Jbuehler777",
+        "text": "@AdamMancini4 @OnTheHooch So you have flipped \"long term\" bearish?  When has been the inflection as overall you had it very long as still Bull market.\nWhen it left Megaphon? First or Second time?\n\nI know, this is not about your Day Trading Strategy",
+        "created_at": "2026-12-16T14:45:21.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133213836589084843",
+      "timestamp_utc": "2026-12-16T14:53:06.000Z",
+      "timestamp_est": "2026-12-16T09:53:06-05:00",
+      "tweet_text": "@NYJets2017 The issue is the roll gap fluctuates and isnt stable. It spreads from 63 to 65 or so, there may be a cpuple point difference until Dec expires in two days",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply explaining roll gap spread (63-65 pts) on futures contract expiry; no actionable ES price level named, purely technical/conversational explanation.",
+      "reply_to": {
+        "tweet_id": "2133211979221496158",
+        "username": "NYJets2017",
+        "text": "@AdamMancini4 Last chance indeed - we lose the overnight low I feel 6400-6500 fast\n\nExcellent FBD as always \n\nQuestion - after the roll the levels (incl back adj) don\u2019t match yours. \n\nEg. 11/20\nESH27 = 6964.25 \nESZ26 = 6898\nRoll spread 63.75\n\nNeither = 6960 !! \n\nWhat to do? Help @AdamMancini4",
+        "created_at": "2026-12-16T14:45:43.000Z"
       }
     }
   ]
