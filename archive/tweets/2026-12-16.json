@@ -85,5 +85,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply to user describing a pattern concept ('Failed Breakdown retest') with no specific price named or actionable level introduced."
+  },
+  {
+    "tweet_id": "2133220155178303604",
+    "timestamp_est": "2026-12-16T10:18:12-05:00",
+    "timestamp_utc": "2026-12-16T15:18:12.000Z",
+    "tweet_text": "Bulls held where they had to hold (so far). It was the Failed Breakdown of the 6960-58 Nov 20th low that triggered the Failed Breakdown last evening that took us to 7010. We just retested 6960-58, and defended. That must hold.\n\n6986 big lvl here. 6996, 7010 above, then rally https://t.co/vogyYWFWat",
+    "added_bull_levels": [
+      6986.0
+    ],
+    "added_bear_levels": [],
+    "notes": "6986 explicitly named 'big lvl here' \u2014 new actionable level not in morning plan. 6996 is new but minor connector; 6958/6960 and 7010 are morning-plan reaffirmations."
   }
 ]
