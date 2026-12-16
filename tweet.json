@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T13:02:01.876390+00:00",
-  "fetched_at_est": "2026-12-16T08:02:01.876390-05:00",
+  "fetched_at_utc": "2026-12-16T13:42:45.753837+00:00",
+  "fetched_at_est": "2026-12-16T08:42:45.753837-05:00",
   "last_new_level_added_at_est": "2026-12-16T07:57:55-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2132833277606273328",
-      "timestamp_utc": "2026-12-15T13:40:54.000Z",
-      "timestamp_est": "2026-12-15T08:40:54-05:00",
-      "tweet_text": "Last evening around 4pm #ES_F saw a textbook Failed Breakdown sent to newsletter readers. We swept Friday's 7053-7058 low by 20 points, recovered, longed, ripped. Now, bulls must defend it. 7135 remains the big overhead shelf that must clear with 7116, 7130 en route\n\n7079=support https://t.co/NJjP0scIbn",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7135, 7079 are morning-plan levels; 7116 and 7130 are mentioned as 'en route' waypoints without explicit actionable naming language \u2014 conversational route references, not new major levels."
-    },
     {
       "tweet_id": "2132851438640320697",
       "timestamp_utc": "2026-12-15T14:53:04.000Z",
