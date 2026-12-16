@@ -1,29 +1,34 @@
 {
-  "session_date": "2026-12-16",
-  "daily_pivot": 7010.0,
+  "session_date": "2026-12-17",
+  "daily_pivot": 6958,
   "regime_hint": "C4",
   "significant_lows": [
+    7657.0,
+    7022.0,
     7010.0,
-    6988.0,
-    6975.0,
+    6987.0,
     6958.0,
     6943.0,
+    6923.0,
     6911.0,
     6897.0,
     6851.5,
-    6835.0
+    6832.5,
+    6812.0,
+    6786.0,
+    6767.0
   ],
   "bull_levels": [
-    {
-      "price": 7022.0,
-      "major": true
-    },
     {
       "price": 7040.0,
       "major": true
     },
     {
-      "price": 7065.0,
+      "price": 7057.0,
+      "major": true
+    },
+    {
+      "price": 7079.0,
       "major": true
     },
     {
@@ -109,15 +114,15 @@
   ],
   "bear_levels": [
     {
+      "price": 7022.0,
+      "major": true
+    },
+    {
       "price": 7010.0,
       "major": true
     },
     {
-      "price": 6988.0,
-      "major": true
-    },
-    {
-      "price": 6975.0,
+      "price": 6987.0,
       "major": true
     },
     {
@@ -126,6 +131,10 @@
     },
     {
       "price": 6943.0,
+      "major": true
+    },
+    {
+      "price": 6923.0,
       "major": true
     },
     {
@@ -141,13 +150,29 @@
       "major": true
     },
     {
-      "price": 6835.0,
+      "price": 6832.5,
+      "major": true
+    },
+    {
+      "price": 6812.0,
+      "major": true
+    },
+    {
+      "price": 6786.0,
+      "major": true
+    },
+    {
+      "price": 6767.0,
+      "major": true
+    },
+    {
+      "price": 7657.0,
       "major": true
     }
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader leans bullish but cautiously: waiting for ES to reclaim and hold 7010, then target 7079, 7135, and eventually 7200. Bears remain in control until those shelves recover. The key pivot is 7010 \u2014 above it bulls can push toward 7135+; below 6988 bears regain momentum. No scheduled events. Plan is to trade Failed Breakdowns only, locking in gains level by level.",
-  "fetched_at": "2026-12-15T21:04:53.774820+00:00",
-  "source_hash": "194c387ccd181899"
+  "notes": "Trader is holding a 10% long runner from last night's big bounce off the 6960 low and leans bullish, expecting ES to rally toward 7079, then 7135 and 7197. The key pivot is 6958: as long as price holds above it, the bounce remains intact and bulls can push higher. Below 6958 the bear case opens up and the trader expects further downside with no major support until the 6849-6854 zone.",
+  "fetched_at": "2026-12-16T23:00:25.746019+00:00",
+  "source_hash": "92f03f58412ca278"
 }
