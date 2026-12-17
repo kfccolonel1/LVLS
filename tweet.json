@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T17:25:29.929643+00:00",
-  "fetched_at_est": "2026-12-17T12:25:29.929643-05:00",
+  "fetched_at_utc": "2026-12-17T17:39:05.526432+00:00",
+  "fetched_at_est": "2026-12-17T12:39:05.526432-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -182,6 +182,15 @@
         "text": "@AdamMancini4 Adam, should this thing settle a little bit, or with so much pent-up energy does it matter if it keeps shooting up?",
         "created_at": "2026-12-17T16:38:37.000Z"
       }
+    },
+    {
+      "tweet_id": "2133617741441724656",
+      "timestamp_utc": "2026-12-17T17:38:04.000Z",
+      "timestamp_est": "2026-12-17T12:38:04-05:00",
+      "tweet_text": "The long continues to pay. Per newsletter + tweets the 6960 Failed Breakdown (and subsequent reclaims) accomplish 2 things: 1) Trigger long and 2) Continue the macro bull market and stop a full bear market. Bulls succeeded. We are now +265\n\nRide runner into xmas. 7279 next https://t.co/XKzAMQwjE5",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "6960 is a reaffirmation of existing plan level (6958 ~=6960); 7279 is near 7276.5 morning plan level \u2014 reaffirmation, not new. No new actionable levels named."
     }
   ]
 }
