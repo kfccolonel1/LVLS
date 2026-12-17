@@ -1,0 +1,202 @@
+{
+  "session_date": "2026-12-18",
+  "daily_pivot": 7135.0,
+  "regime_hint": "C4",
+  "significant_lows": [
+    7657.0,
+    7240.0,
+    7223.0,
+    7205.0,
+    7185.0,
+    7165.0,
+    7135.0,
+    7116.0,
+    7102.0,
+    7079.0,
+    7057.0,
+    7040.0,
+    7020.0,
+    7010.0,
+    6987.0,
+    6975.0,
+    6958.0,
+    6943.0,
+    6923.0,
+    6911.0,
+    6897.0,
+    6851.5,
+    6832.5,
+    6812.0,
+    6786.0,
+    6767.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7240.0,
+      "major": true
+    },
+    {
+      "price": 7259.0,
+      "major": true
+    },
+    {
+      "price": 7276.5,
+      "major": true
+    },
+    {
+      "price": 7306.0,
+      "major": true
+    },
+    {
+      "price": 7328.0,
+      "major": true
+    },
+    {
+      "price": 7336.0,
+      "major": true
+    },
+    {
+      "price": 7346.0,
+      "major": true
+    },
+    {
+      "price": 7354.0,
+      "major": true
+    },
+    {
+      "price": 7380.0,
+      "major": true
+    },
+    {
+      "price": 7399.0,
+      "major": true
+    },
+    {
+      "price": 7426.0,
+      "major": true
+    },
+    {
+      "price": 7459.0,
+      "major": true
+    },
+    {
+      "price": 7480.0,
+      "major": true
+    },
+    {
+      "price": 7502.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7657.0,
+      "major": true
+    },
+    {
+      "price": 7240.0,
+      "major": true
+    },
+    {
+      "price": 7223.0,
+      "major": true
+    },
+    {
+      "price": 7205.0,
+      "major": true
+    },
+    {
+      "price": 7185.0,
+      "major": true
+    },
+    {
+      "price": 7165.0,
+      "major": true
+    },
+    {
+      "price": 7135.0,
+      "major": true
+    },
+    {
+      "price": 7116.0,
+      "major": true
+    },
+    {
+      "price": 7102.0,
+      "major": true
+    },
+    {
+      "price": 7079.0,
+      "major": true
+    },
+    {
+      "price": 7057.0,
+      "major": true
+    },
+    {
+      "price": 7040.0,
+      "major": true
+    },
+    {
+      "price": 7020.0,
+      "major": true
+    },
+    {
+      "price": 7010.0,
+      "major": true
+    },
+    {
+      "price": 6987.0,
+      "major": true
+    },
+    {
+      "price": 6975.0,
+      "major": true
+    },
+    {
+      "price": 6958.0,
+      "major": true
+    },
+    {
+      "price": 6943.0,
+      "major": true
+    },
+    {
+      "price": 6923.0,
+      "major": true
+    },
+    {
+      "price": 6911.0,
+      "major": true
+    },
+    {
+      "price": 6897.0,
+      "major": true
+    },
+    {
+      "price": 6851.5,
+      "major": true
+    },
+    {
+      "price": 6832.5,
+      "major": true
+    },
+    {
+      "price": 6812.0,
+      "major": true
+    },
+    {
+      "price": 6786.0,
+      "major": true
+    },
+    {
+      "price": 6767.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader is holding a long runner from Tuesday's major bounce off 6958 and riding the rally that pushed through 7135 and 7200. He leans bullish as long as 7135 holds \u2014 that is the key pivot: bulls are in control above it, targeting 7279 then 7336 and 7380; bears only take over below 6958. No new entries planned since price ripped too hard to offer a clean low-risk buy setup.",
+  "fetched_at": "2026-12-17T19:30:08.463587+00:00",
+  "source_hash": "59beccf49ee12307"
+}
