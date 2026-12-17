@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T16:40:11.859517+00:00",
-  "fetched_at_est": "2026-12-17T11:40:11.859517-05:00",
+  "fetched_at_utc": "2026-12-17T16:44:47.238581+00:00",
+  "fetched_at_est": "2026-12-17T11:44:47.238581-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -177,6 +177,21 @@
         "username": "AndrePes32372",
         "text": "@AdamMancini4 Bro this failed breakdown is epic \ud83d\udd25 \ud83d\ude4c that\u2019s all I look for now why bother with anything else fr lol",
         "created_at": "2026-12-17T16:29:13.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133603905695039888",
+      "timestamp_utc": "2026-12-17T16:43:06.000Z",
+      "timestamp_est": "2026-12-17T11:43:06-05:00",
+      "tweet_text": "@OnTheHooch Its best for it to settle up and consolidate (if you want more steady upside), but there's an enormous amount of trapped bears that need to be punished",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure market commentary about trapped bears and consolidation; no actionable price level named or implied.",
+      "reply_to": {
+        "tweet_id": "2133602779851538446",
+        "username": "OnTheHooch",
+        "text": "@AdamMancini4 Adam, should this thing settle a little bit, or with so much pent-up energy does it matter if it keeps shooting up?",
+        "created_at": "2026-12-17T16:38:37.000Z"
       }
     }
   ]
