@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T18:10:49.168448+00:00",
-  "fetched_at_est": "2026-12-17T13:10:49.168448-05:00",
+  "fetched_at_utc": "2026-12-17T18:33:34.953794+00:00",
+  "fetched_at_est": "2026-12-17T13:33:34.953794-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -14,15 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2133269147572207839",
-      "timestamp_utc": "2026-12-16T18:32:53.000Z",
-      "timestamp_est": "2026-12-16T13:32:53-05:00",
-      "tweet_text": "Levels respecting very well today in #ES_F. Its all about 6958-60. Sweeps and recoveries are actionable as posted here/newsletter. WE did this multiple times, running to 6986, 7010 targets. 7010 is a ceiling above which ES can finally rally to 7022, 7040, 7079+.\n\nHard sell&lt;6958 https://t.co/NVlS7OCOWj",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (6958, 6986, 7010, 7022, 7040, 7079) are either morning-plan levels or observations of runs to existing targets. No new actionable levels named."
-    },
     {
       "tweet_id": "2133273705732288600",
       "timestamp_utc": "2026-12-16T18:51:00.000Z",
