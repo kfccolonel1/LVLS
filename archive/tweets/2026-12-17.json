@@ -101,5 +101,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a conversational reply with no price levels named, no actionable language, and no new information."
+  },
+  {
+    "tweet_id": "2133603905695039888",
+    "timestamp_est": "2026-12-17T11:43:06-05:00",
+    "timestamp_utc": "2026-12-17T16:43:06.000Z",
+    "tweet_text": "@OnTheHooch Its best for it to settle up and consolidate (if you want more steady upside), but there's an enormous amount of trapped bears that need to be punished",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure market commentary about trapped bears and consolidation; no actionable price level named or implied."
   }
 ]
