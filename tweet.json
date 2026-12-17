@@ -1,10 +1,18 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T05:35:25.800135+00:00",
-  "fetched_at_est": "2026-12-17T00:35:25.800135-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-17T12:52:40.640795+00:00",
+  "fetched_at_est": "2026-12-17T07:52:40.640795-05:00",
+  "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7147.0,
+      "side": "bull",
+      "added_at_est": "2026-12-17T07:50:30-05:00",
+      "expires_at_est": "2026-12-17T15:50:30-05:00",
+      "from_tweet_id": "2133545371699978444"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2133184850328797690",
@@ -234,6 +242,26 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7079 not in morning plan but framed as next sequential target in a results list, not an explicit new actionable level with naming language. 6960/7010/7022/7040/7135 all reaffirmations."
+    },
+    {
+      "tweet_id": "2133545371699978444",
+      "timestamp_utc": "2026-12-17T12:50:30.000Z",
+      "timestamp_est": "2026-12-17T07:50:30-05:00",
+      "tweet_text": "Monster payout in #ES_F. As newsletter readers know (and posted here), 6960 reclaim was our long trigger. We got it many times. Targets were 7079 (hit), 7135 (almost). That's a 170 point pre xmas long\n\nPlan: Just ride runner. 7135 heavy res above, then 7147, 7165. 7079=support https://t.co/wURXy6RoaW",
+      "added_bull_levels": [
+        7147.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7147 named explicitly as resistance 'above' alongside known levels, not in morning plan. All others (7135, 7165, 7079) are morning-plan reaffirmations."
+    },
+    {
+      "tweet_id": "2133545772297642038",
+      "timestamp_utc": "2026-12-17T12:52:06.000Z",
+      "timestamp_est": "2026-12-17T07:52:06-05:00",
+      "tweet_text": "Note: There is nothing to do up here. Work is fully done. As readers know, 7135 is the first major recovery pivot to restore to bulls. We want to see acceptance here. As readers also know, what happened yesterday at 6960 was *critical*. That FBD was necessary to stop a bear markt",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7135 and 6960 (\u22486958) are both morning-plan levels reaffirmed; no new actionable prices introduced."
     }
   ]
 }
