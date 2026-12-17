@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T14:14:25.840829+00:00",
-  "fetched_at_est": "2026-12-17T09:14:25.840829-05:00",
+  "fetched_at_utc": "2026-12-17T14:19:00.941270+00:00",
+  "fetched_at_est": "2026-12-17T09:19:00.941270-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -14,21 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2133205053339021547",
-      "timestamp_utc": "2026-12-16T14:18:12.000Z",
-      "timestamp_est": "2026-12-16T09:18:12-05:00",
-      "tweet_text": "@OnTheHooch It depends if your talking from an intraday perspective or a bigger picture one. Intraday more red leads to squeezes and the big flushes like last night give us longs. Big picture bulls dont want to see more red here we are below many major supports and also put in a Failed",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply discussing market context (intraday vs big picture, failed breakdown mention). No specific actionable price levels named.",
-      "reply_to": {
-        "tweet_id": "2133203690370879553",
-        "username": "OnTheHooch",
-        "text": "@AdamMancini4 Are we at key levels where more red isn't as bullish?  Or just means we take a little more good flush I'd guess.  We held up well last night, figured would get a little lower.",
-        "created_at": "2026-12-16T14:12:47.000Z"
-      }
-    },
     {
       "tweet_id": "2133213225680338954",
       "timestamp_utc": "2026-12-16T14:50:40.000Z",
