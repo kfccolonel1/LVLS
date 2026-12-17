@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T15:13:40.070484+00:00",
-  "fetched_at_est": "2026-12-17T10:13:40.070484-05:00",
+  "fetched_at_utc": "2026-12-17T15:18:15.346653+00:00",
+  "fetched_at_est": "2026-12-17T10:18:15.346653-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -14,17 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2133220155178303604",
-      "timestamp_utc": "2026-12-16T15:18:12.000Z",
-      "timestamp_est": "2026-12-16T10:18:12-05:00",
-      "tweet_text": "Bulls held where they had to hold (so far). It was the Failed Breakdown of the 6960-58 Nov 20th low that triggered the Failed Breakdown last evening that took us to 7010. We just retested 6960-58, and defended. That must hold.\n\n6986 big lvl here. 6996, 7010 above, then rally https://t.co/vogyYWFWat",
-      "added_bull_levels": [
-        6986.0
-      ],
-      "added_bear_levels": [],
-      "notes": "6986 explicitly named 'big lvl here' \u2014 new actionable level not in morning plan. 6996 is new but minor connector; 6958/6960 and 7010 are morning-plan reaffirmations."
-    },
     {
       "tweet_id": "2133220279312945301",
       "timestamp_utc": "2026-12-16T15:18:42.000Z",
