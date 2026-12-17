@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T16:44:47.238581+00:00",
-  "fetched_at_est": "2026-12-17T11:44:47.238581-05:00",
+  "fetched_at_utc": "2026-12-17T17:25:29.929643+00:00",
+  "fetched_at_est": "2026-12-17T12:25:29.929643-05:00",
   "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
   "todays_new_levels": [
     {
@@ -14,17 +14,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2133251791152198071",
-      "timestamp_utc": "2026-12-16T17:23:55.000Z",
-      "timestamp_est": "2026-12-16T12:23:55-05:00",
-      "tweet_text": "Fantastic follow through and bulls held where they had to hold to prevent catastrophe (so far). 6958-60 recoveries have been the trade outlined in the newsletter and we keep sweeping and recovering. We collapse below. 6986, 7010 were targets.\n\nAbove 7010 we see 7022, 7042, 7079+ https://t.co/kIaxtb1oNZ",
-      "added_bull_levels": [
-        7079.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7079 is named as a bull target above 7042 and is not in the morning plan; 6958, 6986, 7010, 7022, 7042 are all reaffirmations of published levels."
-    },
     {
       "tweet_id": "2133269147572207839",
       "timestamp_utc": "2026-12-16T18:32:53.000Z",
