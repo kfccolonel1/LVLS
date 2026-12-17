@@ -1,18 +1,10 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T20:40:19.595116+00:00",
-  "fetched_at_est": "2026-12-17T15:40:19.595116-05:00",
-  "last_new_level_added_at_est": "2026-12-17T07:50:30-05:00",
-  "todays_new_levels": [
-    {
-      "price": 7147.0,
-      "side": "bull",
-      "added_at_est": "2026-12-17T07:50:30-05:00",
-      "expires_at_est": "2026-12-17T15:50:30-05:00",
-      "from_tweet_id": "2133545371699978444"
-    }
-  ],
+  "fetched_at_utc": "2026-12-17T20:54:00.230560+00:00",
+  "fetched_at_est": "2026-12-17T15:54:00.230560-05:00",
+  "last_new_level_added_at_est": "",
+  "todays_new_levels": [],
   "updates": [
     {
       "tweet_id": "2133545371699978444",
