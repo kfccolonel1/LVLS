@@ -1,197 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-16T17:39:55.201323+00:00",
-  "fetched_at_est": "2026-12-16T12:39:55.201323-05:00",
-  "last_new_level_added_at_est": "2026-12-16T09:57:09-05:00",
-  "todays_new_levels": [
-    {
-      "price": 7079.0,
-      "side": "bull",
-      "added_at_est": "2026-12-16T07:57:55-05:00",
-      "expires_at_est": "2026-12-16T15:57:55-05:00",
-      "from_tweet_id": "2133184850328797690"
-    },
-    {
-      "price": 6986.0,
-      "side": "bull",
-      "added_at_est": "2026-12-16T09:57:09-05:00",
-      "expires_at_est": "2026-12-16T17:57:09-05:00",
-      "from_tweet_id": "2133214855813599306"
-    }
-  ],
+  "fetched_at_utc": "2026-12-17T02:35:30.660162+00:00",
+  "fetched_at_est": "2026-12-16T21:35:30.660162-05:00",
+  "last_new_level_added_at_est": "",
+  "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2132897343460782478",
-      "timestamp_utc": "2026-12-15T17:55:28.000Z",
-      "timestamp_est": "2026-12-15T12:55:28-05:00",
-      "tweet_text": "@theMrTaylor21 No volatility at all now so definitely nothing to touch here. If we can recover 7010/7024 we should rip though",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7010 and 7024 are both morning-plan levels; this is a reaffirmation. No new actionable levels introduced.",
-      "reply_to": {
-        "tweet_id": "2132894961154818349",
-        "username": "theMrTaylor21",
-        "text": "@AdamMancini4 I'm waiting for the potential big boy setup today. ( per newsletter) Lets see what price does after lunch.",
-        "created_at": "2026-12-15T17:46:00.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132909719434260905",
-      "timestamp_utc": "2026-12-15T18:44:39.000Z",
-      "timestamp_est": "2026-12-15T13:44:39-05:00",
-      "tweet_text": "Volatility remains very low in #ES_F as we are in a grinding, downward chop. As posted early this morning, after multiple good trades everything else today = bonus. Bears retain full control under 7079 and the 7130-35 shelf.\n\n7010 reclaims now see 7024, 7046, 7079+ https://t.co/UmK2SiFQJ8",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7079, 7130-35, 7010, 7024, 7046) are morning-plan levels or reaffirmations; no new actionable levels introduced."
-    },
-    {
-      "tweet_id": "2132910962269380933",
-      "timestamp_utc": "2026-12-15T18:49:35.000Z",
-      "timestamp_est": "2026-12-15T13:49:35-05:00",
-      "tweet_text": "@Aramus14 That would be good, most the good entries are a decent buffer below here now",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply with no price named; vague reference to 'entries below here' with no actionable level, naming language, or specific price.",
-      "reply_to": {
-        "tweet_id": "2132910427575037983",
-        "username": "Aramus14",
-        "text": "@AdamMancini4 What if we are setting up for a crash",
-        "created_at": "2026-12-15T18:47:28.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132911406014190037",
-      "timestamp_utc": "2026-12-15T18:51:21.000Z",
-      "timestamp_est": "2026-12-15T13:51:21-05:00",
-      "tweet_text": "@the1geek Bears retain full control, as I mention daily in newsletter. Nothing bullish at all about any recent price action",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure directional commentary with no actionable price named. No level, trigger, or entry cited.",
-      "reply_to": {
-        "tweet_id": "2132909531986624818",
-        "username": "the1geek",
-        "text": "@AdamMancini4 It already broke the floor of the green megaphone days ago and not recovering back in!",
-        "created_at": "2026-12-15T18:43:54.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132912978118975527",
-      "timestamp_utc": "2026-12-15T18:57:36.000Z",
-      "timestamp_est": "2026-12-15T13:57:36-05:00",
-      "tweet_text": "@chris4eye @the1geek There's been lots of entries today already but for now I'd only engage above 7010",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7010 is already in the morning plan; tweet is a reaffirmation of that level, not a new one.",
-      "reply_to": {
-        "tweet_id": "2132911916141920441",
-        "username": "chris4eye",
-        "text": "@AdamMancini4 @the1geek Are you still looking for newsletter levels below? Or sit on hands kinda day",
-        "created_at": "2026-12-15T18:53:23.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132913297234317411",
-      "timestamp_utc": "2026-12-15T18:58:52.000Z",
-      "timestamp_est": "2026-12-15T13:58:52-05:00",
-      "tweet_text": "@chris4eye @the1geek (I'd also take the major newsletter entries mentioned but I won't state those publically. There is one big one in particular)",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Vague reference to undisclosed newsletter entries; no specific price named or actionable level stated publicly."
-    },
-    {
-      "tweet_id": "2132916306227663244",
-      "timestamp_utc": "2026-12-15T19:10:49.000Z",
-      "timestamp_est": "2026-12-15T14:10:49-05:00",
-      "tweet_text": "@astraintellab Will be the case until ES can recover one of those big breakdown shelves. 7130-35 is the first big one",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7135 is already in the morning plan. '7130-35 is the first big one' is a reaffirmation of that existing level, not a new actionable level.",
-      "reply_to": {
-        "tweet_id": "2132915140710355220",
-        "username": "astraintellab",
-        "text": "@AdamMancini4 Classic bounce in Globex, sell in the cash session. Selling the bounces has been the theme.",
-        "created_at": "2026-12-15T19:06:11.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132918792946626840",
-      "timestamp_utc": "2026-12-15T19:20:42.000Z",
-      "timestamp_est": "2026-12-15T14:20:42-05:00",
-      "tweet_text": "@upandown007 Its not clean at all. We make a new 10-15 point low, rip, make another 10-15 point low, rip. A clean downtrend doesn't look anything like today",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure market structure commentary describing choppy price action; no actionable price level named or implied.",
-      "reply_to": {
-        "tweet_id": "2132914670163943566",
-        "username": "upandown007",
-        "text": "@AdamMancini4 \"Downward chop\"? Why don't call it like it is, a clean grinding downtrend!",
-        "created_at": "2026-12-15T19:04:19.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132918950220403104",
-      "timestamp_utc": "2026-12-15T19:21:20.000Z",
-      "timestamp_est": "2026-12-15T14:21:20-05:00",
-      "tweet_text": "@upandown007 We've also been around 7010 since noon. If it was a clean downtrend day we'd be in the 6940's by now",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational observation about price location and hypothetical downtrend math; 7010 and 6940 are morning-plan levels or casual references, no actionable naming language."
-    },
-    {
-      "tweet_id": "2132921981137977551",
-      "timestamp_utc": "2026-12-15T19:33:22.000Z",
-      "timestamp_est": "2026-12-15T14:33:22-05:00",
-      "tweet_text": "@tanay1210 @upandown007 No shortage of setups but volatility still very low today. usually the pro of bearish days is we've got volatility but today behaving more like an up day, just the inverse!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure commentary on volatility and market character; no price levels named or actionable triggers mentioned.",
-      "reply_to": {
-        "tweet_id": "2132919012271313152",
-        "username": "tanay1210",
-        "text": "@AdamMancini4 @upandown007 Already got two scalps! Zero complaints when bears control \ud83d\ude0c",
-        "created_at": "2026-12-15T19:21:34.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132929988915823055",
-      "timestamp_utc": "2026-12-15T20:05:11.000Z",
-      "timestamp_est": "2026-12-15T15:05:11-05:00",
-      "tweet_text": "@OnTheHooch Its more a certain type of day that happens (slow, low volatility, grinding lower days). When volatility is decent whether its a downtrend day or range day, we typically easily get those second targets",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational commentary about day types and volatility conditions; no price levels named or actionable triggers of any kind.",
-      "reply_to": {
-        "tweet_id": "2132922655225294966",
-        "username": "OnTheHooch",
-        "text": "@AdamMancini4 I don't like the bear markets because we don't get those nice 2nd TP's often.  So if you only trade once or twice a day and go L2L, you can't make the same money if not getting 2 TPs.  If market is moving up, we get a dip, then get both targets.  Great play on that 10 reclaim",
-        "created_at": "2026-12-15T19:36:03.000Z"
-      }
-    },
-    {
-      "tweet_id": "2132930272173986029",
-      "timestamp_utc": "2026-12-15T20:06:19.000Z",
-      "timestamp_est": "2026-12-15T15:06:19-05:00",
-      "tweet_text": "Closing update #ES_F: Slow, grinding day and we have been stuck at 7010 since 11am. 7010 reclaims see 7024, 7046, 7079+. Bears control fully until ES recovers 7079, then recovers 7135 ultimately. Newsletter just sent with next entries from here",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7010, 7024\u22487022, 7046\u22487040, 7079\u22487065/7096, 7135 all in morning plan or close reaffirmations; no newly named actionable levels introduced."
-    },
-    {
-      "tweet_id": "2132999181304209537",
-      "timestamp_utc": "2026-12-16T00:40:08.000Z",
-      "timestamp_est": "2026-12-15T19:40:08-05:00",
-      "tweet_text": "@GlobalFX365 Appreciate it and thanks for the subscribe!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a social reply/thank-you with no price levels or actionable content whatsoever.",
-      "reply_to": {
-        "tweet_id": "2132959777038721344",
-        "username": "GlobalFX365",
-        "text": "@AdamMancini4 @AdamMancini4  Your NL has been a total game changer for my ES trading. Eclipsed the 1M mark by .75 cents this afternoon and am shutting things down for the year... unless of course we get another huge FBD :) Will continue to ready every word and keep the education advancing...",
-        "created_at": "2026-12-15T22:03:33.000Z"
-      }
-    },
     {
       "tweet_id": "2133044870692659461",
       "timestamp_utc": "2026-12-16T03:41:41.000Z",
@@ -408,6 +222,33 @@
       ],
       "added_bear_levels": [],
       "notes": "7079 is named as a bull target above 7042 and is not in the morning plan; 6958, 6986, 7010, 7022, 7042 are all reaffirmations of published levels."
+    },
+    {
+      "tweet_id": "2133269147572207839",
+      "timestamp_utc": "2026-12-16T18:32:53.000Z",
+      "timestamp_est": "2026-12-16T13:32:53-05:00",
+      "tweet_text": "Levels respecting very well today in #ES_F. Its all about 6958-60. Sweeps and recoveries are actionable as posted here/newsletter. WE did this multiple times, running to 6986, 7010 targets. 7010 is a ceiling above which ES can finally rally to 7022, 7040, 7079+.\n\nHard sell&lt;6958 https://t.co/NVlS7OCOWj",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (6958, 6986, 7010, 7022, 7040, 7079) are either morning-plan levels or observations of runs to existing targets. No new actionable levels named."
+    },
+    {
+      "tweet_id": "2133273705732288600",
+      "timestamp_utc": "2026-12-16T18:51:00.000Z",
+      "timestamp_est": "2026-12-16T13:51:00-05:00",
+      "tweet_text": "We are ripping the targets nicely in #ES_F. 6958-60 reclaims was today's entry given in newsletter. This was - as posted about nonstop - lmake or break for bulls. We would collapse into a bear market below. It held.\n\nTargets were 7010 (hit), 7022 (hit), 7040 (hit). 79 next https://t.co/wByAppSp8o",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned prices (6958-60, 7010, 7022, 7040) are morning-plan levels. '79 next' likely refers to 7079 but is casual shorthand, not an explicit actionable naming."
+    },
+    {
+      "tweet_id": "2133301025020752160",
+      "timestamp_utc": "2026-12-16T20:39:33.000Z",
+      "timestamp_est": "2026-12-16T15:39:33-05:00",
+      "tweet_text": "Closing update #ES_F: 6960 reclaim paid heavily and we ran to 7010, 7022, 7040 targets in ES. 7079 next, then we see 7135. It was absolutely critical that 6960 held today, and it did. Newsletter was sent with next entries",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7079 not in morning plan but framed as next sequential target in a results list, not an explicit new actionable level with naming language. 6960/7010/7022/7040/7135 all reaffirmations."
     }
   ]
 }
