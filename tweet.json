@@ -1,31 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-17T20:54:00.230560+00:00",
-  "fetched_at_est": "2026-12-17T15:54:00.230560-05:00",
+  "fetched_at_utc": "2026-12-18T12:52:48.836669+00:00",
+  "fetched_at_est": "2026-12-18T07:52:48.836669-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2133545371699978444",
-      "timestamp_utc": "2026-12-17T12:50:30.000Z",
-      "timestamp_est": "2026-12-17T07:50:30-05:00",
-      "tweet_text": "Monster payout in #ES_F. As newsletter readers know (and posted here), 6960 reclaim was our long trigger. We got it many times. Targets were 7079 (hit), 7135 (almost). That's a 170 point pre xmas long\n\nPlan: Just ride runner. 7135 heavy res above, then 7147, 7165. 7079=support https://t.co/wURXy6RoaW",
-      "added_bull_levels": [
-        7147.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7147 named explicitly as resistance 'above' alongside known levels, not in morning plan. All others (7135, 7165, 7079) are morning-plan reaffirmations."
-    },
-    {
-      "tweet_id": "2133545772297642038",
-      "timestamp_utc": "2026-12-17T12:52:06.000Z",
-      "timestamp_est": "2026-12-17T07:52:06-05:00",
-      "tweet_text": "Note: There is nothing to do up here. Work is fully done. As readers know, 7135 is the first major recovery pivot to restore to bulls. We want to see acceptance here. As readers also know, what happened yesterday at 6960 was *critical*. That FBD was necessary to stop a bear markt",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7135 and 6960 (\u22486958) are both morning-plan levels reaffirmed; no new actionable prices introduced."
-    },
     {
       "tweet_id": "2133547767721062439",
       "timestamp_utc": "2026-12-17T13:00:01.000Z",
@@ -204,6 +184,24 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7279 is near morning plan 7276.5 (reaffirmation); 6960 is trade management reference to existing entry; no genuinely new actionable levels named."
+    },
+    {
+      "tweet_id": "2133907994249134227",
+      "timestamp_utc": "2026-12-18T12:51:26.000Z",
+      "timestamp_est": "2026-12-18T07:51:26-05:00",
+      "tweet_text": "On Tuesday/Wed, we likely got the last massive long of 2026. 6960 Failed Breakdown was our long given here/newsletter. We made 300 points. Targets were 7079, 7135, 7200, 7279 were targets. *All hit*\n\nPlan. 0 to do. Ride runner. 7287, 7306, 7328 above 7279. 7223, 7135=supports https://t.co/Er4YtpPTLh",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (6960, 7079, 7135, 7200/7223, 7279/7276.5, 7287 near 7276.5, 7306, 7328) are morning plan levels or hindsight trade recap. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2133908292464472341",
+      "timestamp_utc": "2026-12-18T12:52:37.000Z",
+      "timestamp_est": "2026-12-18T07:52:37-05:00",
+      "tweet_text": "Note: This long couldn't of played out perfectly and I would strongly recommend most stop trading for the year now. For those who want to continue though, no change to newsletter entries https://t.co/eOQ6k3yVGf",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices named; purely advisory commentary about trade management and year-end recommendation. No actionable levels introduced."
     }
   ]
 }
