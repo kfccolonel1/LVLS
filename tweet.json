@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-18T13:02:07.523312+00:00",
-  "fetched_at_est": "2026-12-18T08:02:07.523312-05:00",
+  "fetched_at_utc": "2026-12-18T13:11:12.699407+00:00",
+  "fetched_at_est": "2026-12-18T08:11:12.699407-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -178,6 +178,36 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "No prices named; purely advisory commentary about trade management and year-end recommendation. No actionable levels introduced."
+    },
+    {
+      "tweet_id": "2133912274976796801",
+      "timestamp_utc": "2026-12-18T13:08:27.000Z",
+      "timestamp_est": "2026-12-18T08:08:27-05:00",
+      "tweet_text": "@creditriskVP Appreciate it, and thanks for the subscribe!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a social reply/thank-you with no price levels or actionable content whatsoever.",
+      "reply_to": {
+        "tweet_id": "2133908630227620339",
+        "username": "creditriskVP",
+        "text": "@AdamMancini4 Quickly, Have a blessed holiday Adam as you have changed my 35 years of trading to a very focused and more profitable \u201clife style\u201d.   LIFE CHANGING\u2026 a true gift to my Family and I. Thank you Adam from the bottom of my Heart.",
+        "created_at": "2026-12-18T12:53:58.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133912328504832391",
+      "timestamp_utc": "2026-12-18T13:08:39.000Z",
+      "timestamp_est": "2026-12-18T08:08:39-05:00",
+      "tweet_text": "@Mister7dollars Yes, that was almost certainly it. Glad we are able to catch it!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a casual conversational reply to a user, no price levels mentioned or named at all.",
+      "reply_to": {
+        "tweet_id": "2133910455693250765",
+        "username": "Mister7dollars",
+        "text": "@AdamMancini4 So that was the Santa rally?",
+        "created_at": "2026-12-18T13:01:13.000Z"
+      }
     }
   ]
 }
