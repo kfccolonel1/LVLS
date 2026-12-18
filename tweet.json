@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-18T19:33:13.133549+00:00",
-  "fetched_at_est": "2026-12-18T14:33:13.133549-05:00",
+  "fetched_at_utc": "2026-12-18T20:09:20.395539+00:00",
+  "fetched_at_est": "2026-12-18T15:09:20.395539-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -305,6 +305,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7334 and 7279 are near morning-plan levels (7336, 7276.5); 7380 is a morning target. All references are reaffirmations or observations, no genuinely new actionable levels."
+    },
+    {
+      "tweet_id": "2134017764335538230",
+      "timestamp_utc": "2026-12-18T20:07:37.000Z",
+      "timestamp_est": "2026-12-18T15:07:37-05:00",
+      "tweet_text": "Closing update #ES_F: Thats a 440 point long to wrap up 2026 in ES and just protect those profits now. We hit 7380 target and its going to be some time until we get another long like that (need an elevator down to trap bears again). Newsletter out soon talking the next small long",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7380 is a morning-plan level (reaffirmation as hit target). No new actionable prices named; rest is trade management/commentary."
     }
   ]
 }
