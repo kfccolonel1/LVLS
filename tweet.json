@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-18T16:31:35.288785+00:00",
-  "fetched_at_est": "2026-12-18T11:31:35.288785-05:00",
+  "fetched_at_utc": "2026-12-18T16:36:10.515635+00:00",
+  "fetched_at_est": "2026-12-18T11:36:10.515635-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -293,6 +293,15 @@
         "text": "@AdamMancini4 @OnTheHooch I think this is a great way to have an alert and make far more day trading wise! Planning to make a software with grok and integrate x for those bearishness tweets! Also above 200 dma can just hold 3 month contracts and roll over long can collect all points without stress",
         "created_at": "2026-12-18T15:27:15.000Z"
       }
+    },
+    {
+      "tweet_id": "2133963892611002415",
+      "timestamp_utc": "2026-12-18T16:33:33.000Z",
+      "timestamp_est": "2026-12-18T11:33:33-05:00",
+      "tweet_text": "There's 7354 bonus tagged and we continue to get paid here. We are now +400 points from the 6960 macro Failed Breakdown. This is exactly why this setup is so powerful - there is nothing like it.\n\nToday's targets were 7287 (hit), 7306 (hit), 7328 (hit). 7354 bonus (hit), 7380 next https://t.co/zqyVc4yCy9",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned levels (7354, 7380, 7306, 7328, 7287) are in the morning plan or reaffirmations/observations of hits. No new actionable levels introduced."
     }
   ]
 }
