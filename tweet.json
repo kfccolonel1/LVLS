@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-18T15:23:09.099030+00:00",
-  "fetched_at_est": "2026-12-18T10:23:09.099030-05:00",
+  "fetched_at_utc": "2026-12-18T15:27:48.944169+00:00",
+  "fetched_at_est": "2026-12-18T10:27:48.944169-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -269,6 +269,30 @@
         "text": "@AdamMancini4 Surely bears can give us something, not even Christmas week yet!",
         "created_at": "2026-12-18T13:11:37.000Z"
       }
+    },
+    {
+      "tweet_id": "2133946862960844947",
+      "timestamp_utc": "2026-12-18T15:25:53.000Z",
+      "timestamp_est": "2026-12-18T10:25:53-05:00",
+      "tweet_text": "@noonelikeme81 Not sure the question - we are 392 points",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply referencing a point distance; no actionable price level named.",
+      "reply_to": {
+        "tweet_id": "2133945807183237172",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 Do you think we hit the bottom here, Adam?",
+        "created_at": "2026-12-18T15:21:41.000Z"
+      }
+    },
+    {
+      "tweet_id": "2133946891343667286",
+      "timestamp_utc": "2026-12-18T15:26:00.000Z",
+      "timestamp_est": "2026-12-18T10:26:00-05:00",
+      "tweet_text": "@noonelikeme81 *up",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a one-word reply '@noonelikeme81 *up' \u2014 no price, no actionable level, no naming language whatsoever."
     }
   ]
 }
