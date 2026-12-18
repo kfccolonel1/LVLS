@@ -34,5 +34,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is a casual conversational reply to a user, no price levels mentioned or named at all."
+  },
+  {
+    "tweet_id": "2133916698499596420",
+    "timestamp_est": "2026-12-18T08:26:01-05:00",
+    "timestamp_utc": "2026-12-18T13:26:01.000Z",
+    "tweet_text": "@MitchellS216073 @Mister7dollars Yes but its dependent on the previous technical structure. When we rip this hard heading into it we often don't see it or we just chop. Its why yesterday I said this was the last big long of 2026",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply about market structure and prior trade commentary. No actionable price level named or implied."
+  },
+  {
+    "tweet_id": "2133916805873729620",
+    "timestamp_est": "2026-12-18T08:26:27-05:00",
+    "timestamp_utc": "2026-12-18T13:26:27.000Z",
+    "tweet_text": "@MitchellS216073 @Mister7dollars Price does not just start magically rallying during that window from a vacuum and needs the technical structure to cooperate",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure explanatory commentary about price action mechanics; no price level named or actionable instruction given."
   }
 ]
