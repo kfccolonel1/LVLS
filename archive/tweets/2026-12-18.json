@@ -106,5 +106,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure market commentary about a macro Failed Breakdown event and bear sentiment \u2014 no actionable price level named."
+  },
+  {
+    "tweet_id": "2133946862960844947",
+    "timestamp_est": "2026-12-18T10:25:53-05:00",
+    "timestamp_utc": "2026-12-18T15:25:53.000Z",
+    "tweet_text": "@noonelikeme81 Not sure the question - we are 392 points",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply referencing a point distance; no actionable price level named."
+  },
+  {
+    "tweet_id": "2133946891343667286",
+    "timestamp_est": "2026-12-18T10:26:00-05:00",
+    "timestamp_utc": "2026-12-18T15:26:00.000Z",
+    "tweet_text": "@noonelikeme81 *up",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a one-word reply '@noonelikeme81 *up' \u2014 no price, no actionable level, no naming language whatsoever."
   }
 ]
