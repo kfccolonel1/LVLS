@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-18T15:27:48.944169+00:00",
-  "fetched_at_est": "2026-12-18T10:27:48.944169-05:00",
+  "fetched_at_utc": "2026-12-18T15:32:31.387947+00:00",
+  "fetched_at_est": "2026-12-18T10:32:31.387947-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -293,6 +293,30 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Tweet is a one-word reply '@noonelikeme81 *up' \u2014 no price, no actionable level, no naming language whatsoever."
+    },
+    {
+      "tweet_id": "2133947364993822878",
+      "timestamp_utc": "2026-12-18T15:27:53.000Z",
+      "timestamp_est": "2026-12-18T10:27:53-05:00",
+      "tweet_text": "After a big macro Failed Breakdown like we had on Tuesday of 6960 given in newsletter  (of the Nov 20th low - as I discussed, these set huge swing lows) our job is easy. Ride runner for days. We are +355 now\n\nToday's targets were 7287 (hit), 7306 (just hit), 7328 next then 7354 https://t.co/LyQc9AQPge",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7287, 7306, 7328, 7354) are either morning plan levels or hit/observation references. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2133947477745353053",
+      "timestamp_utc": "2026-12-18T15:28:20.000Z",
+      "timestamp_est": "2026-12-18T10:28:20-05:00",
+      "tweet_text": "@ES_Money_Print Appreciate it!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a simple social reply with no price levels, no actionable language, and no naming of any level whatsoever.",
+      "reply_to": {
+        "tweet_id": "2133912578296271251",
+        "username": "ES_Money_Print",
+        "text": "@AdamMancini4 One of the best year. Learned and improved the execution with your continuous education.\n\nI have never seen anyone during my trading journey providing continuous  X updates and and educational newsletters like yours\n\nThank you for all you have done to help the community.",
+        "created_at": "2026-12-18T13:09:39.000Z"
+      }
     }
   ]
 }
