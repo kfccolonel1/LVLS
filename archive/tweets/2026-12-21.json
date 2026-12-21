@@ -61,5 +61,16 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7435, 7380, and 7502 are all morning-plan levels; 7454 not in plan but phrased as a directional target list reaffirmation, not explicit new-level naming language."
+  },
+  {
+    "tweet_id": "2135085017110130879",
+    "timestamp_est": "2026-12-21T13:48:30-05:00",
+    "timestamp_utc": "2026-12-21T18:48:30.000Z",
+    "tweet_text": "This is just chop now as we digest the recent 470 point rally off the Tuesday macro Failed Breakdown of the 6960 November 25th low. 7435 1st target today hit and rejected. Bulls want to see basing above 7380 now which sets up 7435, 7454, then 7502 magnet next in #ES_F https://t.co/Wtkpyp0gXZ",
+    "added_bull_levels": [
+      7454.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7454 named explicitly as a bull target ('7435, 7454, then 7502 magnet next') and is not in the morning plan. 7435, 7380, 7502 are all morning-plan reaffirmations."
   }
 ]
