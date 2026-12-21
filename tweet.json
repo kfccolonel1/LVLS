@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-21T18:49:57.406818+00:00",
-  "fetched_at_est": "2026-12-21T13:49:57.406818-05:00",
+  "fetched_at_utc": "2026-12-21T18:59:07.829352+00:00",
+  "fetched_at_est": "2026-12-21T13:59:07.829352-05:00",
   "last_new_level_added_at_est": "2026-12-21T13:48:30-05:00",
   "todays_new_levels": [
     {
@@ -93,6 +93,21 @@
       ],
       "added_bear_levels": [],
       "notes": "7454 named explicitly as a bull target ('7435, 7454, then 7502 magnet next') and is not in the morning plan. 7435, 7380, 7502 are all morning-plan reaffirmations."
+    },
+    {
+      "tweet_id": "2135087286052110766",
+      "timestamp_utc": "2026-12-21T18:57:31.000Z",
+      "timestamp_est": "2026-12-21T13:57:31-05:00",
+      "tweet_text": "@CristosTrades Appreciate it!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a social reply with no price levels, no actionable language, and no naming of any support/resistance.",
+      "reply_to": {
+        "tweet_id": "2135086303943565619",
+        "username": "CristosTrades",
+        "text": "@AdamMancini4 Keeping it simple and your levels are on point , lots of times i have grok summarize posts , some guys on here writing novels all day",
+        "created_at": "2026-12-21T18:53:37.000Z"
+      }
     }
   ]
 }
