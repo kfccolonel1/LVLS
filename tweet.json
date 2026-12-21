@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-21T17:46:37.110419+00:00",
-  "fetched_at_est": "2026-12-21T12:46:37.110419-05:00",
+  "fetched_at_utc": "2026-12-21T18:00:13.573374+00:00",
+  "fetched_at_est": "2026-12-21T13:00:13.573374-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -65,6 +65,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7435, 7380, 7335 are all morning-plan levels; 6960 is a hindsight reference. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2135072669884457282",
+      "timestamp_utc": "2026-12-21T17:59:26.000Z",
+      "timestamp_est": "2026-12-21T12:59:26-05:00",
+      "tweet_text": "Bulls held where they had to hold today as we begin to base out, digest our recent 470 point long (off the Tuesday macro Failed Breakdown of the 6960 low given in newsletter). 7435 was 1st target today, hit. 7380 was support, held.\n\n7435, 7454, then 7502 are next. 7502=magnet https://t.co/yKZoQ1WWPm",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7435, 7380, and 7502 are all morning-plan levels; 7454 not in plan but phrased as a directional target list reaffirmation, not explicit new-level naming language."
     }
   ]
 }
