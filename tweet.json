@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-21T13:28:58.802976+00:00",
-  "fetched_at_est": "2026-12-21T08:28:58.802976-05:00",
+  "fetched_at_utc": "2026-12-21T13:56:10.944248+00:00",
+  "fetched_at_est": "2026-12-21T08:56:10.944248-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -38,6 +38,15 @@
         "text": "@AdamMancini4 It seems like the 7435-7440 is a huge resistance area? 11/19 high, backtest and fail 12/1, 12/2, 12/3 and then gave up on 12/4 for the 2nd swoon",
         "created_at": "2026-12-21T13:18:13.000Z"
       }
+    },
+    {
+      "tweet_id": "2135011014211166339",
+      "timestamp_utc": "2026-12-21T13:54:27.000Z",
+      "timestamp_est": "2026-12-21T08:54:27-05:00",
+      "tweet_text": "We are +447 points on last Tuesday's 6960 Failed Breakdown of the Nov 20th low and as I warned, this would be the last big long of 2026. Huge, macro, bottoming Failed Breakdown. Target was 7380, hit, cleared, now support.\n\nNothing to do. 7435, 7454, 7502 next. 7380=support https://t.co/C7B4zruG4X",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7380, 7435, 7502 are morning-plan levels; 7454 is a directional list reaffirmation with no 'added/key/new/watching' naming language. All are reaffirmations or observations."
     }
   ]
 }
