@@ -126,5 +126,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply tweet with no price levels mentioned at all \u2014 purely conversational commentary."
+  },
+  {
+    "tweet_id": "2135467467623326008",
+    "timestamp_est": "2026-12-22T15:08:14-05:00",
+    "timestamp_utc": "2026-12-22T20:08:14.000Z",
+    "tweet_text": "@R_McWilliam I don't trade chop. I trade the entries I give out in the newsletter. When I said I don't trade chop it meant I'm not flipping around back and forth when we are chopping around. I trade when we get a clean drop and then failed breakdown of 55",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply explaining trading style; '55' is an incomplete/ambiguous reference, no explicit actionable ES price named as a new level."
   }
 ]
