@@ -79,5 +79,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Tweet is pure market commentary/structure analysis (rally, consolidation, H&S pattern) with no actionable price levels named."
+  },
+  {
+    "tweet_id": "2135407324114137102",
+    "timestamp_est": "2026-12-22T11:09:14-05:00",
+    "timestamp_utc": "2026-12-22T16:09:14.000Z",
+    "tweet_text": "@tradivate Yes thats an issue. RSI got very hot too and big bearish divergences on the higher time frames. They can be worked off but we need to spend a few days now building sideways structure",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure market commentary about RSI divergence and consolidation expectation; no price levels named or actionable triggers identified."
   }
 ]
