@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-22T13:01:53.486509+00:00",
-  "fetched_at_est": "2026-12-22T08:01:53.486509-05:00",
+  "fetched_at_utc": "2026-12-22T13:06:41.599963+00:00",
+  "fetched_at_est": "2026-12-22T08:06:41.599963-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -100,6 +100,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (6960\u22486958, 7435, 7405, 7391\u2248not named as new, 7385\u22487385 close to morning, 7355, 7335) are morning plan levels or reaffirmations/observations of prior targets."
+    },
+    {
+      "tweet_id": "2135360910827139181",
+      "timestamp_utc": "2026-12-22T13:04:48.000Z",
+      "timestamp_est": "2026-12-22T08:04:48-05:00",
+      "tweet_text": "@OnTheHooch Action finally looks a little bearish this morning after a week. Hopefully can get a red day (I havn't traded in a full week today, need red)",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices mentioned at all; purely conversational commentary about market tone and personal trading absence.",
+      "reply_to": {
+        "tweet_id": "2135359919507333239",
+        "username": "OnTheHooch",
+        "text": "@AdamMancini4 85 looked ok earlier but too slow....let's get a little dip riding into the open.",
+        "created_at": "2026-12-22T13:00:52.000Z"
+      }
     }
   ]
 }
