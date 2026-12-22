@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-22T13:56:28.897366+00:00",
-  "fetched_at_est": "2026-12-22T08:56:28.897366-05:00",
+  "fetched_at_utc": "2026-12-22T14:46:13.221204+00:00",
+  "fetched_at_est": "2026-12-22T09:46:13.221204-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -100,6 +100,36 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7385, 7405, 7435, 7355) are already in the morning plan. 7391 is a minor trigger ref, not explicitly named as a new major level."
+    },
+    {
+      "tweet_id": "2135385631475863940",
+      "timestamp_utc": "2026-12-22T14:43:02.000Z",
+      "timestamp_est": "2026-12-22T09:43:02-05:00",
+      "tweet_text": "@upandown007 Then you'd be predicting",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a conversational reply fragment with no price mentioned and no actionable level named.",
+      "reply_to": {
+        "tweet_id": "2135384827251826721",
+        "username": "upandown007",
+        "text": "@AdamMancini4 I would rather say \u201cNow, we distribute to set up next leg down\u201d",
+        "created_at": "2026-12-22T14:39:51.000Z"
+      }
+    },
+    {
+      "tweet_id": "2135385882601636115",
+      "timestamp_utc": "2026-12-22T14:44:02.000Z",
+      "timestamp_est": "2026-12-22T09:44:02-05:00",
+      "tweet_text": "@OnTheHooch We're +470 points into a very low volatility window now so takes the market a long time to digest a move even in normal conditions",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure commentary on volatility and magnitude of move. No price level named or actionable trigger mentioned.",
+      "reply_to": {
+        "tweet_id": "2135376066197745936",
+        "username": "OnTheHooch",
+        "text": "@AdamMancini4 I like the 'anything else is bonus'.....almost a warning!  Maybe we can get a few points today and finish it....",
+        "created_at": "2026-12-22T14:05:02.000Z"
+      }
     }
   ]
 }
