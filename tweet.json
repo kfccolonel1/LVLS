@@ -1,10 +1,18 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-22T18:01:20.988106+00:00",
-  "fetched_at_est": "2026-12-22T13:01:20.988106-05:00",
-  "last_new_level_added_at_est": "",
-  "todays_new_levels": [],
+  "fetched_at_utc": "2026-12-22T18:41:59.788823+00:00",
+  "fetched_at_est": "2026-12-22T13:41:59.788823-05:00",
+  "last_new_level_added_at_est": "2026-12-22T13:41:20-05:00",
+  "todays_new_levels": [
+    {
+      "price": 7391.0,
+      "side": "bull",
+      "added_at_est": "2026-12-22T13:41:20-05:00",
+      "expires_at_est": "2026-12-22T21:41:20-05:00",
+      "from_tweet_id": "2135445601999355960"
+    }
+  ],
   "updates": [
     {
       "tweet_id": "2135085017110130879",
@@ -181,6 +189,17 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7355, 7385, 7335 are all morning-plan levels; mentions are reaffirmations. 6960 and 7435 are hindsight references to a completed trade."
+    },
+    {
+      "tweet_id": "2135445601999355960",
+      "timestamp_utc": "2026-12-22T18:41:20.000Z",
+      "timestamp_est": "2026-12-22T13:41:20-05:00",
+      "tweet_text": "There's our trade for the day in #ES_F. Given live here plus in newsletter, the 7355 Failed Breakdown was today's first actionable entry. We swept 7355 to 7345, recovered, longed. 7385 remains above, then 7391, 7405\n\nWe are digesting the 400+ point rally, flagging to setup https://t.co/KbH2xaGi18",
+      "added_bull_levels": [
+        7391.0
+      ],
+      "added_bear_levels": [],
+      "notes": "7391 is named explicitly as a resistance target above, not in the morning plan. 7355/7385/7405 are all existing morning levels."
     }
   ]
 }
