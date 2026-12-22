@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-22T12:57:19.125516+00:00",
-  "fetched_at_est": "2026-12-22T07:57:19.125516-05:00",
+  "fetched_at_utc": "2026-12-22T13:01:53.486509+00:00",
+  "fetched_at_est": "2026-12-22T08:01:53.486509-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -91,6 +91,15 @@
         "text": "@AdamMancini4 Keeping it simple and your levels are on point , lots of times i have grok summarize posts , some guys on here writing novels all day",
         "created_at": "2026-12-21T18:53:37.000Z"
       }
+    },
+    {
+      "tweet_id": "2135359492720042245",
+      "timestamp_utc": "2026-12-22T12:59:10.000Z",
+      "timestamp_est": "2026-12-22T07:59:10-05:00",
+      "tweet_text": "Levels ultra precise in #ES_F. 1 week ago, we got long via the 6960 macro Failed Breakdown of the Nov 25th low, given newsletter. It paid +470. 7435 was 1st target ystd, its a ceiling\n\nPlan: igest the move. 7385=very weak support. Reclaims see 7391, 7405, 7435+. 7355, 7335 below https://t.co/YmCQqwlvvj",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (6960\u22486958, 7435, 7405, 7391\u2248not named as new, 7385\u22487385 close to morning, 7355, 7335) are morning plan levels or reaffirmations/observations of prior targets."
     }
   ]
 }
