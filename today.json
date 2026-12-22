@@ -1,10 +1,9 @@
 {
-  "session_date": "2026-12-22",
-  "daily_pivot": 7355.0,
+  "session_date": "2026-12-23",
+  "daily_pivot": 7355,
   "regime_hint": "C4",
   "significant_lows": [
-    7405.0,
-    7385.0,
+    7370.0,
     7355.0,
     7335.0,
     7306.0,
@@ -14,6 +13,7 @@
     7205.0,
     7187.5,
     7165.0,
+    7150.0,
     7135.0,
     7116.0,
     7102.0,
@@ -29,7 +29,15 @@
   ],
   "bull_levels": [
     {
-      "price": 7435.0,
+      "price": 7385.0,
+      "major": true
+    },
+    {
+      "price": 7405.0,
+      "major": true
+    },
+    {
+      "price": 7425.0,
       "major": true
     },
     {
@@ -83,11 +91,7 @@
   ],
   "bear_levels": [
     {
-      "price": 7405.0,
-      "major": true
-    },
-    {
-      "price": 7385.0,
+      "price": 7370.0,
       "major": true
     },
     {
@@ -124,6 +128,10 @@
     },
     {
       "price": 7165.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
       "major": true
     },
     {
@@ -177,7 +185,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is holding a 10% long runner from the big failed-breakdown entry near 6958 two weeks ago and expects little new trading action until a deeper pullback occurs. He leans bullish as long as 7355-7380 holds, with upside targets at 7435, 7502, and 7582. The key pivot is 7355: above it bulls stay in control and the grind higher continues; below it a healthy pullback is possible but not alarming. No new longs will be chased at current levels.",
-  "fetched_at": "2026-12-21T19:30:13.322669+00:00",
-  "source_hash": "e5165a995cefda80"
+  "notes": "Trader is bullish and holding a long runner from last week's big rally. He will look to add longs if ES dips and reclaims 7355 (the key pivot: bulls favored above it, healthy pullback risk below). Next upside targets are 7425, 7502, then 7582. No real bear case unless price falls below 6960. Low-volatility holiday week expected; patience is the theme.",
+  "fetched_at": "2026-12-22T23:00:24.696273+00:00",
+  "source_hash": "99dce5818a283e49"
 }
