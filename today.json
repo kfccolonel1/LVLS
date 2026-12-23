@@ -1,8 +1,10 @@
 {
-  "session_date": "2026-12-23",
-  "daily_pivot": 7355,
+  "session_date": "2026-12-24",
+  "daily_pivot": 7355.0,
   "regime_hint": "C4",
   "significant_lows": [
+    7415.0,
+    7402.5,
     7370.0,
     7355.0,
     7335.0,
@@ -29,23 +31,23 @@
   ],
   "bull_levels": [
     {
-      "price": 7385.0,
+      "price": 7402.5,
       "major": true
     },
     {
-      "price": 7405.0,
+      "price": 7415.0,
       "major": true
     },
     {
-      "price": 7425.0,
+      "price": 7435.0,
       "major": true
     },
     {
-      "price": 7459.0,
+      "price": 7457.0,
       "major": true
     },
     {
-      "price": 7480.0,
+      "price": 7484.0,
       "major": true
     },
     {
@@ -62,6 +64,10 @@
     },
     {
       "price": 7556.0,
+      "major": true
+    },
+    {
+      "price": 7571.0,
       "major": true
     },
     {
@@ -90,6 +96,14 @@
     }
   ],
   "bear_levels": [
+    {
+      "price": 7415.0,
+      "major": true
+    },
+    {
+      "price": 7402.5,
+      "major": true
+    },
     {
       "price": 7370.0,
       "major": true
@@ -185,7 +199,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish and holding a long runner from last week's big rally. He will look to add longs if ES dips and reclaims 7355 (the key pivot: bulls favored above it, healthy pullback risk below). Next upside targets are 7425, 7502, then 7582. No real bear case unless price falls below 6960. Low-volatility holiday week expected; patience is the theme.",
-  "fetched_at": "2026-12-22T23:00:24.696273+00:00",
-  "source_hash": "99dce5818a283e49"
+  "notes": "Trader is holding a long runner from last week's big bounce off 6958 and expects the market to continue higher after consolidating this week in a 7355-7415 range. He leans bullish toward 7457, 7484, then 7502 next. The key level is 7355: as long as price stays above it, bulls are in control and higher targets are in play; if it fails, a deeper pullback toward 7279 or 7135 becomes possible. Holiday week means lower activity and fewer trades expected.",
+  "fetched_at": "2026-12-23T19:30:11.734098+00:00",
+  "source_hash": "48743b231f286049"
 }
