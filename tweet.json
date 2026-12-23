@@ -1,41 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-23T15:53:43.081702+00:00",
-  "fetched_at_est": "2026-12-23T10:53:43.081702-05:00",
+  "fetched_at_utc": "2026-12-23T16:02:48.520252+00:00",
+  "fetched_at_est": "2026-12-23T11:02:48.520252-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2135404826397676011",
-      "timestamp_utc": "2026-12-22T15:59:19.000Z",
-      "timestamp_est": "2026-12-22T10:59:19-05:00",
-      "tweet_text": "@upandown007 I just respect the trend. Its not predicting anymore than predicting its likely to be warmer the next week in August. I wouldn't recommend anyone think any deeper about it than that - nobody has the ability to know where the market will go at a higher win rate than just",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No prices mentioned at all; purely philosophical commentary about trend-following and market prediction. No actionable levels.",
-      "reply_to": {
-        "tweet_id": "2135390728951926878",
-        "username": "upandown007",
-        "text": "@AdamMancini4 Me?! It's you predicting \"the next leg up\"!! Don't you know Paul Tudor Jones\u2019s famous line, \u201cNothing good happens below the 200-day moving average\u201d?",
-        "created_at": "2026-12-22T15:03:18.000Z"
-      }
-    },
-    {
-      "tweet_id": "2135405029926564276",
-      "timestamp_utc": "2026-12-22T16:00:07.000Z",
-      "timestamp_est": "2026-12-22T11:00:07-05:00",
-      "tweet_text": "@Legacy_Trades @OmarHass76 Appreciate it!",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a casual social reply with no price levels, no actionable language, and no new major levels of any kind.",
-      "reply_to": {
-        "tweet_id": "2135404236800401788",
-        "username": "Legacy_Trades",
-        "text": "@OmarHass76 @AdamMancini4 Appreciate the 'referral' because, while this person is very well followed, we'd never once been pointed to the account.\n\nThis exactly why engagement + social exchanges are valued; it took me very little reading to recognize the good content + we now read @AdamMancini4 \n\nThanks!",
-        "created_at": "2026-12-22T15:56:58.000Z"
-      }
-    },
     {
       "tweet_id": "2135405744098783532",
       "timestamp_utc": "2026-12-22T16:02:57.000Z",
