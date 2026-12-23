@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-23T17:24:26.950378+00:00",
-  "fetched_at_est": "2026-12-23T12:24:26.950378-05:00",
+  "fetched_at_utc": "2026-12-23T17:38:02.835279+00:00",
+  "fetched_at_est": "2026-12-23T12:38:02.835279-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -91,6 +91,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (6960\u22486958, 7355, 7405, 7425, 7459) are morning-plan levels or trade management/hindsight references; no new actionable levels named."
+    },
+    {
+      "tweet_id": "2135791052720148822",
+      "timestamp_utc": "2026-12-23T17:34:02.000Z",
+      "timestamp_est": "2026-12-23T12:34:02-05:00",
+      "tweet_text": "We continue to consolidate/flag in #ES_F in Xmas chop - to setup our next leg higher. 7355-7425=the flag. Entries were the 6960 Failed Breakdown last Tuesday started this monster leg (given in newsletter), or the 7355 FBD yesterday.\n\nTargets are 7405 (hit), 7425, 7459,7502 https://t.co/RCyHdSjRwn",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All mentioned prices (6960\u22486958, 7355, 7405, 7425, 7459, 7502) are morning-plan levels or hindsight references to prior entries/targets already published."
     }
   ]
 }
