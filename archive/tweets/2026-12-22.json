@@ -135,5 +135,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Reply explaining trading style; '55' is an incomplete/ambiguous reference, no explicit actionable ES price named as a new level."
+  },
+  {
+    "tweet_id": "2135471735168204838",
+    "timestamp_est": "2026-12-22T15:25:11-05:00",
+    "timestamp_utc": "2026-12-22T20:25:11.000Z",
+    "tweet_text": "Closing update #ES_F: Very clean action. Per newsletter (and I also gave this one live here), 7355 reclaims take us to 7385. We hit 7385 and dipped. 7385 must recover to resume higher. We are flagging and resting after a big run. Newsletter just sent with next entries",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "7355 and 7385 are both morning-plan levels; references are reaffirmations and hindsight observations of price action, no new actionable levels named."
   }
 ]
