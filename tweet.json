@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-23T16:12:01.104101+00:00",
-  "fetched_at_est": "2026-12-23T11:12:01.104101-05:00",
+  "fetched_at_utc": "2026-12-23T16:21:07.142751+00:00",
+  "fetched_at_est": "2026-12-23T11:21:07.142751-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2135410011719270490",
-      "timestamp_utc": "2026-12-22T16:19:55.000Z",
-      "timestamp_est": "2026-12-22T11:19:55-05:00",
-      "tweet_text": "*typo: dont touch this sort of action",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Typo/correction tweet with no price levels named, no actionable information, pure commentary."
-    },
     {
       "tweet_id": "2135426120048668859",
       "timestamp_utc": "2026-12-22T17:23:55.000Z",
