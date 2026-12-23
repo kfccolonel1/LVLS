@@ -1,0 +1,205 @@
+{
+  "session_date": "2026-12-24",
+  "daily_pivot": 7355.0,
+  "regime_hint": "C4",
+  "significant_lows": [
+    7415.0,
+    7402.5,
+    7370.0,
+    7355.0,
+    7335.0,
+    7306.0,
+    7276.5,
+    7240.0,
+    7223.0,
+    7205.0,
+    7187.5,
+    7165.0,
+    7150.0,
+    7135.0,
+    7116.0,
+    7102.0,
+    7079.0,
+    7057.0,
+    7040.0,
+    7020.0,
+    7010.0,
+    6987.0,
+    6975.0,
+    6958.0,
+    6943.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7402.5,
+      "major": true
+    },
+    {
+      "price": 7415.0,
+      "major": true
+    },
+    {
+      "price": 7435.0,
+      "major": true
+    },
+    {
+      "price": 7457.0,
+      "major": true
+    },
+    {
+      "price": 7484.0,
+      "major": true
+    },
+    {
+      "price": 7502.0,
+      "major": true
+    },
+    {
+      "price": 7517.0,
+      "major": true
+    },
+    {
+      "price": 7536.0,
+      "major": true
+    },
+    {
+      "price": 7556.0,
+      "major": true
+    },
+    {
+      "price": 7571.0,
+      "major": true
+    },
+    {
+      "price": 7582.0,
+      "major": true
+    },
+    {
+      "price": 7603.0,
+      "major": true
+    },
+    {
+      "price": 7613.0,
+      "major": true
+    },
+    {
+      "price": 7657.5,
+      "major": true
+    },
+    {
+      "price": 7698.0,
+      "major": true
+    },
+    {
+      "price": 7728.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7415.0,
+      "major": true
+    },
+    {
+      "price": 7402.5,
+      "major": true
+    },
+    {
+      "price": 7370.0,
+      "major": true
+    },
+    {
+      "price": 7355.0,
+      "major": true
+    },
+    {
+      "price": 7335.0,
+      "major": true
+    },
+    {
+      "price": 7306.0,
+      "major": true
+    },
+    {
+      "price": 7276.5,
+      "major": true
+    },
+    {
+      "price": 7240.0,
+      "major": true
+    },
+    {
+      "price": 7223.0,
+      "major": true
+    },
+    {
+      "price": 7205.0,
+      "major": true
+    },
+    {
+      "price": 7187.5,
+      "major": true
+    },
+    {
+      "price": 7165.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
+      "major": true
+    },
+    {
+      "price": 7135.0,
+      "major": true
+    },
+    {
+      "price": 7116.0,
+      "major": true
+    },
+    {
+      "price": 7102.0,
+      "major": true
+    },
+    {
+      "price": 7079.0,
+      "major": true
+    },
+    {
+      "price": 7057.0,
+      "major": true
+    },
+    {
+      "price": 7040.0,
+      "major": true
+    },
+    {
+      "price": 7020.0,
+      "major": true
+    },
+    {
+      "price": 7010.0,
+      "major": true
+    },
+    {
+      "price": 6987.0,
+      "major": true
+    },
+    {
+      "price": 6975.0,
+      "major": true
+    },
+    {
+      "price": 6958.0,
+      "major": true
+    },
+    {
+      "price": 6943.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader is holding a long runner from last week's big bounce off 6958 and expects the market to continue higher after consolidating this week in a 7355-7415 range. He leans bullish toward 7457, 7484, then 7502 next. The key level is 7355: as long as price stays above it, bulls are in control and higher targets are in play; if it fails, a deeper pullback toward 7279 or 7135 becomes possible. Holiday week means lower activity and fewer trades expected.",
+  "fetched_at": "2026-12-23T19:30:11.734098+00:00",
+  "source_hash": "48743b231f286049"
+}
