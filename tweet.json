@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-23T15:03:59.105237+00:00",
-  "fetched_at_est": "2026-12-23T10:03:59.105237-05:00",
+  "fetched_at_utc": "2026-12-23T15:53:43.081702+00:00",
+  "fetched_at_est": "2026-12-23T10:53:43.081702-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2135402335853846563",
-      "timestamp_utc": "2026-12-22T15:49:25.000Z",
-      "timestamp_est": "2026-12-22T10:49:25-05:00",
-      "tweet_text": "Volatility is very low today in #ES_F and I touch this sort of action. This is digestion of the recent 470 point long off last Tuesdays 6960 macro FBD combined with low volatility xmas trading incoming.\n\n7355=support (holding). 7385 must reclaim to see 7391, 7405, 7435+ https://t.co/cMkfdc6e6C",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7391 is new but framed as a waypoint target en route to morning-plan levels, not a standalone actionable level. 7355/7385/7405/7435 all in morning plan."
-    },
     {
       "tweet_id": "2135404826397676011",
       "timestamp_utc": "2026-12-22T15:59:19.000Z",
