@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-23T16:21:07.142751+00:00",
-  "fetched_at_est": "2026-12-23T11:21:07.142751-05:00",
+  "fetched_at_utc": "2026-12-23T16:25:42.218620+00:00",
+  "fetched_at_est": "2026-12-23T11:25:42.218620-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -91,6 +91,15 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7355, 7405, 7425, 7459) are in the morning plan or are hindsight/trade-management references. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2135773585650090220",
+      "timestamp_utc": "2026-12-23T16:24:38.000Z",
+      "timestamp_est": "2026-12-23T11:24:38-05:00",
+      "tweet_text": "0 to do but ride runner in #ES_F. We are basing - Xmas chop. Original newsletter long was last Tuesday 6960 macro failed breakdown. We are +430 on this. Then yesterday I gave free here the 7355 Failed Breakdown\n\n7355-7425=pure chop (flag). Next targets were 7405 (hit),7425, 7459. https://t.co/Dp793BBjiZ",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (6960\u22486958, 7355, 7405, 7425, 7459) are morning-plan levels or trade management/hindsight references; no new actionable levels named."
     }
   ]
 }
