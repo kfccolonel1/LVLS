@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-28T13:56:53.180675+00:00",
-  "fetched_at_est": "2026-12-28T08:56:53.180675-05:00",
+  "fetched_at_utc": "2026-12-28T14:01:33.195368+00:00",
+  "fetched_at_est": "2026-12-28T09:01:33.195368-05:00",
   "last_new_level_added_at_est": "2026-12-28T07:31:11-05:00",
   "todays_new_levels": [
     {
@@ -98,6 +98,15 @@
       ],
       "added_bear_levels": [],
       "notes": "7464 named as reclaim trigger with explicit upside chain; 7474 named as first target \u2014 both new actionable levels not in morning plan. 7484/7502/7440/7435/7415 are morning plan levels."
+    },
+    {
+      "tweet_id": "2137548456826695715",
+      "timestamp_utc": "2026-12-28T13:57:20.000Z",
+      "timestamp_est": "2026-12-28T08:57:20-05:00",
+      "tweet_text": "NOTE: Volatility low this week, do not overtrade. Its unlikely ill trade all week unless we get an elevator down sell to the zones mentioned in newsletter",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure commentary on volatility and trading approach; no specific price levels named or actionable triggers given."
     }
   ]
 }
