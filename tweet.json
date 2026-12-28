@@ -1,25 +1,10 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-28T17:43:10.167474+00:00",
-  "fetched_at_est": "2026-12-28T12:43:10.167474-05:00",
-  "last_new_level_added_at_est": "2026-12-28T07:31:11-05:00",
-  "todays_new_levels": [
-    {
-      "price": 7464.0,
-      "side": "bull",
-      "added_at_est": "2026-12-28T07:31:11-05:00",
-      "expires_at_est": "2026-12-28T15:31:11-05:00",
-      "from_tweet_id": "2137526774737285335"
-    },
-    {
-      "price": 7474.0,
-      "side": "bull",
-      "added_at_est": "2026-12-28T07:31:11-05:00",
-      "expires_at_est": "2026-12-28T15:31:11-05:00",
-      "from_tweet_id": "2137526774737285335"
-    }
-  ],
+  "fetched_at_utc": "2026-12-28T21:51:29.393662+00:00",
+  "fetched_at_est": "2026-12-28T16:51:29.393662-05:00",
+  "last_new_level_added_at_est": "",
+  "todays_new_levels": [],
   "updates": [
     {
       "tweet_id": "2137526774737285335",
@@ -116,6 +101,39 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (7435, 7457, 7474, 7502, 7536, 7571) are in the morning plan or observations of price action; no genuinely new actionable levels named."
+    },
+    {
+      "tweet_id": "2137634066660835826",
+      "timestamp_utc": "2026-12-28T19:37:31.000Z",
+      "timestamp_est": "2026-12-28T14:37:31-05:00",
+      "tweet_text": "We are pushing up the levels nicely in #ES_F but volatility remains low and we are stuck in holiday chop. 7435-40 was todays support. Held. Targets were 7464, 7474 (hit), 7484, 7502 next. Above 7502 we breakout and trend hard again to 7536, 7571 next https://t.co/WmJd0sgVji",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7435, 7464, 7474, 7484, 7502, 7536, 7571) are either morning-plan levels or observations of price action hitting targets. No new actionable levels named."
+    },
+    {
+      "tweet_id": "2137642396204626398",
+      "timestamp_utc": "2026-12-28T20:10:37.000Z",
+      "timestamp_est": "2026-12-28T15:10:37-05:00",
+      "tweet_text": "@StonewallArmory Impossible to know. Just ride runner!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure trade management reply ('ride runner') with no price named at all.",
+      "reply_to": {
+        "tweet_id": "2137638264916017193",
+        "username": "StonewallArmory",
+        "text": "@AdamMancini4 Adam with low volume and short holiday week, do you see it hitting the 7502 and break this week or does this probably happen next week?",
+        "created_at": "2026-12-28T19:54:12.000Z"
+      }
+    },
+    {
+      "tweet_id": "2137642690602832072",
+      "timestamp_utc": "2026-12-28T20:11:47.000Z",
+      "timestamp_est": "2026-12-28T15:11:47-05:00",
+      "tweet_text": "Closing update #ES_F: Newsletter was just sent out encompassing Tues/Wed/Thurs. This is a low volume holiday trading week. It will mostly just be a matter of riding a runner for those upside targets unless we luck out and get vol to create new additions (entries in newsletter)",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No specific prices named; tweet is pure trade management/commentary about holiday week low volume and riding runners toward existing targets."
     }
   ]
 }
