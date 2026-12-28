@@ -37,5 +37,17 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7415 is already in the morning plan. The comment is a reaffirmation/observation of an existing level, not a new actionable one."
+  },
+  {
+    "tweet_id": "2137548087224586434",
+    "timestamp_est": "2026-12-28T08:55:52-05:00",
+    "timestamp_utc": "2026-12-28T13:55:52.000Z",
+    "tweet_text": "Levels continue to respect perfectly in #ES_F and after the monster long from 7355 Failed Breakdown last Tuesday (given here &amp; newsletter) which hit 7502 macro target exact its time for chop and digestion\n\n7464 reclaim sees 7474, 7484, 7502 breakout point. 7440-35, 7415 below https://t.co/VrSjM9Gfdl",
+    "added_bull_levels": [
+      7464.0,
+      7474.0
+    ],
+    "added_bear_levels": [],
+    "notes": "7464 named as reclaim trigger with explicit upside chain; 7474 named as first target \u2014 both new actionable levels not in morning plan. 7484/7502/7440/7435/7415 are morning plan levels."
   }
 ]
