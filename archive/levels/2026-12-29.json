@@ -1,0 +1,211 @@
+{
+  "session_date": "2026-12-29",
+  "daily_pivot": 7415.0,
+  "regime_hint": "C1",
+  "significant_lows": [
+    7472.0,
+    7437.5,
+    7415.0,
+    7402.5,
+    7370.0,
+    7355.0,
+    7335.0,
+    7306.0,
+    7276.5,
+    7240.0,
+    7223.0,
+    7205.0,
+    7187.5,
+    7165.0,
+    7150.0,
+    7135.0,
+    7116.0,
+    7102.0,
+    7079.0,
+    7057.0,
+    7040.0,
+    7020.0,
+    7010.0,
+    6987.0,
+    6975.0,
+    6958.0,
+    6943.0
+  ],
+  "bull_levels": [
+    {
+      "price": 7484.0,
+      "major": true
+    },
+    {
+      "price": 7502.0,
+      "major": true
+    },
+    {
+      "price": 7517.0,
+      "major": true
+    },
+    {
+      "price": 7536.0,
+      "major": true
+    },
+    {
+      "price": 7556.0,
+      "major": true
+    },
+    {
+      "price": 7571.0,
+      "major": true
+    },
+    {
+      "price": 7582.0,
+      "major": true
+    },
+    {
+      "price": 7603.0,
+      "major": true
+    },
+    {
+      "price": 7613.0,
+      "major": true
+    },
+    {
+      "price": 7657.5,
+      "major": true
+    },
+    {
+      "price": 7698.0,
+      "major": true
+    },
+    {
+      "price": 7728.0,
+      "major": true
+    },
+    {
+      "price": 7752.0,
+      "major": true
+    },
+    {
+      "price": 7787.0,
+      "major": true
+    },
+    {
+      "price": 7835.0,
+      "major": true
+    }
+  ],
+  "bear_levels": [
+    {
+      "price": 7472.0,
+      "major": true
+    },
+    {
+      "price": 7437.5,
+      "major": true
+    },
+    {
+      "price": 7415.0,
+      "major": true
+    },
+    {
+      "price": 7402.5,
+      "major": true
+    },
+    {
+      "price": 7370.0,
+      "major": true
+    },
+    {
+      "price": 7355.0,
+      "major": true
+    },
+    {
+      "price": 7335.0,
+      "major": true
+    },
+    {
+      "price": 7306.0,
+      "major": true
+    },
+    {
+      "price": 7276.5,
+      "major": true
+    },
+    {
+      "price": 7240.0,
+      "major": true
+    },
+    {
+      "price": 7223.0,
+      "major": true
+    },
+    {
+      "price": 7205.0,
+      "major": true
+    },
+    {
+      "price": 7187.5,
+      "major": true
+    },
+    {
+      "price": 7165.0,
+      "major": true
+    },
+    {
+      "price": 7150.0,
+      "major": true
+    },
+    {
+      "price": 7135.0,
+      "major": true
+    },
+    {
+      "price": 7116.0,
+      "major": true
+    },
+    {
+      "price": 7102.0,
+      "major": true
+    },
+    {
+      "price": 7079.0,
+      "major": true
+    },
+    {
+      "price": 7057.0,
+      "major": true
+    },
+    {
+      "price": 7040.0,
+      "major": true
+    },
+    {
+      "price": 7020.0,
+      "major": true
+    },
+    {
+      "price": 7010.0,
+      "major": true
+    },
+    {
+      "price": 6987.0,
+      "major": true
+    },
+    {
+      "price": 6975.0,
+      "major": true
+    },
+    {
+      "price": 6958.0,
+      "major": true
+    },
+    {
+      "price": 6943.0,
+      "major": true
+    }
+  ],
+  "event_times": [],
+  "event_day": false,
+  "notes": "Trader is bullish and holding a long runner from the Dec 15 major low recovery. He is not planning new trades, just riding the runner during a low-volatility Santa Rally window. The key level is 7415: above it, the bull flag breakout holds and the rally targets 7502, 7544, then 7582; below it, the bullish case weakens and a deeper pullback is possible.",
+  "fetched_at": "2026-12-28T21:52:29.414055+00:00",
+  "source_hash": "66019b7e81179f99"
+}
