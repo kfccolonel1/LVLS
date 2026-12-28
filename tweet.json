@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-28T15:13:47.527235+00:00",
-  "fetched_at_est": "2026-12-28T10:13:47.527235-05:00",
+  "fetched_at_utc": "2026-12-28T17:20:34.306108+00:00",
+  "fetched_at_est": "2026-12-28T12:20:34.306108-05:00",
   "last_new_level_added_at_est": "2026-12-28T07:31:11-05:00",
   "todays_new_levels": [
     {
@@ -21,15 +21,6 @@
     }
   ],
   "updates": [
-    {
-      "tweet_id": "2137236474034626826",
-      "timestamp_utc": "2026-12-27T17:17:38.000Z",
-      "timestamp_est": "2026-12-27T12:17:38-05:00",
-      "tweet_text": "Remember top-tier traders aren't professional fortune tellers, they're professional planners. You don't need to know where price is going (nobody does). I need a plan for where you'll long, where you'll short, and on what setup. Price then picks the path &amp; we just follow along.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Purely philosophical/motivational commentary about trading mindset. No prices, levels, or actionable triggers mentioned."
-    },
     {
       "tweet_id": "2137526774737285335",
       "timestamp_utc": "2026-12-28T12:31:11.000Z",
