@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-28T21:51:29.393662+00:00",
-  "fetched_at_est": "2026-12-28T16:51:29.393662-05:00",
+  "fetched_at_utc": "2026-12-29T04:58:32.163059+00:00",
+  "fetched_at_est": "2026-12-28T23:58:32.163059-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -134,6 +134,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "No specific prices named; tweet is pure trade management/commentary about holiday week low volume and riding runners toward existing targets."
+    },
+    {
+      "tweet_id": "2137740569375920344",
+      "timestamp_utc": "2026-12-29T02:40:43.000Z",
+      "timestamp_est": "2026-12-28T21:40:43-05:00",
+      "tweet_text": "@upandown007 We are up 500 points and 25 points off the highs currently",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure price observation/commentary ('up 500 points, 25 off highs'). No actionable level named, no naming language used.",
+      "reply_to": {
+        "tweet_id": "2137662873489035325",
+        "username": "upandown007",
+        "text": "@AdamMancini4 NL title says \u201cThe Santa rally has begun\u201d\u2026 but didn\u2019t we just have a red day?? I\u2019m confused, maybe it\u2019s a new specialty: the downhill  \u201crally\u201d!",
+        "created_at": "2026-12-28T21:31:59.000Z"
+      }
     }
   ]
 }
