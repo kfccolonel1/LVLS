@@ -16,5 +16,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "All prices mentioned (6958, 7355) are existing morning plan levels; tweet is trade management/status update with no new actionable levels introduced."
+  },
+  {
+    "tweet_id": "2137899654474092808",
+    "timestamp_est": "2026-12-29T08:12:52-05:00",
+    "timestamp_utc": "2026-12-29T13:12:52.000Z",
+    "tweet_text": "@ES_Money_Print Very bad week to be over-trading!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply/commentary to another user. No price levels named, no actionable language whatsoever."
   }
 ]
