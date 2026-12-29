@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T18:48:23.634772+00:00",
-  "fetched_at_est": "2026-12-29T13:48:23.634772-05:00",
+  "fetched_at_utc": "2026-12-29T19:38:07.519461+00:00",
+  "fetched_at_est": "2026-12-29T14:38:07.519461-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2137634066660835826",
-      "timestamp_utc": "2026-12-28T19:37:31.000Z",
-      "timestamp_est": "2026-12-28T14:37:31-05:00",
-      "tweet_text": "We are pushing up the levels nicely in #ES_F but volatility remains low and we are stuck in holiday chop. 7435-40 was todays support. Held. Targets were 7464, 7474 (hit), 7484, 7502 next. Above 7502 we breakout and trend hard again to 7536, 7571 next https://t.co/WmJd0sgVji",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7435, 7464, 7474, 7484, 7502, 7536, 7571) are either morning-plan levels or observations of price action hitting targets. No new actionable levels named."
-    },
     {
       "tweet_id": "2137642396204626398",
       "timestamp_utc": "2026-12-28T20:10:37.000Z",
