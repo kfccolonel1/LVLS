@@ -103,5 +103,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "No specific prices named; tweet is pure trade management/commentary about holiday week low volume and riding runners toward existing targets."
+  },
+  {
+    "tweet_id": "2137740569375920344",
+    "timestamp_est": "2026-12-28T21:40:43-05:00",
+    "timestamp_utc": "2026-12-29T02:40:43.000Z",
+    "tweet_text": "@upandown007 We are up 500 points and 25 points off the highs currently",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure price observation/commentary ('up 500 points, 25 off highs'). No actionable level named, no naming language used."
   }
 ]
