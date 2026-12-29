@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T15:33:47.118102+00:00",
-  "fetched_at_est": "2026-12-29T10:33:47.118102-05:00",
+  "fetched_at_utc": "2026-12-29T17:04:04.816355+00:00",
+  "fetched_at_est": "2026-12-29T12:04:04.816355-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -146,6 +146,30 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "No prices named at all; purely a trading philosophy/stance statement about avoiding chop and low volatility."
+    },
+    {
+      "tweet_id": "2137957300987916379",
+      "timestamp_utc": "2026-12-29T17:01:56.000Z",
+      "timestamp_est": "2026-12-29T12:01:56-05:00",
+      "tweet_text": "Volatility low in #ES_F and I don't touch this. Trading low volatility leads to getting chopped up. Trading high volatility leads to smooth trades. We are +500 on 6960 Dec 15th Failed Breakdown from newsletter\n\n7435-40=support (watch traps), 7472 reclaims rally us to 7484, 7502+ https://t.co/cZXmZisdYR",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7435-40, 7472, 7484, 7502 are all reaffirmations of morning plan levels (7437.5, 7472, 7484, 7502). No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2137957401118539903",
+      "timestamp_utc": "2026-12-29T17:02:20.000Z",
+      "timestamp_est": "2026-12-29T12:02:20-05:00",
+      "tweet_text": "@GapperStrat I dont watch the vix I just watch price. Can easily tell if volatility is good by how fast price is moving and the size of the moves",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about trading methodology; no price level named or actionable instruction given.",
+      "reply_to": {
+        "tweet_id": "2137937187685757278",
+        "username": "GapperStrat",
+        "text": "@AdamMancini4 What VIX number you consider to be high volatility?",
+        "created_at": "2026-12-29T15:42:01.000Z"
+      }
     }
   ]
 }
