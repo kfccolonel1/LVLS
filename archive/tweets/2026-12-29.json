@@ -25,5 +25,23 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply/commentary to another user. No price levels named, no actionable language whatsoever."
+  },
+  {
+    "tweet_id": "2137910853819056350",
+    "timestamp_est": "2026-12-29T08:57:22-05:00",
+    "timestamp_utc": "2026-12-29T13:57:22.000Z",
+    "tweet_text": "We remain in no volatility holiday week grind in #ES_F. Ride runner, don't trade unless we get clear vol. Don't overcomplicate this week. 7435-40 was support yesterday. Targets were 7464 (hit), 7474 (hit), 7484 (hit).\n\n7484, 7502 next, then breakout to 7544. 7472, 7435-40=support https://t.co/G25qv2fH96",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "All prices mentioned (7484, 7502, 7472, 7435-40) are either morning-plan levels or observations of hits. 7544 is close to 7536/7556 morning levels; no new explicit actionable level named."
+  },
+  {
+    "tweet_id": "2137910889051574565",
+    "timestamp_est": "2026-12-29T08:57:31-05:00",
+    "timestamp_utc": "2026-12-29T13:57:31.000Z",
+    "tweet_text": "https://t.co/xZOhPPU46A",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a URL with no extractable text or price levels to analyze."
   }
 ]
