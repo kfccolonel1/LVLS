@@ -1,20 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T17:04:04.816355+00:00",
-  "fetched_at_est": "2026-12-29T12:04:04.816355-05:00",
+  "fetched_at_utc": "2026-12-29T17:40:20.278495+00:00",
+  "fetched_at_est": "2026-12-29T12:40:20.278495-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2137604213735911499",
-      "timestamp_utc": "2026-12-28T17:38:53.000Z",
-      "timestamp_est": "2026-12-28T12:38:53-05:00",
-      "tweet_text": "Low volatility holiday week chop now in #ES_F. As posted, let ES digest the recent monster rally we had to 7502 macro target from the 7355 Failed Breakdown last Tuesday. Today's support was 7435-40. Defended.\n\n7464 (hit), 7474, 7502 are next. Then, breakout to 7536, 7571 next https://t.co/ajiGvt2Zhf",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "All prices mentioned (7435, 7457, 7474, 7502, 7536, 7571) are in the morning plan or observations of price action; no genuinely new actionable levels named."
-    },
     {
       "tweet_id": "2137634066660835826",
       "timestamp_utc": "2026-12-28T19:37:31.000Z",
@@ -169,6 +160,21 @@
         "username": "GapperStrat",
         "text": "@AdamMancini4 What VIX number you consider to be high volatility?",
         "created_at": "2026-12-29T15:42:01.000Z"
+      }
+    },
+    {
+      "tweet_id": "2137966470420128131",
+      "timestamp_utc": "2026-12-29T17:38:22.000Z",
+      "timestamp_est": "2026-12-29T12:38:22-05:00",
+      "tweet_text": "@DavidDa41048475 at least 5 points is mandatory I'd say.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Reply to user mentioning '5 points' as a general guideline \u2014 no actionable price level named, purely conversational commentary.",
+      "reply_to": {
+        "tweet_id": "2137948924715692546",
+        "username": "DavidDa41048475",
+        "text": "@AdamMancini4 when trading volatility is the 5pt recovery a mandatory or just a suggestion?",
+        "created_at": "2026-12-29T16:28:39.000Z"
       }
     }
   ]
