@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T17:40:20.278495+00:00",
-  "fetched_at_est": "2026-12-29T12:40:20.278495-05:00",
+  "fetched_at_utc": "2026-12-29T18:21:02.015581+00:00",
+  "fetched_at_est": "2026-12-29T13:21:02.015581-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -176,6 +176,15 @@
         "text": "@AdamMancini4 when trading volatility is the 5pt recovery a mandatory or just a suggestion?",
         "created_at": "2026-12-29T16:28:39.000Z"
       }
+    },
+    {
+      "tweet_id": "2137977157938766295",
+      "timestamp_utc": "2026-12-29T18:20:50.000Z",
+      "timestamp_est": "2026-12-29T13:20:50-05:00",
+      "tweet_text": "No trade session today in #ES_F and don't force trades when vol is not there. We are +500 off the 6960 Dec 15th Failed Breakdown from newsletter. 7435-40 was support ystd and we ran to 7484 target off it.\n\n7435-40 still support (watch sweeps). 7472 reclaims to rally to 7484, 7502 https://t.co/MruidNkRD8",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (6960\u22486958, 7437.5, 7472, 7484, 7502) are morning-plan levels or observations/reaffirmations of existing levels. No new actionable levels introduced."
     }
   ]
 }
