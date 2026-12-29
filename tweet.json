@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T18:25:42.717648+00:00",
-  "fetched_at_est": "2026-12-29T13:25:42.717648-05:00",
+  "fetched_at_utc": "2026-12-29T18:48:23.634772+00:00",
+  "fetched_at_est": "2026-12-29T13:48:23.634772-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -194,6 +194,17 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Administrative holiday notice only; no prices mentioned, no actionable levels named."
+    },
+    {
+      "tweet_id": "2137983374811602961",
+      "timestamp_utc": "2026-12-29T18:45:33.000Z",
+      "timestamp_est": "2026-12-29T13:45:33-05:00",
+      "tweet_text": "Volatility still low but we are finally arriving at support in #ES_F. Due to low volatility expect lots of noise. Watch newsletter entries though &amp; remember key structure to defend this week is the flag backtest. 7435-40=support (watch traps). 7472 reclaims to see 7484, 7502+ https://t.co/R025yHcTig",
+      "added_bull_levels": [],
+      "added_bear_levels": [
+        7437.5
+      ],
+      "notes": "7435-40 named as support to watch (midpoint 7437.5) with trap warning \u2014 actionable new level; 7472/7484/7502 are morning-plan reaffirmations."
     }
   ]
 }
