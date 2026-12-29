@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T12:59:41.971587+00:00",
-  "fetched_at_est": "2026-12-29T07:59:41.971587-05:00",
+  "fetched_at_utc": "2026-12-29T13:13:25.681169+00:00",
+  "fetched_at_est": "2026-12-29T08:13:25.681169-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -125,6 +125,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "All prices mentioned (6958, 7355) are existing morning plan levels; tweet is trade management/status update with no new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2137899654474092808",
+      "timestamp_utc": "2026-12-29T13:12:52.000Z",
+      "timestamp_est": "2026-12-29T08:12:52-05:00",
+      "tweet_text": "@ES_Money_Print Very bad week to be over-trading!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply/commentary to another user. No price levels named, no actionable language whatsoever.",
+      "reply_to": {
+        "tweet_id": "2137896825801552369",
+        "username": "ES_Money_Print",
+        "text": "@AdamMancini4 Nice reminder. There is nothing to do this week unless we get a scary flush due to any news",
+        "created_at": "2026-12-29T13:01:38.000Z"
+      }
     }
   ]
 }
