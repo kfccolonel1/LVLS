@@ -88,5 +88,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about trading methodology; no price level named or actionable instruction given."
+  },
+  {
+    "tweet_id": "2137966470420128131",
+    "timestamp_est": "2026-12-29T12:38:22-05:00",
+    "timestamp_utc": "2026-12-29T17:38:22.000Z",
+    "tweet_text": "@DavidDa41048475 at least 5 points is mandatory I'd say.",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Reply to user mentioning '5 points' as a general guideline \u2014 no actionable price level named, purely conversational commentary."
   }
 ]
