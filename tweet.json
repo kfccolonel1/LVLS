@@ -1,23 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T04:58:32.163059+00:00",
-  "fetched_at_est": "2026-12-28T23:58:32.163059-05:00",
+  "fetched_at_utc": "2026-12-29T12:32:26.320540+00:00",
+  "fetched_at_est": "2026-12-29T07:32:26.320540-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2137526774737285335",
-      "timestamp_utc": "2026-12-28T12:31:11.000Z",
-      "timestamp_est": "2026-12-28T07:31:11-05:00",
-      "tweet_text": "Lvls respecting perfectly in #ES_F. Our last long was 7355 Failed Breakdown Tuesday. It broke us out a multi-day bull flag. Target was 7502 macro res per newsletter. We hit 7502, sold\n\nPlan: Correct/chop. 7464 must reclaim to see 7474, 7502. 7435-40 (watch traps), 7415=supports https://t.co/v88ofqnEX8",
-      "added_bull_levels": [
-        7464.0,
-        7474.0
-      ],
-      "added_bear_levels": [],
-      "notes": "7464 named as must-reclaim trigger to see 7474 (new actionable bull targets not in morning plan); 7502/7435/7415 are morning-plan reaffirmations."
-    },
     {
       "tweet_id": "2137527498363576727",
       "timestamp_utc": "2026-12-28T12:34:03.000Z",
