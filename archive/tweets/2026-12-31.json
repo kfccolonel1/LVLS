@@ -43,5 +43,14 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "Pure conversational reply about system behavior in grinding markets; no price named, no actionable level of any kind."
+  },
+  {
+    "tweet_id": "2138624432839250365",
+    "timestamp_est": "2026-12-31T08:12:53-05:00",
+    "timestamp_utc": "2026-12-31T13:12:53.000Z",
+    "tweet_text": "@JHendric10 @Anharoth Yes but those are only 10%. This is true for most day traders though, day traders need volatility!",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about day trader statistics; no price level named or actionable signal of any kind."
   }
 ]
