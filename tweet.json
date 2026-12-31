@@ -1,26 +1,11 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-31T12:56:39.380917+00:00",
-  "fetched_at_est": "2026-12-31T07:56:39.380917-05:00",
+  "fetched_at_utc": "2026-12-31T13:10:19.553053+00:00",
+  "fetched_at_est": "2026-12-31T08:10:19.553053-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
-    {
-      "tweet_id": "2138261128933175392",
-      "timestamp_utc": "2026-12-30T13:09:14.000Z",
-      "timestamp_est": "2026-12-30T08:09:14-05:00",
-      "tweet_text": "@creditriskVP All noise basically when talking two points. Id put the shelf at 68-72 now.",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply referencing a vague range '68-72' (unclear context, likely sub-range of existing level); no explicit actionable naming language used.",
-      "reply_to": {
-        "tweet_id": "2138257376801083430",
-        "username": "creditriskVP",
-        "text": "@AdamMancini4 Yesterdays \u201872 should be considered \u201874 now given we are 0.25 away now fro \u201872?",
-        "created_at": "2026-12-30T12:54:20.000Z"
-      }
-    },
     {
       "tweet_id": "2138276617051132327",
       "timestamp_utc": "2026-12-30T14:10:47.000Z",
@@ -245,6 +230,39 @@
         "text": "@AdamMancini4 You mean bears under 7335 correct?",
         "created_at": "2026-12-31T12:53:01.000Z"
       }
+    },
+    {
+      "tweet_id": "2138622791255527565",
+      "timestamp_utc": "2026-12-31T13:06:21.000Z",
+      "timestamp_est": "2026-12-31T08:06:21-05:00",
+      "tweet_text": "@Anharoth Its always an era of two way action (market never just goes one way) as a day trader. We have two directional moves most days. If we get more volatility though that means larger squeezes, if we have a year like 2022 I'd massively underperform if I was shorting (its why I gave",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a conversational reply about trading philosophy and volatility \u2014 no actionable price levels named.",
+      "reply_to": {
+        "tweet_id": "2138621423010951228",
+        "username": "Anharoth",
+        "text": "@AdamMancini4 Longtime follower here and I've also been a subscriber.  I know you've stopped doing shorts (failed breakouts), but I wonder if now that the market may be entering an era of more 2-way action whether you have ever reconsidered that at all?  Or in 2022?",
+        "created_at": "2026-12-31T13:00:55.000Z"
+      }
+    },
+    {
+      "tweet_id": "2138623245569953801",
+      "timestamp_utc": "2026-12-31T13:08:10.000Z",
+      "timestamp_est": "2026-12-31T08:08:10-05:00",
+      "tweet_text": "@Anharoth One flaw of my system though is its generally a bear market/volatility system. I tend to underperform in green/uptrending markets. No system is flawless in all conditions, I just need to rely more on my longer-term investments to generate returns in uptrends etc",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply about system performance in different market conditions; no price levels named or actionable triggers of any kind."
+    },
+    {
+      "tweet_id": "2138623480933593522",
+      "timestamp_utc": "2026-12-31T13:09:06.000Z",
+      "timestamp_est": "2026-12-31T08:09:06-05:00",
+      "tweet_text": "@Anharoth (not necessarily bear market but I need either volatile ranges or downtrends). If we are just grinding upwards my system typically rarely triggers",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about system behavior in grinding markets; no price named, no actionable level of any kind."
     }
   ]
 }
