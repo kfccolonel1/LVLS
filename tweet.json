@@ -1,195 +1,244 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-29T20:14:34.674560+00:00",
-  "fetched_at_est": "2026-12-29T15:14:34.674560-05:00",
+  "fetched_at_utc": "2026-12-31T12:20:17.115101+00:00",
+  "fetched_at_est": "2026-12-31T07:20:17.115101-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
     {
-      "tweet_id": "2137740569375920344",
-      "timestamp_utc": "2026-12-29T02:40:43.000Z",
-      "timestamp_est": "2026-12-28T21:40:43-05:00",
-      "tweet_text": "@upandown007 We are up 500 points and 25 points off the highs currently",
+      "tweet_id": "2138255831254933852",
+      "timestamp_utc": "2026-12-30T12:48:11.000Z",
+      "timestamp_est": "2026-12-30T07:48:11-05:00",
+      "tweet_text": "We remain in low volatility holiday chop in #ES_F. Do not overtrade this week - ride runner. Lvls working perfect though. 7435-40 was support given here &amp; in newsletter. We bottomed there ystd, now +30\n\nPlan today: 7474, 7484, 7502 next. Then breakout to 7544. 7435-40=support https://t.co/n8CZN1yQM6",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Pure price observation/commentary ('up 500 points, 25 off highs'). No actionable level named, no naming language used.",
+      "notes": "All mentioned prices (7474\u22487472, 7484, 7502, 7536\u22487544, 7437.5\u22487435-40) are reaffirmations of morning plan levels. No new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2138256114403725411",
+      "timestamp_utc": "2026-12-30T12:49:19.000Z",
+      "timestamp_est": "2026-12-30T07:49:19-05:00",
+      "tweet_text": "Note: Newsletter was sent on Monday and encompasses Tuesday,Wednesday, Thursday. This is due to the holidays. Next newsletter will be  tomorrow at 4pm. Ride your long runner all week - its the Santa Rally week",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No prices mentioned at all; purely administrative/holiday scheduling note with directional bias commentary. No actionable levels named."
+    },
+    {
+      "tweet_id": "2138261128933175392",
+      "timestamp_utc": "2026-12-30T13:09:14.000Z",
+      "timestamp_est": "2026-12-30T08:09:14-05:00",
+      "tweet_text": "@creditriskVP All noise basically when talking two points. Id put the shelf at 68-72 now.",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply referencing a vague range '68-72' (unclear context, likely sub-range of existing level); no explicit actionable naming language used.",
       "reply_to": {
-        "tweet_id": "2137662873489035325",
-        "username": "upandown007",
-        "text": "@AdamMancini4 NL title says \u201cThe Santa rally has begun\u201d\u2026 but didn\u2019t we just have a red day?? I\u2019m confused, maybe it\u2019s a new specialty: the downhill  \u201crally\u201d!",
-        "created_at": "2026-12-28T21:31:59.000Z"
+        "tweet_id": "2138257376801083430",
+        "username": "creditriskVP",
+        "text": "@AdamMancini4 Yesterdays \u201872 should be considered \u201874 now given we are 0.25 away now fro \u201872?",
+        "created_at": "2026-12-30T12:54:20.000Z"
       }
     },
     {
-      "tweet_id": "2137895403823751300",
-      "timestamp_utc": "2026-12-29T12:55:59.000Z",
-      "timestamp_est": "2026-12-29T07:55:59-05:00",
-      "tweet_text": "We continue to push in #ES_F &amp; task this week is easy: 1) Ride runner and 2) Low vol - don't trade unless we get a sharp sell. 7435-40 was yesterday's support. Held. Targets were 7464 (hit), 7474 (hit), 7484 (hit)\n\nPlan: 7484, 7502, breakout to 7544 next. 7472, 7435-40=supports https://t.co/QgNAHv5o4A",
+      "tweet_id": "2138276617051132327",
+      "timestamp_utc": "2026-12-30T14:10:47.000Z",
+      "timestamp_est": "2026-12-30T09:10:47-05:00",
+      "tweet_text": "Low volatility chop continues (as it will all week in #ES_F) but levels respecting well. Per newsletter + tweets 7435-40 was support. It held exact yesterday and we bottomed. 7470-74 is now resistance. We are bull flagging.\n\n7484, 7502 (breakout), 7544 next. Sell &lt;7435-40 https://t.co/03pIPlBxkV",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (7472, 7484, 7502, 7435-40\u22487437.5) are in morning plan. 7544 not named with explicit actionable language, and 7464/7474 are hit-target observations."
+      "notes": "7484/7502 are morning-plan levels; 7544 is near 7536/7556 morning levels; 7470-74 resistance and 7435-40 support are reaffirmations/observations, not newly named actionable levels."
     },
     {
-      "tweet_id": "2137895648989262284",
-      "timestamp_utc": "2026-12-29T12:56:57.000Z",
-      "timestamp_est": "2026-12-29T07:56:57-05:00",
-      "tweet_text": "Note: Per newsletter, longs are still working from the 935PM Tuesday December 15th macro Failed Breakdown of the major November 20th 6958 low - most recent entry was the 1pm 7355 Failed Breakdown Tuesday Dec 22nd. I won't trade this week unless we sell to newsletter triggers",
+      "tweet_id": "2138295933632680104",
+      "timestamp_utc": "2026-12-30T15:27:32.000Z",
+      "timestamp_est": "2026-12-30T10:27:32-05:00",
+      "tweet_text": "We are flagging out now in low volatility holiday chop in #ES_F. Generally the structure is 7435-40 to 7470-74 now. 7435-40 was support yesterday per tweets/newsletter and defended perfectly. 7470-74 must recover to breakout to 7484, 7502 targets. Then, 7544+ for next big leg https://t.co/jxzsy3TmOH",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (6958, 7355) are existing morning plan levels; tweet is trade management/status update with no new actionable levels introduced."
+      "notes": "All referenced levels (7435-40\u22487437.5, 7472, 7484, 7502) are morning plan levels; 7544 is near 7536/7556. No new actionable prices introduced."
     },
     {
-      "tweet_id": "2137899654474092808",
-      "timestamp_utc": "2026-12-29T13:12:52.000Z",
-      "timestamp_est": "2026-12-29T08:12:52-05:00",
-      "tweet_text": "@ES_Money_Print Very bad week to be over-trading!",
+      "tweet_id": "2138327677832503591",
+      "timestamp_utc": "2026-12-30T17:33:41.000Z",
+      "timestamp_est": "2026-12-30T12:33:41-05:00",
+      "tweet_text": "Finally a little volatility spike to work with in #ES_F - make sure to track newsletter entries. This is likely the only vol spike we get this week. 7435-40 to 7474-70 remains the flag.\n\n7415 reclaims now trigger back to 7435-40, then 7474-70. Supports below are in newsletter https://t.co/NPJFGAEd2Z",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Pure conversational reply/commentary to another user. No price levels named, no actionable language whatsoever.",
+      "notes": "7415, 7435-40, 7474-70 all map to morning-plan levels (7415, 7437.5, 7472). 'Reclaims trigger' is reaffirmation of existing plan, not new levels."
+    },
+    {
+      "tweet_id": "2138328347281129715",
+      "timestamp_utc": "2026-12-30T17:36:20.000Z",
+      "timestamp_est": "2026-12-30T12:36:20-05:00",
+      "tweet_text": "@noonelikeme81 7435 to 7474ish is a very clear bull flag. I discussed the levels in previous tweets",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Conversational reply referencing a range observation (bull flag) with no new actionable level named; 7435/7474 are near existing morning levels 7437.5/7472.",
       "reply_to": {
-        "tweet_id": "2137896825801552369",
-        "username": "ES_Money_Print",
-        "text": "@AdamMancini4 Nice reminder. There is nothing to do this week unless we get a scary flush due to any news",
-        "created_at": "2026-12-29T13:01:38.000Z"
+        "tweet_id": "2138326097666462027",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 Where do you see flag?",
+        "created_at": "2026-12-30T17:27:24.000Z"
       }
     },
     {
-      "tweet_id": "2137910853819056350",
-      "timestamp_utc": "2026-12-29T13:57:22.000Z",
-      "timestamp_est": "2026-12-29T08:57:22-05:00",
-      "tweet_text": "We remain in no volatility holiday week grind in #ES_F. Ride runner, don't trade unless we get clear vol. Don't overcomplicate this week. 7435-40 was support yesterday. Targets were 7464 (hit), 7474 (hit), 7484 (hit).\n\n7484, 7502 next, then breakout to 7544. 7472, 7435-40=support https://t.co/G25qv2fH96",
+      "tweet_id": "2138329475473670496",
+      "timestamp_utc": "2026-12-30T17:40:49.000Z",
+      "timestamp_est": "2026-12-30T12:40:49-05:00",
+      "tweet_text": "@Jbuehler777 Not very much but these types of slow/small moves all we can typically expect this week. Almost no institutional money trading as most are on holidays. Protect profits!",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (7484, 7502, 7472, 7435-40) are either morning-plan levels or observations of hits. 7544 is close to 7536/7556 morning levels; no new explicit actionable level named."
-    },
-    {
-      "tweet_id": "2137910889051574565",
-      "timestamp_utc": "2026-12-29T13:57:31.000Z",
-      "timestamp_est": "2026-12-29T08:57:31-05:00",
-      "tweet_text": "https://t.co/xZOhPPU46A",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Tweet is a URL with no extractable text or price levels to analyze."
-    },
-    {
-      "tweet_id": "2137924034931069352",
-      "timestamp_utc": "2026-12-29T14:49:45.000Z",
-      "timestamp_est": "2026-12-29T09:49:45-05:00",
-      "tweet_text": "@schwartzaman Its just a generally noisy region. I wouldn't engage it all, the previous res was at 72 but sometimes when it flips back to support price will settle a 3-5 points lower or higher as it did at 68 here",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Conversational reply referencing ~7272 and ~7268 as historical observations of price behavior, no actionable naming language used.",
+      "notes": "Pure commentary about holiday market conditions and trade management advice. No price levels named or referenced at all.",
       "reply_to": {
-        "tweet_id": "2137909514464620978",
-        "username": "schwartzaman",
-        "text": "@AdamMancini4 Let me pick your brain. You are calling 72 as support. Why 72? Isn\u2019t 67 the more obvious. Flush and reclaim here as an OVN low?",
-        "created_at": "2026-12-29T13:52:03.000Z"
+        "tweet_id": "2138308937657250044",
+        "username": "Jbuehler777",
+        "text": "@AdamMancini4 Seems you got some volatility..",
+        "created_at": "2026-12-30T16:19:13.000Z"
       }
     },
     {
-      "tweet_id": "2137934734407999902",
-      "timestamp_utc": "2026-12-29T15:32:16.000Z",
-      "timestamp_est": "2026-12-29T10:32:16-05:00",
-      "tweet_text": "No volatility holiday chop in #ES_F. I dont touch this. Longs working from the 6960 Dec 15th Failed Breakdown, +500 points given in newsletter. 7435-450 was yesterdays support, held and ran to 7484 target\n\n7472 must reclaim with momentum to see 7484, 7502, breakout. 7435-40 below https://t.co/3SKZSfeOqY",
+      "tweet_id": "2138329714058260601",
+      "timestamp_utc": "2026-12-30T17:41:46.000Z",
+      "timestamp_est": "2026-12-30T12:41:46-05:00",
+      "tweet_text": "@Gino_Vlntino 7435-40 is bull flag support as discussed (thats why we dipped). It'll likely recover to trigger long again",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (6960, 7435-50, 7472, 7484, 7502, 7435-40) are morning plan levels or historical/trade-management references. No genuinely new actionable levels introduced."
-    },
-    {
-      "tweet_id": "2137934900879835181",
-      "timestamp_utc": "2026-12-29T15:32:55.000Z",
-      "timestamp_est": "2026-12-29T10:32:55-05:00",
-      "tweet_text": "Note: I don't touch this action and won't trade this week unless we get a clear elevator down to newsletter Failed Breakdowns. Otherwise, I don't touch chop or low volatility under any circumstance https://t.co/4xZk9BuxK0",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "No prices named at all; purely a trading philosophy/stance statement about avoiding chop and low volatility."
-    },
-    {
-      "tweet_id": "2137957300987916379",
-      "timestamp_utc": "2026-12-29T17:01:56.000Z",
-      "timestamp_est": "2026-12-29T12:01:56-05:00",
-      "tweet_text": "Volatility low in #ES_F and I don't touch this. Trading low volatility leads to getting chopped up. Trading high volatility leads to smooth trades. We are +500 on 6960 Dec 15th Failed Breakdown from newsletter\n\n7435-40=support (watch traps), 7472 reclaims rally us to 7484, 7502+ https://t.co/cZXmZisdYR",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "7435-40, 7472, 7484, 7502 are all reaffirmations of morning plan levels (7437.5, 7472, 7484, 7502). No new actionable levels introduced."
-    },
-    {
-      "tweet_id": "2137957401118539903",
-      "timestamp_utc": "2026-12-29T17:02:20.000Z",
-      "timestamp_est": "2026-12-29T12:02:20-05:00",
-      "tweet_text": "@GapperStrat I dont watch the vix I just watch price. Can easily tell if volatility is good by how fast price is moving and the size of the moves",
-      "added_bull_levels": [],
-      "added_bear_levels": [],
-      "notes": "Pure conversational reply about trading methodology; no price level named or actionable instruction given.",
+      "notes": "7435-40 midpoint ~7437.5 is already in morning plan. This is a reaffirmation/explanation of existing support, not a new level.",
       "reply_to": {
-        "tweet_id": "2137937187685757278",
-        "username": "GapperStrat",
-        "text": "@AdamMancini4 What VIX number you consider to be high volatility?",
-        "created_at": "2026-12-29T15:42:01.000Z"
+        "tweet_id": "2138307106612895842",
+        "username": "Gino_Vlntino",
+        "text": "@AdamMancini4 so is the bear gate at 7435-40 today?",
+        "created_at": "2026-12-30T16:11:56.000Z"
       }
     },
     {
-      "tweet_id": "2137966470420128131",
-      "timestamp_utc": "2026-12-29T17:38:22.000Z",
-      "timestamp_est": "2026-12-29T12:38:22-05:00",
-      "tweet_text": "@DavidDa41048475 at least 5 points is mandatory I'd say.",
+      "tweet_id": "2138331819657543795",
+      "timestamp_utc": "2026-12-30T17:50:08.000Z",
+      "timestamp_est": "2026-12-30T12:50:08-05:00",
+      "tweet_text": "@DoveTail262 There are lots of excellent entries to the downside but volatility is still very low. Generally the more we dip now the farther the next leg up will go but its been very mild so far so not as favorable for bulls. If we can get into the 7370s or lower it will be more bullish",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Reply to user mentioning '5 points' as a general guideline \u2014 no actionable price level named, purely conversational commentary.",
+      "notes": "7370 is already in morning plan; 'into the 7370s or lower' is conditional commentary, not a new actionable level being named.",
       "reply_to": {
-        "tweet_id": "2137948924715692546",
-        "username": "DavidDa41048475",
-        "text": "@AdamMancini4 when trading volatility is the 5pt recovery a mandatory or just a suggestion?",
-        "created_at": "2026-12-29T16:28:39.000Z"
+        "tweet_id": "2138329166579704003",
+        "username": "DoveTail262",
+        "text": "@AdamMancini4 and if we fail here?",
+        "created_at": "2026-12-30T17:39:36.000Z"
       }
     },
     {
-      "tweet_id": "2137977157938766295",
-      "timestamp_utc": "2026-12-29T18:20:50.000Z",
-      "timestamp_est": "2026-12-29T13:20:50-05:00",
-      "tweet_text": "No trade session today in #ES_F and don't force trades when vol is not there. We are +500 off the 6960 Dec 15th Failed Breakdown from newsletter. 7435-40 was support ystd and we ran to 7484 target off it.\n\n7435-40 still support (watch sweeps). 7472 reclaims to rally to 7484, 7502 https://t.co/MruidNkRD8",
+      "tweet_id": "2138336323257983337",
+      "timestamp_utc": "2026-12-30T18:08:02.000Z",
+      "timestamp_est": "2026-12-30T13:08:02-05:00",
+      "tweet_text": "@noonelikeme81 Yes thats how it works. Sometimes they break up sometimes they break down. Above 60% break upwards statistically and 40% break down. The important thing isn't the direction its the structure and knowing where to look for Failed Breakdowns",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (6960\u22486958, 7437.5, 7472, 7484, 7502) are morning-plan levels or observations/reaffirmations of existing levels. No new actionable levels introduced."
+      "notes": "Pure educational commentary on FBD structure and statistics; no specific price level named or actionable trigger identified.",
+      "reply_to": {
+        "tweet_id": "2138334939775226087",
+        "username": "noonelikeme81",
+        "text": "@AdamMancini4 Yes but we're now below 7400. I've been following you for couple of years and you always state there is a bull flag, sometimes the price ends up going up sometimes it does not. A visual on chart would help identify this bull flag. To me it seems price is breaking down.",
+        "created_at": "2026-12-30T18:02:32.000Z"
+      }
     },
     {
-      "tweet_id": "2137977753991610547",
-      "timestamp_utc": "2026-12-29T18:23:12.000Z",
-      "timestamp_est": "2026-12-29T13:23:12-05:00",
-      "tweet_text": "NOTE: There will be no new newsletter today or tomorrow due to the holidays. Yesterday's newsletter encompasses today, tomorrow, and Thursday. Entries are valid for the entire period",
+      "tweet_id": "2138336397262217609",
+      "timestamp_utc": "2026-12-30T18:08:20.000Z",
+      "timestamp_est": "2026-12-30T13:08:20-05:00",
+      "tweet_text": "@noonelikeme81 *about",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Administrative holiday notice only; no prices mentioned, no actionable levels named."
+      "notes": "Tweet is a one-word correction reply ('about') with no price, no actionable level, and no naming language whatsoever."
     },
     {
-      "tweet_id": "2137983374811602961",
-      "timestamp_utc": "2026-12-29T18:45:33.000Z",
-      "timestamp_est": "2026-12-29T13:45:33-05:00",
-      "tweet_text": "Volatility still low but we are finally arriving at support in #ES_F. Due to low volatility expect lots of noise. Watch newsletter entries though &amp; remember key structure to defend this week is the flag backtest. 7435-40=support (watch traps). 7472 reclaims to see 7484, 7502+ https://t.co/R025yHcTig",
-      "added_bull_levels": [],
-      "added_bear_levels": [
-        7437.5
-      ],
-      "notes": "7435-40 named as support to watch (midpoint 7437.5) with trap warning \u2014 actionable new level; 7472/7484/7502 are morning-plan reaffirmations."
-    },
-    {
-      "tweet_id": "2138002184461549761",
-      "timestamp_utc": "2026-12-29T20:00:17.000Z",
-      "timestamp_est": "2026-12-29T15:00:17-05:00",
-      "tweet_text": "Still no volatility in #ES_F but supports are defending with total precision. 7435-40 was todays support given here and in newsletter. We sold there, held, bounced.\n\n7472 above and that must recover to see 7484, 7502, then trend hard higher https://t.co/R025yHcTig",
+      "tweet_id": "2138336596520771941",
+      "timestamp_utc": "2026-12-30T18:09:07.000Z",
+      "timestamp_est": "2026-12-30T13:09:07-05:00",
+      "tweet_text": "@theonlyace14 Its still there, to work it off you want to see a bullish hidden divergence form (want to see the RSI get oversold). Its getting there but its been a very mild retracement so far, the more red the better",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "All prices mentioned (7435-40\u22487437.5, 7472, 7484, 7502) are reaffirmations of morning plan levels; no new actionable levels introduced."
+      "notes": "Pure technical commentary on RSI/divergence setup; no actionable price level named or referenced.",
+      "reply_to": {
+        "tweet_id": "2138334461842559208",
+        "username": "theonlyace14",
+        "text": "@AdamMancini4 has the higher time frame divergence been worked off?",
+        "created_at": "2026-12-30T18:00:38.000Z"
+      }
     },
     {
-      "tweet_id": "2138002298311676027",
-      "timestamp_utc": "2026-12-29T20:00:44.000Z",
-      "timestamp_est": "2026-12-29T15:00:44-05:00",
-      "tweet_text": "https://t.co/XbKtZpbdY4 https://t.co/THU2YpHaUu",
+      "tweet_id": "2138337884671443450",
+      "timestamp_utc": "2026-12-30T18:14:14.000Z",
+      "timestamp_est": "2026-12-30T13:14:14-05:00",
+      "tweet_text": "Nice little volatility spike in #ES_F but still very slow. We continue to retrace/digest the recent 500+ point leg up which hit my 7502 macro target on Xmas eve. 7435-7470 was a flag which just broke lower.\n\n7415 must reclaim to see 7435-40, 7470+. Big supports just below here https://t.co/p1iTyHVxXo",
       "added_bull_levels": [],
       "added_bear_levels": [],
-      "notes": "Tweet contains only URLs with no readable text, price levels, or actionable content to analyze."
+      "notes": "7415, 7470, 7502 are all morning-plan levels; 7435-40 is observation/reaffirmation; no new actionable levels introduced."
+    },
+    {
+      "tweet_id": "2138337951981486574",
+      "timestamp_utc": "2026-12-30T18:14:30.000Z",
+      "timestamp_est": "2026-12-30T13:14:30-05:00",
+      "tweet_text": "Note: Supports discussed in newsletter but we have flag support incoming",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "No specific price named; 'flag support incoming' is directional commentary without an actionable numeric level."
+    },
+    {
+      "tweet_id": "2138352921574252984",
+      "timestamp_utc": "2026-12-30T19:13:59.000Z",
+      "timestamp_est": "2026-12-30T14:13:59-05:00",
+      "tweet_text": "Volatility very low in #ES_F. We continue to retrace and digest the recent 500+ point leg up which hit my 7502 macro target on Xmas eve. 7435-7470 was a flag which broke lower giving us a dip.\n\nPer newsletter, 7370 was 1st zone to watch traps. Then, flag support. Watch triggers https://t.co/PGHlKPbnTW",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "All prices mentioned (7502, 7435-7470, 7370) are observations/reaffirmations of morning-plan levels or hindsight commentary. No new actionable levels named."
+    },
+    {
+      "tweet_id": "2138372236914344124",
+      "timestamp_utc": "2026-12-30T20:30:44.000Z",
+      "timestamp_est": "2026-12-30T15:30:44-05:00",
+      "tweet_text": "Good follow through in #ES_F and levels working. After hitting 7502 macro target on Xmas eve, we've been digesting the rally to setup the next leg. 7370 was support today given here/newsletter (watch traps). We trapped, recovered. Take profits\n\n7405, 7415, 7435 next. Then rally https://t.co/JWFKEN0klu",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7405 and 7435 not in morning plan but mentioned in a directional target list post-move with no explicit naming/actionable language; 7415 is a morning plan level. Conservative bias: omit."
+    },
+    {
+      "tweet_id": "2138372366552256937",
+      "timestamp_utc": "2026-12-30T20:31:15.000Z",
+      "timestamp_est": "2026-12-30T15:31:15-05:00",
+      "tweet_text": "Note: There is no newsletter today. It will be out later tomorrow and the last newsletter was sent on Monday to encompass Tuesday, today, and tomorrow. All entries still valid",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Administrative note about newsletter schedule; no prices mentioned, no actionable levels named."
+    },
+    {
+      "tweet_id": "2138373927395074244",
+      "timestamp_utc": "2026-12-30T20:37:28.000Z",
+      "timestamp_est": "2026-12-30T15:37:28-05:00",
+      "tweet_text": "@SpiderTrades Always the same drill",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply with no price levels named, no actionable language, and no new information.",
+      "reply_to": {
+        "tweet_id": "2138360688519131500",
+        "username": "SpiderTrades",
+        "text": "@AdamMancini4 People getting angry about dipping under 7370 means a reversal is coming \ud83d\ude02",
+        "created_at": "2026-12-30T19:44:51.000Z"
+      }
+    },
+    {
+      "tweet_id": "2138403350748319745",
+      "timestamp_utc": "2026-12-30T22:34:23.000Z",
+      "timestamp_est": "2026-12-30T17:34:23-05:00",
+      "tweet_text": "@EvaGreensm31526 Appreciate the subscribe!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Tweet is a simple acknowledgment of a subscription with no price levels or actionable content whatsoever.",
+      "reply_to": {
+        "tweet_id": "2138400444041109553",
+        "username": "EvaGreensm31526",
+        "text": "@AdamMancini4 Hi Adam. Thank you! The newsletter has taught me how to be patient and trade profitably. Looking forward to the New Year!",
+        "created_at": "2026-12-30T22:22:50.000Z"
+      }
     }
   ]
 }
