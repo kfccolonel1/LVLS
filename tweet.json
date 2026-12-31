@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-31T12:51:59.145160+00:00",
-  "fetched_at_est": "2026-12-31T07:51:59.145160-05:00",
+  "fetched_at_utc": "2026-12-31T12:56:39.380917+00:00",
+  "fetched_at_est": "2026-12-31T07:56:39.380917-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -230,6 +230,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "7380 is not in morning plan but appears in a directional target list alongside morning-plan levels (7355,7370,7405,7335,7435); no explicit 'key/added/watching' naming language used."
+    },
+    {
+      "tweet_id": "2138619834250219799",
+      "timestamp_utc": "2026-12-31T12:54:36.000Z",
+      "timestamp_est": "2026-12-31T07:54:36-05:00",
+      "tweet_text": "@imthatguymyguy Under 7435 that was the shelf that failed yesterday. We are also breaking down the 7355 flag now too though but still in the low volatility window. Would be better if this happened next week then we could see some nice red days and get tons of trades next week. Tired of the",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "7435 and 7355 are observations of price action/existing levels, not new actionable calls. Commentary about timing and volatility, no new level named.",
+      "reply_to": {
+        "tweet_id": "2138619432926584872",
+        "username": "imthatguymyguy",
+        "text": "@AdamMancini4 You mean bears under 7335 correct?",
+        "created_at": "2026-12-31T12:53:01.000Z"
+      }
     }
   ]
 }
