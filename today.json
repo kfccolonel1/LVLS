@@ -1,16 +1,8 @@
 {
-  "session_date": "2026-12-29",
-  "daily_pivot": 7415.0,
-  "regime_hint": "C1",
+  "session_date": "2027-01-04",
+  "daily_pivot": 7355.0,
+  "regime_hint": "C4",
   "significant_lows": [
-    7472.0,
-    7437.5,
-    7415.0,
-    7402.5,
-    7370.0,
-    7355.0,
-    7335.0,
-    7306.0,
     7276.5,
     7240.0,
     7223.0,
@@ -32,6 +24,42 @@
     6943.0
   ],
   "bull_levels": [
+    {
+      "price": 7306.0,
+      "major": true
+    },
+    {
+      "price": 7335.0,
+      "major": true
+    },
+    {
+      "price": 7355.0,
+      "major": true
+    },
+    {
+      "price": 7370.0,
+      "major": true
+    },
+    {
+      "price": 7388.0,
+      "major": true
+    },
+    {
+      "price": 7405.0,
+      "major": true
+    },
+    {
+      "price": 7437.5,
+      "major": true
+    },
+    {
+      "price": 7458.0,
+      "major": true
+    },
+    {
+      "price": 7467.0,
+      "major": true
+    },
     {
       "price": 7484.0,
       "major": true
@@ -69,7 +97,7 @@
       "major": true
     },
     {
-      "price": 7657.5,
+      "price": 7666.0,
       "major": true
     },
     {
@@ -94,38 +122,6 @@
     }
   ],
   "bear_levels": [
-    {
-      "price": 7472.0,
-      "major": true
-    },
-    {
-      "price": 7437.5,
-      "major": true
-    },
-    {
-      "price": 7415.0,
-      "major": true
-    },
-    {
-      "price": 7402.5,
-      "major": true
-    },
-    {
-      "price": 7370.0,
-      "major": true
-    },
-    {
-      "price": 7355.0,
-      "major": true
-    },
-    {
-      "price": 7335.0,
-      "major": true
-    },
-    {
-      "price": 7306.0,
-      "major": true
-    },
     {
       "price": 7276.5,
       "major": true
@@ -205,7 +201,7 @@
   ],
   "event_times": [],
   "event_day": false,
-  "notes": "Trader is bullish and holding a long runner from the Dec 15 major low recovery. He is not planning new trades, just riding the runner during a low-volatility Santa Rally window. The key level is 7415: above it, the bull flag breakout holds and the rally targets 7502, 7544, then 7582; below it, the bullish case weakens and a deeper pullback is possible.",
-  "fetched_at": "2026-12-28T21:52:29.414055+00:00",
-  "source_hash": "66019b7e81179f99"
+  "notes": "Trader leans bullish but is waiting for price to stabilize after the recent pullback from 7502. He expects ES to retest 7335, then recover and push back toward 7355, 7405, and 7435. The key pivot is 7355: above it bulls are back in control and can aim for 7467 and 7502; below it the market stays weak. He will only act on failed breakdown setups at planned support zones, not chase.",
+  "fetched_at": "2026-12-31T23:00:25.598984+00:00",
+  "source_hash": "c51977b4d8a2fe88"
 }
