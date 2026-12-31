@@ -16,5 +16,32 @@
     "added_bull_levels": [],
     "added_bear_levels": [],
     "notes": "7435 and 7355 are observations of price action/existing levels, not new actionable calls. Commentary about timing and volatility, no new level named."
+  },
+  {
+    "tweet_id": "2138622791255527565",
+    "timestamp_est": "2026-12-31T08:06:21-05:00",
+    "timestamp_utc": "2026-12-31T13:06:21.000Z",
+    "tweet_text": "@Anharoth Its always an era of two way action (market never just goes one way) as a day trader. We have two directional moves most days. If we get more volatility though that means larger squeezes, if we have a year like 2022 I'd massively underperform if I was shorting (its why I gave",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Tweet is a conversational reply about trading philosophy and volatility \u2014 no actionable price levels named."
+  },
+  {
+    "tweet_id": "2138623245569953801",
+    "timestamp_est": "2026-12-31T08:08:10-05:00",
+    "timestamp_utc": "2026-12-31T13:08:10.000Z",
+    "tweet_text": "@Anharoth One flaw of my system though is its generally a bear market/volatility system. I tend to underperform in green/uptrending markets. No system is flawless in all conditions, I just need to rely more on my longer-term investments to generate returns in uptrends etc",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Conversational reply about system performance in different market conditions; no price levels named or actionable triggers of any kind."
+  },
+  {
+    "tweet_id": "2138623480933593522",
+    "timestamp_est": "2026-12-31T08:09:06-05:00",
+    "timestamp_utc": "2026-12-31T13:09:06.000Z",
+    "tweet_text": "@Anharoth (not necessarily bear market but I need either volatile ranges or downtrends). If we are just grinding upwards my system typically rarely triggers",
+    "added_bull_levels": [],
+    "added_bear_levels": [],
+    "notes": "Pure conversational reply about system behavior in grinding markets; no price named, no actionable level of any kind."
   }
 ]
