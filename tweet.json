@@ -1,8 +1,8 @@
 {
   "window_hours": 24,
   "new_level_life_hours": 8,
-  "fetched_at_utc": "2026-12-31T13:10:19.553053+00:00",
-  "fetched_at_est": "2026-12-31T08:10:19.553053-05:00",
+  "fetched_at_utc": "2026-12-31T13:15:03.966988+00:00",
+  "fetched_at_est": "2026-12-31T08:15:03.966988-05:00",
   "last_new_level_added_at_est": "",
   "todays_new_levels": [],
   "updates": [
@@ -263,6 +263,21 @@
       "added_bull_levels": [],
       "added_bear_levels": [],
       "notes": "Pure conversational reply about system behavior in grinding markets; no price named, no actionable level of any kind."
+    },
+    {
+      "tweet_id": "2138624432839250365",
+      "timestamp_utc": "2026-12-31T13:12:53.000Z",
+      "timestamp_est": "2026-12-31T08:12:53-05:00",
+      "tweet_text": "@JHendric10 @Anharoth Yes but those are only 10%. This is true for most day traders though, day traders need volatility!",
+      "added_bull_levels": [],
+      "added_bear_levels": [],
+      "notes": "Pure conversational reply about day trader statistics; no price level named or actionable signal of any kind.",
+      "reply_to": {
+        "tweet_id": "2138623711360225734",
+        "username": "JHendric10",
+        "text": "@AdamMancini4 @Anharoth But that\u2019s where a runner shines as well\u2026..",
+        "created_at": "2026-12-31T13:10:01.000Z"
+      }
     }
   ]
 }
